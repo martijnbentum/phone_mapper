@@ -2,3 +2,9 @@ disc	shared_ipa	ipa	reason
 g	g	ɡ	IPA g U+0261 instead of keyboard g U+0067 (voiced velar plosive: goal; k voiced in "ik ben")
 _	dʒ	d͡ʒ	affricates carry a tie bar (jazz, manager)
 <	ɒː	ɔː	Dutch loan long o is open-mid (zone, amazone; 388 CELEX words); CELEX Dutch never uses ɔː, so nothing merges
+i	iː	i	Dutch tense i is written short, as in the CGN WebMAUS store and MAUS (niet, die); long only before r, unmarked in every source
+u	uː	u	Dutch tense u is written short, as in the CGN WebMAUS store and MAUS (moet, boek)
+y	yː	y	Dutch tense y is written short, as in the CGN WebMAUS store and MAUS (nu, buut)
+!	iːː	iː	Dutch loan long i (analyse; 101 CELEX words) is iː once native tense i is written i
+(	yːː	yː	Dutch loan long y (centrifuge; 8 CELEX words) is yː once native tense y is written y
+}	ʉ	ʏ	Dutch short u (put, bus; 24,889 CELEX words) is ʏ, as in the CGN WebMAUS store (215k phones) and MAUS

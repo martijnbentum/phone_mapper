@@ -7,7 +7,7 @@ from phone_mapper import (
 )
 from phone_mapper import arpabet, baldey, cgn, coolest, diphone, maus
 
-N_IPA = 111
+N_IPA = 112
 
 
 @pytest.fixture(scope='module')
@@ -124,7 +124,7 @@ def test_cgn_to_ipa():
 
 def test_baldey_to_ipa():
     assert baldey.baldey_to_ipa['n'] == 'n'
-    assert baldey.baldey_to_ipa['i'] == 'iː'
+    assert baldey.baldey_to_ipa['i'] == 'i'
 
 
 def test_baldey_to_disc():
@@ -133,7 +133,7 @@ def test_baldey_to_disc():
 
 
 def test_coolest_to_ipa():
-    assert coolest.coolest_to_ipa['i'] == 'iː'
+    assert coolest.coolest_to_ipa['i'] == 'i'
 
 
 def test_maus_languages():
@@ -173,8 +173,7 @@ def test_maus_normalised_notation():
 
 def test_maus_dutch_matches_bas_except_reviewed_corrections():
     # Dutch follows the Dutch legacy notation (2026-11 review)
-    corrected = {'w': 'ʋ', 'i': 'iː', 'u': 'uː', 'y': 'yː', 'ui': 'œy',
-        'Y': 'ʉ', 'EI': 'ɛi'}
+    corrected = {'w': 'ʋ', 'ui': 'œy', 'EI': 'ɛi'}
     bas = maus.bas_maus_sampa_to_ipa['nld']
     for symbol, ipa in maus.maus_sampa_to_ipa['nld'].items():
         expected = corrected.get(symbol, unicodedata.normalize('NFC',

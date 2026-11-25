@@ -68,10 +68,9 @@ The BAS tables give each symbol's generic IPA across languages (`R` is
 always the uvular trill). `maus_sampa_to_ipa` applies reviewed
 per-language corrections (`data_sources/maus/corrections_<iso>.tsv`, each
 with example words from Common Voice alignments) and normalises notation:
-NFC, tie bars on affricates, palatalisation before length. Dutch follows
-the Dutch legacy notation (`w` -> `ʋ`, `i u y` -> `iː uː yː`, `ui` -> `œy`,
-`Y` -> `ʉ`), so it no longer matches the WebMAUS IPA output used for CGN;
-`inventory.ipa_aliases['nld']` maps those older labels.
+NFC, tie bars on affricates, palatalisation before length. Dutch has three
+reviewed corrections (`w` -> `ʋ`, `ui` -> `œy`, `EI` -> `ɛi`); the CGN
+WebMAUS store still has `w`, which `inventory.ipa_aliases['nld']` maps.
 
 Per-language CELEX tables and phone inventories, keyed by ISO 639-3 code
 (Dutch so far; English and German follow):
@@ -81,9 +80,10 @@ from phone_mapper import celex_disc, inventory
 
 celex_disc.disc_to_ipa['nld']['w']     # 'ʋ'
 celex_disc.celex_to_ipa['nld']['Q:']   # 'ɔː' (zone)
+celex_disc.disc_to_ipa['nld']['}']     # 'ʏ' (put)
 inventory.ipa_inventory['nld']['œy']   # 'diphthong'
 inventory.ipa_sources['nld']['œy']     # tables that produce the label
-inventory.normalize('ʏ', 'nld')        # 'ʉ' (older MAUS Dutch label)
+inventory.normalize('ʉ', 'nld')        # 'ʏ' (older legacy Dutch label)
 ```
 
 Each language's tables may only produce labels in that language's

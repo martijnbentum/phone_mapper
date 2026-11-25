@@ -45,15 +45,15 @@ def test_dutch_g_is_ipa_g_everywhere():
 
 
 @pytest.mark.parametrize('symbol,ipa', [
-    ('w', 'ʋ'), ('i', 'iː'), ('u', 'uː'), ('y', 'yː'), ('ui', 'œy'),
-    ('Y', 'ʉ'), ('O:', 'ɔː'), ('EI', 'ɛi'), ('Ei', 'ɛi')])
-def test_dutch_maus_follows_legacy(symbol, ipa):
+    ('w', 'ʋ'), ('i', 'i'), ('u', 'u'), ('y', 'y'), ('ui', 'œy'),
+    ('Y', 'ʏ'), ('O:', 'ɔː'), ('EI', 'ɛi'), ('Ei', 'ɛi')])
+def test_dutch_maus(symbol, ipa):
     assert maus.maus_sampa_to_ipa['nld'][symbol] == ipa
 
 
 @pytest.mark.parametrize('disc,ipa', [
-    ('w', 'ʋ'), ('}', 'ʉ'), ('<', 'ɔː'), ('_', 'd͡ʒ'), ('i', 'iː'),
-    ('!', 'iːː')])
+    ('w', 'ʋ'), ('}', 'ʏ'), ('<', 'ɔː'), ('_', 'd͡ʒ'), ('i', 'i'),
+    ('!', 'iː'), ('(', 'yː')])
 def test_dutch_celex(disc, ipa):
     assert celex_disc.disc_to_ipa['nld'][disc] == ipa
 
@@ -88,7 +88,7 @@ def test_inventory_notation(language):
 
 def test_normalize_maps_dutch_aliases():
     assert inventory.normalize(KEYBOARD_G, 'nld') == IPA_G
-    assert inventory.normalize('ʏ', 'nld') == 'ʉ'
+    assert inventory.normalize('ʉ', 'nld') == 'ʏ'
     assert inventory.normalize('ui', 'nld') == 'œy'
     assert inventory.normalize('ʋ', 'nld') == 'ʋ'
 
