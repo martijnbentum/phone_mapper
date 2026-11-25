@@ -1,0 +1,529 @@
+{
+ "labels": {
+  "(.)": "non-speech",
+  "(..)": "non-speech",
+  "(...)": "non-speech",
+  "aː": "vowel",
+  "aːi": "diphthong",
+  "b": "consonant",
+  "d": "consonant",
+  "d͡ʒ": "consonant",
+  "eː": "vowel",
+  "eːu": "diphthong",
+  "f": "consonant",
+  "h": "consonant",
+  "iu": "diphthong",
+  "iː": "vowel",
+  "iːː": "vowel",
+  "j": "consonant",
+  "k": "consonant",
+  "l": "consonant",
+  "m": "consonant",
+  "n": "consonant",
+  "oː": "vowel",
+  "oːi": "diphthong",
+  "p": "consonant",
+  "r": "consonant",
+  "s": "consonant",
+  "t": "consonant",
+  "uː": "vowel",
+  "v": "consonant",
+  "x": "consonant",
+  "yu": "diphthong",
+  "yː": "vowel",
+  "yːː": "vowel",
+  "z": "consonant",
+  "ãː": "vowel",
+  "æ̃": "vowel",
+  "ð": "consonant",
+  "õː": "vowel",
+  "øː": "vowel",
+  "ŋ": "consonant",
+  "œy": "diphthong",
+  "œː": "vowel",
+  "œ̃": "vowel",
+  "ɑ": "vowel",
+  "ɑu": "diphthong",
+  "ɑ̃": "vowel",
+  "ɑ̃ː": "vowel",
+  "ɒ̃ː": "vowel",
+  "ɔ": "vowel",
+  "ɔː": "vowel",
+  "ɔ̃": "vowel",
+  "ɔ̃ː": "vowel",
+  "ə": "vowel",
+  "əʊ": "diphthong",
+  "ɛ": "vowel",
+  "ɛi": "diphthong",
+  "ɛɪ": "diphthong",
+  "ɛː": "vowel",
+  "ɛ̃": "vowel",
+  "ɛ̃ː": "vowel",
+  "ɡ": "consonant",
+  "ɣ": "consonant",
+  "ɪ": "vowel",
+  "ɲ": "consonant",
+  "ʃ": "consonant",
+  "ʉ": "vowel",
+  "ʋ": "consonant",
+  "ʒ": "consonant",
+  "ʔ": "consonant",
+  "θ": "consonant"
+ },
+ "sources": {
+  "(.)": [
+   "maus"
+  ],
+  "(..)": [
+   "maus"
+  ],
+  "(...)": [
+   "maus"
+  ],
+  "aː": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "aːi": [
+   "maus"
+  ],
+  "b": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "d": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "d͡ʒ": [
+   "celex_disc",
+   "diphone"
+  ],
+  "eː": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "eːu": [
+   "maus"
+  ],
+  "f": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "h": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "iu": [
+   "maus"
+  ],
+  "iː": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "iːː": [
+   "celex_disc",
+   "example_words"
+  ],
+  "j": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "k": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "l": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "m": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "n": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "oː": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "oːi": [
+   "maus"
+  ],
+  "p": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "r": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "s": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "t": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "uː": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "v": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "x": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "yu": [
+   "maus"
+  ],
+  "yː": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "yːː": [
+   "celex_disc",
+   "example_words"
+  ],
+  "z": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "ãː": [
+   "maus"
+  ],
+  "æ̃": [
+   "cgn"
+  ],
+  "ð": [
+   "maus"
+  ],
+  "õː": [
+   "maus"
+  ],
+  "øː": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "ŋ": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "œy": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "œː": [
+   "celex_disc",
+   "cgn",
+   "example_words",
+   "maus"
+  ],
+  "œ̃": [
+   "cgn"
+  ],
+  "ɑ": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "ɑu": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "ɑ̃": [
+   "maus"
+  ],
+  "ɑ̃ː": [
+   "cgn"
+  ],
+  "ɒ̃ː": [
+   "cgn"
+  ],
+  "ɔ": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "ɔː": [
+   "celex_disc",
+   "cgn",
+   "example_words",
+   "maus"
+  ],
+  "ɔ̃": [
+   "maus"
+  ],
+  "ɔ̃ː": [
+   "maus"
+  ],
+  "ə": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "əʊ": [
+   "maus"
+  ],
+  "ɛ": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "ɛi": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "ɛɪ": [
+   "maus"
+  ],
+  "ɛː": [
+   "celex_disc",
+   "cgn",
+   "example_words",
+   "maus"
+  ],
+  "ɛ̃": [
+   "maus"
+  ],
+  "ɛ̃ː": [
+   "maus"
+  ],
+  "ɡ": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "ɣ": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "ɪ": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "ɲ": [
+   "maus"
+  ],
+  "ʃ": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "ʉ": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "ʋ": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "coolest",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "ʒ": [
+   "baldey",
+   "celex_disc",
+   "cgn",
+   "diphone",
+   "example_words",
+   "maus"
+  ],
+  "ʔ": [
+   "maus"
+  ],
+  "θ": [
+   "baldey",
+   "maus"
+  ]
+ },
+ "aliases": {
+  "g": "ɡ",
+  "dʒ": "d͡ʒ",
+  "ɒː": "ɔː",
+  "w": "ʋ",
+  "i": "iː",
+  "u": "uː",
+  "y": "yː",
+  "ui": "œy",
+  "ʏ": "ʉ"
+ }
+}

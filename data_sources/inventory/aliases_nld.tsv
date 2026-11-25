@@ -1,0 +1,10 @@
+alias	label	reason
+g	ɡ	keyboard g U+0067 (Dutch legacy tables before 2026-11) -> IPA g U+0261
+dʒ	d͡ʒ	untied affricate (Dutch legacy tables)
+ɒː	ɔː	loan long o (zone) in the Dutch legacy tables before 2026-11
+w	ʋ	maus.nld before 2026-11 and CGN WebMAUS IPA output
+i	iː	maus.nld before 2026-11 and CGN WebMAUS IPA output
+u	uː	maus.nld before 2026-11 and CGN WebMAUS IPA output
+y	yː	maus.nld before 2026-11 and CGN WebMAUS IPA output
+ui	œy	maus.nld before 2026-11 and CGN WebMAUS IPA output (ui words)
+ʏ	ʉ	maus.nld before 2026-11 and CGN WebMAUS IPA output

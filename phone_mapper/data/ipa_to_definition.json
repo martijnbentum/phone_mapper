@@ -93,5 +93,21 @@
   "ɚ": "rhotacized mid central vowel",
   "oʊ": "close-mid back to near-close near-back diphthong",
   "ɑɹ": "open back unrounded vowel with rhotic offglide",
-  "ɔ̃": "nasalized open-mid back rounded vowel"
+  "ɔ̃": "nasalized open-mid back rounded vowel",
+  "ɡ": "voiced velar plosive",
+  "d͡ʒ": "voiced postalveolar affricate",
+  "t͡ʃ": "voiceless postalveolar affricate",
+  "aːi": "long open front to close front diphthong",
+  "eːu": "long close-mid front to close back diphthong",
+  "oːi": "long close-mid back to close front diphthong",
+  "iu": "close front to close back diphthong",
+  "yu": "close front rounded to close back diphthong",
+  "ɛɪ": "open-mid front to near-close near-front diphthong",
+  "ãː": "nasalized open front unrounded vowel long",
+  "õː": "nasalized close-mid back rounded vowel long",
+  "ɑ̃": "nasalized open back unrounded vowel",
+  "ɔ̃ː": "nasalized open-mid back rounded vowel long",
+  "ɛ̃": "nasalized open-mid front unrounded vowel",
+  "ɛ̃ː": "nasalized open-mid front unrounded vowel long",
+  "ɲ": "voiced palatal nasal"
 }

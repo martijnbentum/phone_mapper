@@ -68,8 +68,33 @@ The BAS tables give each symbol's generic IPA across languages (`R` is
 always the uvular trill). `maus_sampa_to_ipa` applies reviewed
 per-language corrections (`data_sources/maus/corrections_<iso>.tsv`, each
 with example words from Common Voice alignments) and normalises notation:
-NFC, tie bars on affricates, palatalisation before length. Dutch has no
-corrections, so it matches the WebMAUS IPA output used for CGN.
+NFC, tie bars on affricates, palatalisation before length. Dutch follows
+the Dutch legacy notation (`w` -> `ʋ`, `i u y` -> `iː uː yː`, `ui` -> `œy`,
+`Y` -> `ʉ`), so it no longer matches the WebMAUS IPA output used for CGN;
+`inventory.ipa_aliases['nld']` maps those older labels.
+
+Per-language CELEX tables and phone inventories, keyed by ISO 639-3 code
+(Dutch so far; English and German follow):
+
+```python
+from phone_mapper import celex_disc, inventory
+
+celex_disc.disc_to_ipa['nld']['w']     # 'ʋ'
+celex_disc.celex_to_ipa['nld']['Q:']   # 'ɔː' (zone)
+inventory.ipa_inventory['nld']['œy']   # 'diphthong'
+inventory.ipa_sources['nld']['œy']     # tables that produce the label
+inventory.normalize('ʏ', 'nld')        # 'ʉ' (older MAUS Dutch label)
+```
+
+Each language's tables may only produce labels in that language's
+inventory, and aliases are per language, so a change for one language
+cannot affect another. Labels use one notation: NFC, IPA g (U+0261, not
+the keyboard g U+0067), and a tie bar on every affricate (`d͡ʒ`). Reviewed
+languages have snapshot tests (`tests/snapshots/<iso>.json`); a deliberate
+change updates the snapshot in the same commit. The shared `disc_to_ipa`,
+`celex_to_ipa` and `sampa_to_ipa` tables are kept unchanged for now and
+will be replaced by the per-language tables
+(working notes).
 
 Module-level helpers:
 
@@ -102,7 +127,16 @@ Files directly in `data/` are the general mappings loaded by the
 example words for all languages under one key per language — adding a
 language means adding a key to that file. Each remaining subfolder
 (`data/arpabet/`, `data/cgn/`, `data/baldey/`, `data/coolest/`,
-`data/maus/`) belongs to the module of the same name, not to the `Mapper`.
+`data/maus/`, `data/celex/` for `celex_disc`, `data/inventory/`) belongs to
+the module of the same name, not to the `Mapper`.
+
+`data/celex/<iso>.json` and `data/inventory/<iso>.json` are generated:
+`scripts/build_celex_disc.py` takes the shared CELEX tables, restricted to
+the language's DISC symbols, plus the reviewed
+`data_sources/celex/overrides_<iso>.tsv`; `scripts/build_inventory.py`
+collects every label the language's tables produce, types it from
+`ipa_to_definition`, and adds `data_sources/inventory/aliases_<iso>.tsv`.
+Run them after `build_maus_maps.py`.
 
 `data/maus/<iso>.json` holds `maus_sampa_to_ipa` and `ipa_to_maus_sampa`
 for one language. These files are generated from the BAS WebMAUS phoneme

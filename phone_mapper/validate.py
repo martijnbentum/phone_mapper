@@ -24,6 +24,7 @@ def validate(mapper=None):
         problems += [f'example words {language}: unknown ipa {ipa}'
             for ipa in words if ipa not in ipa_to_definition]
     problems += _check_maus()
+    problems += _check_inventories()
     return problems
 
 
@@ -104,3 +105,56 @@ def _domain(system, mappings, disc_to_ipa):
     if system == 'ipa': return ipa_to_definition
     if system == 'disc': return disc_to_ipa
     return mappings.get(f'{system}_to_ipa')
+
+
+UNTIED_AFFRICATES = ('tʃ', 'dʒ', 'ts', 'dz', 'pf', 'tɕ', 'dʑ')
+
+
+def language_tables(language):
+    '''Return {table name: produced labels} for one language.'''
+    from . import baldey, celex_disc, cgn, coolest, diphone, maus
+    from .mapper import ipa_to_example_words
+    if language == 'nld':
+        return {
+            'celex_disc': set(celex_disc.disc_to_ipa['nld'].values()),
+            'cgn': set(cgn.cgn_to_ipa.values()),
+            'baldey': set(baldey.baldey_to_ipa.values()),
+            'coolest': set(coolest.coolest_to_ipa.values()),
+            'diphone': set(diphone.to_ipa.values()),
+            'maus': set(maus.maus_sampa_to_ipa['nld'].values()),
+            'example_words': set(ipa_to_example_words['dutch']),
+        }
+    raise KeyError(language)
+
+
+def notation_problems(label):
+    '''Return the notation rules one label breaks.'''
+    import unicodedata
+    problems = []
+    if unicodedata.normalize('NFC', label) != label:
+        problems.append('not NFC')
+    if 'g' in label:
+        problems.append('keyboard g U+0067 instead of IPA g U+0261')
+    if label.rstrip('ː') in UNTIED_AFFRICATES:
+        problems.append('affricate without tie bar')
+    return problems
+
+
+def _check_inventories():
+    '''Each language's tables stay inside its inventory and notation.'''
+    from . import inventory
+    problems = []
+    for language in inventory.languages:
+        labels = inventory.ipa_inventory[language]
+        for table, produced in language_tables(language).items():
+            problems += [f'{language} {table}: {label!r} not in inventory'
+                for label in sorted(produced - set(labels))]
+        for label in labels:
+            problems += [f'{language} inventory {label!r}: {problem}'
+                for problem in notation_problems(label)]
+        for alias, label in inventory.ipa_aliases[language].items():
+            if label not in labels:
+                problems.append(f'{language} alias {alias!r} -> {label!r}')
+            if alias in labels:
+                problems.append(f'{language} alias {alias!r} is a label')
+    return problems

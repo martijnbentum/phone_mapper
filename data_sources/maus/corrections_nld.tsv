@@ -1,0 +1,7 @@
+maus	bas_ipa	ipa	reason
+w	w	ʋ	Dutch /w/ is labiodental, as in the Dutch legacy tables (CELEX, CGN): we, wij, worden
+i	i	iː	Dutch tense i is written iː in the Dutch legacy tables; MAUS Dutch has no i:, so nothing merges: niet, die, hier
+u	u	uː	Dutch tense u is written uː in the Dutch legacy tables; MAUS Dutch has no u:: moeten, goed, doen
+y	y	yː	Dutch tense y is written yː in the Dutch legacy tables; MAUS Dutch has no y:: nu, u, situatie
+ui	ui	œy	MAUS Dutch G2P writes the ui diphthong as ui (uit, huis, duidelijk; 14,548 of 14,598 canonical Common Voice tokens are ui words, oei is written u j); the MAU tier mostly writes 9y = œy for the same words
+Y	ʏ	ʉ	Dutch short u (put, bus) is ʉ in the Dutch legacy tables (CELEX, CGN, BALDEY)
