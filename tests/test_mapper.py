@@ -144,7 +144,7 @@ def test_maus_languages():
 def test_maus_sampa_to_ipa():
     assert maus.maus_sampa_to_ipa['eng']['aI'] == 'aɪ'
     assert maus.maus_sampa_to_ipa['eng']['D'] == 'ð'
-    assert maus.maus_sampa_to_ipa['nld']['EI'] == 'ɛɪ'
+    assert maus.maus_sampa_to_ipa['nld']['EI'] == 'ɛi'
 
 
 def test_maus_corrections():
@@ -174,7 +174,7 @@ def test_maus_normalised_notation():
 def test_maus_dutch_matches_bas_except_reviewed_corrections():
     # Dutch follows the Dutch legacy notation (2026-11 review)
     corrected = {'w': 'ʋ', 'i': 'iː', 'u': 'uː', 'y': 'yː', 'ui': 'œy',
-        'Y': 'ʉ'}
+        'Y': 'ʉ', 'EI': 'ɛi'}
     bas = maus.bas_maus_sampa_to_ipa['nld']
     for symbol, ipa in maus.maus_sampa_to_ipa['nld'].items():
         expected = corrected.get(symbol, unicodedata.normalize('NFC',

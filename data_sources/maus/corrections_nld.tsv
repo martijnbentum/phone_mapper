@@ -5,3 +5,4 @@ u	u	uː	Dutch tense u is written uː in the Dutch legacy tables; MAUS Dutch has 
 y	y	yː	Dutch tense y is written yː in the Dutch legacy tables; MAUS Dutch has no y:: nu, u, situatie
 ui	ui	œy	MAUS Dutch G2P writes the ui diphthong as ui (uit, huis, duidelijk; 14,548 of 14,598 canonical Common Voice tokens are ui words, oei is written u j); the MAU tier mostly writes 9y = œy for the same words
 Y	ʏ	ʉ	Dutch short u (put, bus) is ʉ in the Dutch legacy tables (CELEX, CGN, BALDEY)
+EI	ɛɪ	ɛi	Dutch ei/ij diphthong is ɛi (beide, bij, ei), as in the Dutch legacy tables and MAUS Ei; EI does not occur in Dutch Common Voice

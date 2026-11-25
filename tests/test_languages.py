@@ -46,7 +46,7 @@ def test_dutch_g_is_ipa_g_everywhere():
 
 @pytest.mark.parametrize('symbol,ipa', [
     ('w', 'ʋ'), ('i', 'iː'), ('u', 'uː'), ('y', 'yː'), ('ui', 'œy'),
-    ('Y', 'ʉ'), ('O:', 'ɔː')])
+    ('Y', 'ʉ'), ('O:', 'ɔː'), ('EI', 'ɛi'), ('Ei', 'ɛi')])
 def test_dutch_maus_follows_legacy(symbol, ipa):
     assert maus.maus_sampa_to_ipa['nld'][symbol] == ipa
 
