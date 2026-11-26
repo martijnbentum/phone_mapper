@@ -126,6 +126,13 @@ def test_german_labels_have_definitions():
     labels |= set(maus.maus_sampa_to_ipa['deu'].values()) - pauses
     assert labels - set(ipa_to_definition) == set()
 
+
+def test_german_example_words_cover_the_celex_labels():
+    from phone_mapper import ipa_to_example_words
+    words = ipa_to_example_words['deu']
+    assert set(words) == set(celex_disc.disc_to_ipa['deu'].values())
+    assert words['aɪ'] == 'weit' and words['aʊ'] == 'Haut'
+
 # ── inventories ───────────────────────────────────────────────────────────
 
 @pytest.mark.parametrize('language', inventory.languages)
