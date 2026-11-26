@@ -1,10 +1,11 @@
 '''Phone inventories, one per language.
 
 Each language's inventory is the set of IPA labels its tables may produce,
-with a type per label (vowel, diphthong, consonant, non-speech) and the
-tables that use it. Aliases map other spellings of a label (older table
-versions, other corpora) to the inventory label, per language: an alias in
-one language never affects another. Keyed by ISO 639-3 code.
+with a type per label (vowel, non-syllabic vowel, diphthong, consonant,
+non-speech) and the tables that use it. Aliases map other spellings of a
+label (older table versions, other corpora) to the inventory label, per
+language: an alias in one language never affects another. Keyed by ISO
+639-3 code.
 
 Built by scripts/build_inventory.py from the language's tables and
 data_sources/inventory/aliases_<iso>.tsv.
@@ -15,7 +16,7 @@ from .mapper import _load_json
 
 name = 'inventory'
 
-languages = ('nld',)
+languages = ('nld', 'deu')
 
 
 def _load():

@@ -1,0 +1,11 @@
+alias	label	reason
+g	ɡ	keyboard g U+0067 (shared CELEX table before 2026-11) -> IPA g U+0261
+pf	p͡f	untied affricate (shared CELEX table and maus.deu before 2026-11)
+ts	t͡s	untied affricate (shared CELEX table before 2026-11)
+tʃ	t͡ʃ	untied affricate (shared CELEX table before 2026-11)
+dʒ	d͡ʒ	untied affricate (shared CELEX table before 2026-11)
+ai	aɪ	native diphthong weit (CELEX German, shared table before 2026-11)
+au	aʊ	native diphthong Haut (CELEX German, shared table before 2026-11)
+ɔy	ɔʏ	native diphthong freut (CELEX German, shared table before 2026-11)
+ɑɪ	aɪ	loan diphthong Shylock (DISC 2 in the shared table before 2026-11)
+ʋ	w	loan w waterproof (DISC w in the shared table before 2026-11)

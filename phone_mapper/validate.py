@@ -124,6 +124,12 @@ def language_tables(language):
             'maus': set(maus.maus_sampa_to_ipa['nld'].values()),
             'example_words': set(ipa_to_example_words['nld']),
         }
+    if language == 'deu':
+        return {
+            'celex_disc': set(celex_disc.disc_to_ipa['deu'].values()),
+            'maus': set(maus.maus_sampa_to_ipa['deu'].values()),
+            'example_words': set(ipa_to_example_words['deu']),
+        }
     raise KeyError(language)
 
 

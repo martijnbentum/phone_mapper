@@ -8,8 +8,8 @@ Run it after build_celex_disc.py and build_maus_maps.py. Per language:
 
 1. Collect every label the language's tables produce (SOURCES below).
 2. Type each label from phone_mapper/data/ipa_to_definition.json:
-   'diphthong' or 'vowel' when the definition says so, 'consonant'
-   otherwise; MAUS pause and noise labels are 'non-speech'. The build fails
+   'diphthong', 'non-syllabic vowel' or 'vowel' when the definition says
+   so, 'consonant' otherwise; MAUS pause and noise labels are 'non-speech'. The build fails
    for a label without a definition.
 3. Add data_sources/inventory/aliases_<iso>.tsv: other spellings of a label
    (older table versions, other corpora) mapped to the inventory label.
@@ -41,6 +41,11 @@ SOURCES = {
         'maus': maus.maus_sampa_to_ipa['nld'].values(),
         'example_words': ipa_to_example_words['nld'].keys(),
     },
+    'deu': lambda: {
+        'celex_disc': celex_disc.disc_to_ipa['deu'].values(),
+        'maus': maus.maus_sampa_to_ipa['deu'].values(),
+        'example_words': ipa_to_example_words['deu'].keys(),
+    },
 }
 
 
@@ -51,6 +56,8 @@ def label_type(label):
     if definition is None:
         raise ValueError(f'no definition for {label!r}')
     if 'diphthong' in definition: return 'diphthong'
+    if 'non-syllabic' in definition and 'vowel' in definition:
+        return 'non-syllabic vowel'
     if 'vowel' in definition: return 'vowel'
     return 'consonant'
 

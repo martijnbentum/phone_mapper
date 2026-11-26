@@ -169,6 +169,18 @@ def test_notation_rules():
     assert notation_problems('t͡ʃ') == []
 
 
+def test_german_inventory_types_and_aliases():
+    labels = inventory.ipa_inventory['deu']
+    assert labels['ɐ̯'] == 'non-syllabic vowel'
+    assert labels['ɐ'] == 'vowel'
+    assert labels['aɪ'] == 'diphthong' and labels['p͡f'] == 'consonant'
+    assert {'ʀ', 'ʎ', 'ʁ', 'r'} <= set(labels)
+    for alias, label in (('g', IPA_G), ('pf', 'p͡f'), ('tʃ', 't͡ʃ'),
+            ('ai', 'aɪ'), ('au', 'aʊ'), ('ɔy', 'ɔʏ'), ('ɑɪ', 'aɪ'),
+            ('ʋ', 'w')):
+        assert inventory.normalize(alias, 'deu') == label
+
+
 # ── snapshots: reviewed languages must not change by accident ─────────────
 # A deliberate change updates tests/snapshots/<iso>.json in the same commit:
 #     .venv/bin/python -c "from tests.test_languages import write_snapshot;
