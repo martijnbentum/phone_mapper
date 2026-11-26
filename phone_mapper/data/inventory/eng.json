@@ -1,0 +1,597 @@
+{
+ "labels": {
+  "(.)": "non-speech",
+  "(..)": "non-speech",
+  "(...)": "non-speech",
+  "a": "vowel",
+  "ae": "diphthong",
+  "aɪ": "diphthong",
+  "aʊ": "diphthong",
+  "b": "consonant",
+  "d": "consonant",
+  "d͡ʒ": "consonant",
+  "e": "vowel",
+  "eə": "diphthong",
+  "eɪ": "diphthong",
+  "eː": "vowel",
+  "f": "consonant",
+  "h": "consonant",
+  "i": "vowel",
+  "iə": "diphthong",
+  "iː": "vowel",
+  "iːə": "diphthong",
+  "j": "consonant",
+  "k": "consonant",
+  "l": "consonant",
+  "l̩": "consonant",
+  "m": "consonant",
+  "m̩": "consonant",
+  "n": "consonant",
+  "n̩": "consonant",
+  "o": "vowel",
+  "oe": "diphthong",
+  "oə": "diphthong",
+  "oɪ": "diphthong",
+  "oʊ": "diphthong",
+  "oː": "vowel",
+  "p": "consonant",
+  "s": "consonant",
+  "t": "consonant",
+  "t͡ʃ": "consonant",
+  "u": "vowel",
+  "uː": "vowel",
+  "v": "consonant",
+  "w": "consonant",
+  "x": "consonant",
+  "z": "consonant",
+  "ã": "vowel",
+  "æ": "vowel",
+  "æo": "diphthong",
+  "æɔ": "diphthong",
+  "æɪ": "diphthong",
+  "æ̃": "vowel",
+  "æ̃ː": "vowel",
+  "ç": "consonant",
+  "ð": "consonant",
+  "õ": "vowel",
+  "ŋ": "consonant",
+  "ŋ̩": "consonant",
+  "ɐ": "vowel",
+  "ɐː": "vowel",
+  "ɑ": "vowel",
+  "ɑe": "diphthong",
+  "ɑː": "vowel",
+  "ɑ̃ː": "vowel",
+  "ɒ": "vowel",
+  "ɒɪ": "diphthong",
+  "ɒ̃ː": "vowel",
+  "ɔ": "vowel",
+  "ɔe": "diphthong",
+  "ɔə": "diphthong",
+  "ɔɛ": "diphthong",
+  "ɔɪ": "diphthong",
+  "ɔː": "vowel",
+  "ɔ̃": "vowel",
+  "ə": "vowel",
+  "əʉ": "diphthong",
+  "əʊ": "diphthong",
+  "ə̃": "vowel",
+  "ɚ": "vowel",
+  "ɛ": "vowel",
+  "ɛə": "diphthong",
+  "ɛ̃": "vowel",
+  "ɜː": "vowel",
+  "ɝ": "vowel",
+  "ɡ": "consonant",
+  "ɦ": "consonant",
+  "ɨ": "vowel",
+  "ɪ": "vowel",
+  "ɪiː": "diphthong",
+  "ɪə": "diphthong",
+  "ɹ": "consonant",
+  "ɾ": "consonant",
+  "ɾ̃": "consonant",
+  "ʃ": "consonant",
+  "ʉ": "vowel",
+  "ʉː": "vowel",
+  "ʊ": "vowel",
+  "ʊə": "diphthong",
+  "ʊʉ": "diphthong",
+  "ʌ": "vowel",
+  "ʌi": "diphthong",
+  "ʌə": "diphthong",
+  "ʌʉ": "diphthong",
+  "ʌʊ": "diphthong",
+  "ʍ": "consonant",
+  "ʒ": "consonant",
+  "ʔ": "consonant",
+  "ʳ": "consonant",
+  "θ": "consonant",
+  "ẽ": "vowel"
+ },
+ "sources": {
+  "(.)": [
+   "maus"
+  ],
+  "(..)": [
+   "maus"
+  ],
+  "(...)": [
+   "maus"
+  ],
+  "a": [
+   "maus"
+  ],
+  "ae": [
+   "maus"
+  ],
+  "aɪ": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "aʊ": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "b": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "d": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "d͡ʒ": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "e": [
+   "maus"
+  ],
+  "eə": [
+   "maus"
+  ],
+  "eɪ": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "eː": [
+   "maus"
+  ],
+  "f": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "h": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "i": [
+   "arpabet",
+   "maus"
+  ],
+  "iə": [
+   "maus"
+  ],
+  "iː": [
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "iːə": [
+   "maus"
+  ],
+  "j": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "k": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "l": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "l̩": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "m": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "m̩": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "n": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "n̩": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "o": [
+   "maus"
+  ],
+  "oe": [
+   "maus"
+  ],
+  "oə": [
+   "maus"
+  ],
+  "oɪ": [
+   "maus"
+  ],
+  "oʊ": [
+   "arpabet"
+  ],
+  "oː": [
+   "maus"
+  ],
+  "p": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "s": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "t": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "t͡ʃ": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "u": [
+   "arpabet",
+   "maus"
+  ],
+  "uː": [
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "v": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "w": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "x": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "z": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "ã": [
+   "maus"
+  ],
+  "æ": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "æo": [
+   "maus"
+  ],
+  "æɔ": [
+   "maus"
+  ],
+  "æɪ": [
+   "maus"
+  ],
+  "æ̃": [
+   "celex_disc",
+   "example_words"
+  ],
+  "æ̃ː": [
+   "celex_disc",
+   "example_words"
+  ],
+  "ç": [
+   "maus"
+  ],
+  "ð": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "õ": [
+   "maus"
+  ],
+  "ŋ": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "ŋ̩": [
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "ɐ": [
+   "maus"
+  ],
+  "ɐː": [
+   "maus"
+  ],
+  "ɑ": [
+   "arpabet"
+  ],
+  "ɑe": [
+   "maus"
+  ],
+  "ɑː": [
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "ɑ̃ː": [
+   "celex_disc",
+   "example_words"
+  ],
+  "ɒ": [
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "ɒɪ": [
+   "maus"
+  ],
+  "ɒ̃ː": [
+   "celex_disc",
+   "example_words"
+  ],
+  "ɔ": [
+   "arpabet",
+   "maus"
+  ],
+  "ɔe": [
+   "maus"
+  ],
+  "ɔə": [
+   "maus"
+  ],
+  "ɔɛ": [
+   "maus"
+  ],
+  "ɔɪ": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "ɔː": [
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "ɔ̃": [
+   "maus"
+  ],
+  "ə": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "əʉ": [
+   "maus"
+  ],
+  "əʊ": [
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "ə̃": [
+   "maus"
+  ],
+  "ɚ": [
+   "maus"
+  ],
+  "ɛ": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "ɛə": [
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "ɛ̃": [
+   "maus"
+  ],
+  "ɜː": [
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "ɝ": [
+   "arpabet",
+   "maus"
+  ],
+  "ɡ": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "ɦ": [
+   "maus"
+  ],
+  "ɨ": [
+   "arpabet"
+  ],
+  "ɪ": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "ɪiː": [
+   "maus"
+  ],
+  "ɪə": [
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "ɹ": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "ɾ": [
+   "arpabet",
+   "maus"
+  ],
+  "ɾ̃": [
+   "arpabet"
+  ],
+  "ʃ": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "ʉ": [
+   "arpabet",
+   "maus"
+  ],
+  "ʉː": [
+   "maus"
+  ],
+  "ʊ": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "ʊə": [
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "ʊʉ": [
+   "maus"
+  ],
+  "ʌ": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "ʌi": [
+   "maus"
+  ],
+  "ʌə": [
+   "maus"
+  ],
+  "ʌʉ": [
+   "maus"
+  ],
+  "ʌʊ": [
+   "maus"
+  ],
+  "ʍ": [
+   "arpabet",
+   "maus"
+  ],
+  "ʒ": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "ʔ": [
+   "arpabet",
+   "maus"
+  ],
+  "ʳ": [
+   "celex_disc",
+   "example_words"
+  ],
+  "θ": [
+   "arpabet",
+   "celex_disc",
+   "example_words",
+   "maus"
+  ],
+  "ẽ": [
+   "maus"
+  ]
+ },
+ "aliases": {
+  "g": "ɡ",
+  "tʃ": "t͡ʃ",
+  "dʒ": "d͡ʒ",
+  "r": "ɹ",
+  "*": "ʳ",
+  "ɑɪ": "aɪ",
+  "ai": "aɪ",
+  "ʋ": "w"
+ }
+}

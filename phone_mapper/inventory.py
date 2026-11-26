@@ -16,7 +16,7 @@ from .mapper import _load_json
 
 name = 'inventory'
 
-languages = ('nld', 'deu')
+languages = ('nld', 'deu', 'eng')
 
 
 def _load():

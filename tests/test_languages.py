@@ -5,8 +5,8 @@ from pathlib import Path
 
 import pytest
 
-from phone_mapper import (baldey, celex_disc, cgn, coolest, diphone,
-    inventory, maus)
+from phone_mapper import (arpabet, baldey, celex_disc, cgn, coolest,
+    diphone, inventory, maus)
 from phone_mapper.validate import language_tables, notation_problems
 
 SNAPSHOTS = Path(__file__).parent / 'snapshots'
@@ -16,7 +16,7 @@ KEYBOARD_G = 'g'
 
 def table_hashes(language):
     '''Return {table: sha256} of every table that defines a language.'''
-    if language not in ('nld', 'deu'):
+    if language not in ('nld', 'deu', 'eng'):
         raise KeyError(language)
     tables = {
         'celex_disc': {key: getattr(celex_disc, key)[language] for key in
@@ -30,6 +30,10 @@ def table_hashes(language):
             'baldey': baldey.baldey_to_ipa,
             'coolest': coolest.coolest_to_ipa,
             'diphone': diphone.to_ipa})
+    if language == 'eng':
+        tables['arpabet'] = {key: getattr(arpabet, key) for key in
+            ('arpabet_to_ipa', 'arpabet_to_disc', 'disc_to_arpabet_nearest',
+            'arpabet_to_disc_nearest')}
     return {name: hashlib.sha256(json.dumps(table, ensure_ascii=False,
         sort_keys=True).encode()).hexdigest() for name, table in tables.items()}
 
@@ -209,6 +213,23 @@ def test_german_inventory_types_and_aliases():
         assert inventory.normalize(alias, 'deu') == label
 
 
+def test_english_inventory_types_and_aliases():
+    labels = inventory.ipa_inventory['eng']
+    assert labels['ʳ'] == 'consonant' and labels['ɹ'] == 'consonant'
+    assert labels['aɪ'] == 'diphthong' and labels['ə̃'] == 'vowel'
+    assert 'r' not in labels
+    for alias, label in (('g', IPA_G), ('tʃ', 't͡ʃ'), ('r', 'ɹ'),
+            ('*', 'ʳ'), ('ɑɪ', 'aɪ'), ('ai', 'aɪ'), ('ʋ', 'w')):
+        assert inventory.normalize(alias, 'eng') == label
+
+
+def test_english_example_words_cover_the_celex_labels():
+    from phone_mapper import ipa_to_example_words
+    words = ipa_to_example_words['eng']
+    assert set(words) == set(celex_disc.disc_to_ipa['eng'].values())
+    assert words['ɹ'] == 'rat' and words['ʳ'] == 'father'
+
+
 # ── snapshots: reviewed languages must not change by accident ─────────────
 # A deliberate change updates tests/snapshots/<iso>.json in the same commit:
 #     .venv/bin/python -c "from tests.test_languages import write_snapshot;
@@ -219,7 +240,7 @@ def write_snapshot(language):
     path.write_text(json.dumps(table_hashes(language), indent=1) + '\n')
 
 
-@pytest.mark.parametrize('language', ['nld', 'deu'])
+@pytest.mark.parametrize('language', ['nld', 'deu', 'eng'])
 def test_reviewed_language_snapshot(language):
     expected = json.loads((SNAPSHOTS / f'{language}.json').read_text())
     assert table_hashes(language) == expected

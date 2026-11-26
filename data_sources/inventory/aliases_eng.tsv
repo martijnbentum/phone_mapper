@@ -1,0 +1,9 @@
+alias	label	reason
+g	ɡ	keyboard g U+0067 (shared CELEX table and ARPAbet before 2026-11) -> IPA g U+0261
+tʃ	t͡ʃ	untied affricate (shared CELEX table and ARPAbet before 2026-11)
+dʒ	d͡ʒ	untied affricate (shared CELEX table and ARPAbet before 2026-11)
+r	ɹ	English r (rat) in the CELEX guide and the shared table before 2026-11
+*	ʳ	possible linking r (car, father): the CELEX guide's own symbol
+ɑɪ	aɪ	buy (DISC 2) in the shared table before 2026-11
+ai	aɪ	ARPAbet AY before 2026-11
+ʋ	w	DISC w in the shared table before 2026-11 (the Dutch value)
