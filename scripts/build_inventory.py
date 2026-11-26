@@ -10,8 +10,9 @@ Run it after build_celex_disc.py and build_maus_maps.py. Per language:
 2. Type each label from phone_mapper/data/ipa_to_definition.json:
    'diphthong', 'non-syllabic vowel' or 'vowel' when the definition says
    so, 'consonant' otherwise (remarks in parentheses are ignored: "possible
-   linking r (pronounced only before a vowel)" is a consonant); MAUS pause and noise labels are 'non-speech'. The build fails
-   for a label without a definition.
+   linking r (pronounced only before a vowel)" is a consonant); MAUS pause
+   and noise labels are 'non-speech'. The build fails for a label without
+   a definition.
 3. Add data_sources/inventory/aliases_<iso>.tsv: other spellings of a label
    (older table versions, other corpora) mapped to the inventory label.
    The build fails if an alias target is not in the inventory or an alias
