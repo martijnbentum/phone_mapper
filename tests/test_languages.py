@@ -118,6 +118,14 @@ def test_german_celex_labels_follow_notation_rules():
 def test_german_maus(symbol, ipa):
     assert maus.maus_sampa_to_ipa['deu'][symbol] == ipa
 
+
+def test_german_labels_have_definitions():
+    from phone_mapper import ipa_to_definition
+    pauses = {'(.)', '(..)', '(...)'}
+    labels = set(celex_disc.disc_to_ipa['deu'].values())
+    labels |= set(maus.maus_sampa_to_ipa['deu'].values()) - pauses
+    assert labels - set(ipa_to_definition) == set()
+
 # ── inventories ───────────────────────────────────────────────────────────
 
 @pytest.mark.parametrize('language', inventory.languages)

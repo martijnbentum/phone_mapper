@@ -7,7 +7,7 @@ from phone_mapper import (
 )
 from phone_mapper import arpabet, baldey, cgn, coolest, diphone, maus
 
-N_IPA = 112
+N_IPA = 128
 
 
 @pytest.fixture(scope='module')

@@ -110,5 +110,21 @@
   "ɛ̃": "nasalized open-mid front unrounded vowel",
   "ɛ̃ː": "nasalized open-mid front unrounded vowel long",
   "ɲ": "voiced palatal nasal",
-  "y": "close front rounded vowel"
+  "y": "close front rounded vowel",
+  "aɪ": "open front to near-close near-front diphthong",
+  "ɔʏ": "open-mid back to near-close near-front rounded diphthong",
+  "p͡f": "voiceless labiodental affricate",
+  "t͡s": "voiceless alveolar affricate",
+  "ç": "voiceless palatal fricative",
+  "ʁ": "voiced uvular fricative",
+  "ʀ": "voiced uvular trill",
+  "ʎ": "voiced palatal lateral",
+  "e": "close-mid front unrounded vowel",
+  "o": "close-mid back rounded vowel",
+  "ø": "close-mid front rounded vowel",
+  "ɐ": "near-open central vowel",
+  "ɐ̯": "non-syllabic near-open central vowel",
+  "ã": "nasalized open front unrounded vowel",
+  "ẽ": "nasalized close-mid front unrounded vowel",
+  "õ": "nasalized close-mid back rounded vowel"
 }
