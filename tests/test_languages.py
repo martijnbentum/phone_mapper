@@ -71,6 +71,46 @@ def test_dutch_celex_tables_are_exact_inverses():
         assert {ipa: symbol for symbol, ipa in table.items()} == back
 
 
+# ── German review decisions (2026-11): CELEX ──────────────────────────────
+
+@pytest.mark.parametrize('disc,ipa', [
+    ('g', IPA_G), ('w', 'w'), ('r', 'r'), ('x', 'x'), ('/', 'œ'),
+    ('U', 'ʊ'), ('+', 'p͡f'), ('=', 't͡s'), ('J', 't͡ʃ'), ('_', 'd͡ʒ'),
+    ('W', 'aɪ'), ('2', 'aɪ'), ('B', 'aʊ'), ('6', 'aʊ'), ('X', 'ɔʏ'),
+    ('4', 'ɔɪ'), ('1', 'eɪ')])
+def test_german_celex_disc(disc, ipa):
+    assert celex_disc.disc_to_ipa['deu'][disc] == ipa
+
+
+@pytest.mark.parametrize('celex,ipa', [
+    ('Q', 'œ'), ('U', 'ʊ'), ('pf', 'p͡f'), ('ai', 'aɪ'), ('aI', 'aɪ'),
+    ('Oy', 'ɔʏ'), ('Q~:', 'œ̃ː')])
+def test_german_celex_tokens_follow_the_guide(celex, ipa):
+    assert celex_disc.celex_to_ipa['deu'][celex] == ipa
+
+
+def test_german_loan_diphthongs_merge_into_native_ones():
+    assert celex_disc.ipa_to_disc['deu']['aɪ'] == 'W'
+    assert celex_disc.ipa_to_disc['deu']['aʊ'] == 'B'
+    assert celex_disc.ipa_to_celex['deu']['aɪ'] == 'ai'
+    assert celex_disc.ipa_to_celex['deu']['aʊ'] == 'au'
+
+
+def test_german_celex_tables_are_inverses_apart_from_merges():
+    merged = {'disc_to_ipa': {'2', '6'}, 'celex_to_ipa': {'aI', 'aU'}}
+    for forward, inverse in (('disc_to_ipa', 'ipa_to_disc'),
+            ('celex_to_ipa', 'ipa_to_celex')):
+        table = getattr(celex_disc, forward)['deu']
+        back = getattr(celex_disc, inverse)['deu']
+        assert {ipa: symbol for symbol, ipa in table.items()
+            if symbol not in merged[forward]} == back
+
+
+def test_german_celex_labels_follow_notation_rules():
+    for ipa in celex_disc.disc_to_ipa['deu'].values():
+        assert notation_problems(ipa) == [], ipa
+
+
 # ── inventories ───────────────────────────────────────────────────────────
 
 @pytest.mark.parametrize('language', inventory.languages)

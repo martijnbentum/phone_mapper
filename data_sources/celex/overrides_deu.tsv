@@ -1,0 +1,10 @@
+disc	source_ipa	ipa	reason
+r	ʀ, r	r	CELEX's documented cover symbol for uvular and alveolar r; MAUS splits it by context (ɐ̯, ʁ, ɐ), which is the consumer's job
+x	x, ç	x	CELEX's documented cover symbol for ach and ich sounds (Bach, ich)
++	pf	p͡f	affricates carry a tie bar (Pferd)
+=	ts	t͡s	affricates carry a tie bar (Zahl)
+J	ʧ	t͡ʃ	affricates carry a tie bar instead of a ligature (Matsch)
+_	ʤ	d͡ʒ	affricates carry a tie bar instead of a ligature (Gin)
+W	ai	aɪ	native diphthong (weit) is spelled aɪ, as in MAUS (same sound in ~100% of Common Voice tokens); merges with loan 2
+B	au	aʊ	native diphthong (Haut) is spelled aʊ, as in MAUS; merges with loan 6
+X	ɔy	ɔʏ	native diphthong (freut) is spelled ɔʏ, as in MAUS

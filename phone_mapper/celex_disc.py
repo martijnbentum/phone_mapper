@@ -11,13 +11,14 @@ tables, keyed by ISO 639-3 code:
 Each table holds only the symbols that occur in that language's CELEX
 word forms. Labels follow the language's inventory
 (phone_mapper.inventory). Built by scripts/build_celex_disc.py from the
-shared CELEX tables plus data_sources/celex/overrides_<iso>.tsv.
+source tables in data_sources/celex/ (the German guide for deu, the shared
+CELEX tables for nld) plus the reviewed overrides.
 '''
 from .mapper import _load_json
 
 name = 'celex_disc'
 
-languages = ('nld',)
+languages = ('nld', 'deu')
 
 
 def _load_tables():
