@@ -46,6 +46,23 @@ coolest.coolest_to_ipa['i']     # 'iː'
 diphone.to_ipa['sh']            # 'ʃ'
 ```
 
+ARPAbet follows the usual ARPAbet -> IPA conversion: American vowel
+qualities without length marks. MAUS English and CELEX English write the
+same vowels differently, so comparing CMUdict transcriptions with MAUS
+alignments needs a mapping step; the labels do not match one to one:
+
+| vowel (example) | ARPAbet | MAUS English (BAS, US and GB) | CELEX English |
+| --- | --- | --- | --- |
+| bean | `IY` `i` | `iː` | `iː` |
+| boon | `UW` `u` | `uː` | `uː` |
+| balm; bot (US) | `AA` `ɑ` | `ɑː`; `ɒ` | `ɑː`; `ɒ` |
+| caught, story | `AO` `ɔ` | `ɔː` | `ɔː` |
+| bird | `ER` `ɝ` | `ɜː`, US `ɝ` | `ɜː` |
+| boat | `OW` `oʊ` | `əʊ` | `əʊ` |
+
+`AA` covers both balm and (American) bot, which MAUS and CELEX split into
+`ɑː` and `ɒ`, so no single relabelling makes the two agree.
+
 WebMAUS alignments (SAMPA output) have one table per language, keyed by
 ISO 639-3 code (`nld`, `eng`, `fra`, `deu`, `hun`, `ita`, `pol`, `spa`):
 
