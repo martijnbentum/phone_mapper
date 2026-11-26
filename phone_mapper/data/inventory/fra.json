@@ -1,0 +1,258 @@
+{
+ "labels": {
+  "(.)": "non-speech",
+  "(..)": "non-speech",
+  "(...)": "non-speech",
+  "a": "vowel",
+  "b": "consonant",
+  "d": "consonant",
+  "e": "vowel",
+  "f": "consonant",
+  "i": "vowel",
+  "j": "consonant",
+  "k": "consonant",
+  "l": "consonant",
+  "m": "consonant",
+  "n": "consonant",
+  "o": "vowel",
+  "p": "consonant",
+  "s": "consonant",
+  "t": "consonant",
+  "u": "vowel",
+  "v": "consonant",
+  "w": "consonant",
+  "x": "consonant",
+  "y": "vowel",
+  "z": "consonant",
+  "ð": "consonant",
+  "ø": "vowel",
+  "ŋ": "consonant",
+  "œ": "vowel",
+  "œ̃": "vowel",
+  "ɑ": "vowel",
+  "ɑ̃": "vowel",
+  "ɔ": "vowel",
+  "ɔ̃": "vowel",
+  "ə": "vowel",
+  "ɛ": "vowel",
+  "ɛ̃": "vowel",
+  "ɡ": "consonant",
+  "ɥ": "consonant",
+  "ɲ": "consonant",
+  "ʁ": "consonant",
+  "ʃ": "consonant",
+  "ʒ": "consonant",
+  "ʔ": "consonant",
+  "θ": "consonant"
+ },
+ "sources": {
+  "(.)": [
+   "maus"
+  ],
+  "(..)": [
+   "maus"
+  ],
+  "(...)": [
+   "maus"
+  ],
+  "a": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "b": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "d": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "e": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "f": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "i": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "j": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "k": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "l": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "m": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "n": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "o": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "p": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "s": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "t": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "u": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "v": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "w": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "x": [
+   "example_words",
+   "lexique"
+  ],
+  "y": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "z": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "ð": [
+   "maus"
+  ],
+  "ø": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "ŋ": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "œ": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "œ̃": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "ɑ": [
+   "maus"
+  ],
+  "ɑ̃": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "ɔ": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "ɔ̃": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "ə": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "ɛ": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "ɛ̃": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "ɡ": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "ɥ": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "ɲ": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "ʁ": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "ʃ": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "ʒ": [
+   "example_words",
+   "lexique",
+   "maus"
+  ],
+  "ʔ": [
+   "maus"
+  ],
+  "θ": [
+   "maus"
+  ]
+ },
+ "aliases": {
+  "g": "ɡ"
+ }
+}

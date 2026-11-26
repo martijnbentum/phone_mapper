@@ -6,7 +6,7 @@ from pathlib import Path
 import pytest
 
 from phone_mapper import (arpabet, baldey, celex_disc, cgn, coolest,
-    diphone, inventory, maus)
+    diphone, inventory, lexique, maus)
 from phone_mapper.validate import language_tables, notation_problems
 
 SNAPSHOTS = Path(__file__).parent / 'snapshots'
@@ -16,15 +16,18 @@ KEYBOARD_G = 'g'
 
 def table_hashes(language):
     '''Return {table: sha256} of every table that defines a language.'''
-    if language not in ('nld', 'deu', 'eng'):
+    if language not in ('nld', 'deu', 'eng', 'fra'):
         raise KeyError(language)
     tables = {
-        'celex_disc': {key: getattr(celex_disc, key)[language] for key in
-            ('disc_to_ipa', 'celex_to_ipa')},
         'maus': maus.maus_sampa_to_ipa[language],
         'inventory': {'labels': inventory.ipa_inventory[language],
             'aliases': inventory.ipa_aliases[language]},
     }
+    if language in celex_disc.languages:
+        tables['celex_disc'] = {key: getattr(celex_disc, key)[language]
+            for key in ('disc_to_ipa', 'celex_to_ipa')}
+    if language == 'fra':
+        tables['lexique'] = lexique.lexique_to_ipa['fra']
     if language == 'nld':
         tables.update({'cgn': cgn.cgn_to_ipa,
             'baldey': baldey.baldey_to_ipa,
@@ -230,6 +233,40 @@ def test_english_example_words_cover_the_celex_labels():
     assert words['ɹ'] == 'rat' and words['ʳ'] == 'father'
 
 
+# ── French: Lexique 3.83 phon (review) ───────────────────────
+
+@pytest.mark.parametrize('symbol, ipa', [('N', 'ɲ'), ('G', 'ŋ'),
+    ('@', 'ɑ̃'), ('°', 'ə'), ('8', 'ɥ'), ('5', 'ɛ̃'), ('1', 'œ̃'),
+    ('§', 'ɔ̃'), ('R', 'ʁ'), ('g', IPA_G), ('x', 'x')])
+def test_french_lexique(symbol, ipa):
+    assert lexique.lexique_to_ipa['fra'][symbol] == ipa
+
+
+def test_french_lexique_tables_are_exact_inverses():
+    forward = lexique.lexique_to_ipa['fra']
+    back = lexique.ipa_to_lexique['fra']
+    assert {ipa: s for s, ipa in forward.items()} == back
+
+
+def test_french_lexique_matches_maus_labels():
+    lexique_labels = set(lexique.lexique_to_ipa['fra'].values())
+    maus_labels = set(maus.maus_sampa_to_ipa['fra'].values())
+    assert lexique_labels - maus_labels == {'x'}
+
+
+def test_french_inventory_types_and_aliases():
+    labels = inventory.ipa_inventory['fra']
+    assert labels['ɥ'] == 'consonant' and labels['œ̃'] == 'vowel'
+    assert inventory.normalize('g', 'fra') == IPA_G
+
+
+def test_french_example_words_cover_the_lexique_labels():
+    from phone_mapper import ipa_to_example_words
+    words = ipa_to_example_words['fra']
+    assert set(words) == set(lexique.lexique_to_ipa['fra'].values())
+    assert words['ɲ'] == 'agneau' and words['ɑ̃'] == 'chanter'
+
+
 # ── snapshots: reviewed languages must not change by accident ─────────────
 # A deliberate change updates tests/snapshots/<iso>.json in the same commit:
 #     .venv/bin/python -c "from tests.test_languages import write_snapshot;
@@ -240,7 +277,7 @@ def write_snapshot(language):
     path.write_text(json.dumps(table_hashes(language), indent=1) + '\n')
 
 
-@pytest.mark.parametrize('language', ['nld', 'deu', 'eng'])
+@pytest.mark.parametrize('language', ['nld', 'deu', 'eng', 'fra'])
 def test_reviewed_language_snapshot(language):
     expected = json.loads((SNAPSHOTS / f'{language}.json').read_text())
     assert table_hashes(language) == expected

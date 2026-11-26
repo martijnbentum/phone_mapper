@@ -112,7 +112,8 @@ UNTIED_AFFRICATES = ('tʃ', 'dʒ', 'ts', 'dz', 'pf', 'tɕ', 'dʑ')
 
 def language_tables(language):
     '''Return {table name: produced labels} for one language.'''
-    from . import arpabet, baldey, celex_disc, cgn, coolest, diphone, maus
+    from . import (arpabet, baldey, celex_disc, cgn, coolest, diphone,
+        lexique, maus)
     from .mapper import ipa_to_example_words
     if language == 'nld':
         return {
@@ -136,6 +137,12 @@ def language_tables(language):
             'maus': set(maus.maus_sampa_to_ipa['eng'].values()),
             'arpabet': set(arpabet.arpabet_to_ipa.values()),
             'example_words': set(ipa_to_example_words['eng']),
+        }
+    if language == 'fra':
+        return {
+            'lexique': set(lexique.lexique_to_ipa['fra'].values()),
+            'maus': set(maus.maus_sampa_to_ipa['fra'].values()),
+            'example_words': set(ipa_to_example_words['fra']),
         }
     raise KeyError(language)
 

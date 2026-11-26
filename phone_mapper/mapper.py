@@ -58,7 +58,7 @@ celex_set = list(celex_to_ipa.keys())
 disc_to_ipa, ipa_to_disc = _load_mapping_pair('disc_to_ipa.json')
 disc_set = list(disc_to_ipa.keys())
 
-example_word_languages = ('nld', 'eng', 'deu')
+example_word_languages = ('nld', 'eng', 'deu', 'fra')
 ipa_to_example_words = {language: _load_json(f'example_words/{language}.json')
     for language in example_word_languages}
 

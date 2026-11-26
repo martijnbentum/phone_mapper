@@ -104,6 +104,18 @@ inventory.ipa_sources['nld']['œy']     # tables that produce the label
 inventory.normalize('ʉ', 'nld')        # 'ʏ' (older legacy Dutch label)
 ```
 
+French has no CELEX; its source lexicon is Lexique 3.83, whose `phon`
+code looks like SAMPA but differs (`N` is ɲ, `@` is ɑ̃, `°` is schwa).
+Its labels equal the MAUS French labels:
+
+```python
+from phone_mapper import lexique
+
+lexique.lexique_to_ipa['fra']['N']     # 'ɲ' (agneau)
+lexique.lexique_to_ipa['fra']['@']     # 'ɑ̃' (chanter)
+lexique.ipa_to_lexique['fra']['ʁ']     # 'R'
+```
+
 Each language's tables may only produce labels in that language's
 inventory, and aliases are per language, so a change for one language
 cannot affect another. Labels use one notation: NFC, IPA g (U+0261, not
@@ -142,11 +154,12 @@ from the filename.
 
 Files directly in `data/` are the general mappings loaded by the
 `Mapper`. `data/example_words/<iso>.json` holds the example words of one
-language (ISO 639-3 code: `nld`, `eng`, `deu`); the `Mapper` loads them
+language (ISO 639-3 code: `nld`, `eng`, `deu`, `fra`); the `Mapper` loads them
 as `ipa_to_example_words[iso]`, and adding a language means adding a file
 and its code to `mapper.example_word_languages`. Each remaining subfolder
 (`data/arpabet/`, `data/cgn/`, `data/baldey/`, `data/coolest/`,
-`data/maus/`, `data/celex/` for `celex_disc`, `data/inventory/`) belongs to
+`data/maus/`, `data/celex/` for `celex_disc`, `data/lexique/`,
+`data/inventory/`) belongs to
 the module of the same name, not to the `Mapper`.
 
 `data/celex/<iso>.json` and `data/inventory/<iso>.json` are generated:
@@ -155,7 +168,9 @@ the language's DISC symbols, plus the reviewed
 `data_sources/celex/overrides_<iso>.tsv`; `scripts/build_inventory.py`
 collects every label the language's tables produce, types it from
 `ipa_to_definition`, and adds `data_sources/inventory/aliases_<iso>.tsv`.
-Run them after `build_maus_maps.py`.
+Run them after `build_maus_maps.py`. `data/lexique/<iso>.json` is built
+by `scripts/build_lexique.py` from `data_sources/lexique/lexique_<iso>.tsv`
+(run it before `build_inventory.py`).
 
 `data/maus/<iso>.json` holds `maus_sampa_to_ipa` and `ipa_to_maus_sampa`
 for one language. These files are generated from the BAS WebMAUS phoneme

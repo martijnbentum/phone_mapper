@@ -1,0 +1,38 @@
+lexique	ipa	example	note
+p	p	pas	
+b	b	bon	
+t	t	tout	
+d	d	dans	
+k	k	quatre	
+g	ɡ	gare	IPA g U+0261; Lexique writes keyboard g U+0067
+f	f	fou	
+v	v	vin	
+s	s	sur	
+z	z	zéro	
+S	ʃ	chanter	
+Z	ʒ	jour	
+x	x	jerez	Spanish loans only (5 rows); kept
+m	m	mot	
+n	n	nez	
+N	ɲ	agneau	Lexique N is the palatal nasal (gn); in SAMPA/MAUS N is ŋ
+G	ŋ	parking	English loans (-ing)
+l	l	lit	
+R	ʁ	roue	
+j	j	lion	
+w	w	oiseau	
+8	ɥ	nuit	
+i	i	si	
+e	e	été	
+E	ɛ	fête	
+a	a	patte	Lexique has no ɑ (pâte = patte = pat)
+O	ɔ	pomme	
+o	o	mot	
+u	u	roue	
+y	y	vu	
+2	ø	deux	
+9	œ	peur	
+°	ə	le	schwa; in SAMPA/MAUS schwa is @
+5	ɛ̃	vin	
+1	œ̃	brun	rare (119 rows); kept apart from ɛ̃
+@	ɑ̃	chanter	Lexique @ is the nasal an; in SAMPA/MAUS @ is schwa
+§	ɔ̃	bon	

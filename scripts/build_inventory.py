@@ -28,7 +28,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from phone_mapper import (arpabet, baldey, celex_disc, cgn, coolest,  # noqa
-    diphone, ipa_to_definition, ipa_to_example_words, maus)
+    diphone, ipa_to_definition, ipa_to_example_words, lexique, maus)
 
 OUT = ROOT / 'phone_mapper' / 'data' / 'inventory'
 ALIASES = ROOT / 'data_sources' / 'inventory'
@@ -54,6 +54,11 @@ SOURCES = {
         'maus': maus.maus_sampa_to_ipa['eng'].values(),
         'arpabet': arpabet.arpabet_to_ipa.values(),
         'example_words': ipa_to_example_words['eng'].keys(),
+    },
+    'fra': lambda: {
+        'lexique': lexique.lexique_to_ipa['fra'].values(),
+        'maus': maus.maus_sampa_to_ipa['fra'].values(),
+        'example_words': ipa_to_example_words['fra'].keys(),
     },
 }
 
