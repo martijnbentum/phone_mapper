@@ -7,7 +7,7 @@ from phone_mapper import (
 )
 from phone_mapper import arpabet, baldey, cgn, coolest, diphone, maus
 
-N_IPA = 128
+N_IPA = 129
 
 
 @pytest.fixture(scope='module')
@@ -195,11 +195,46 @@ def test_maus_non_speech_labels():
 
 
 def test_arpabet_to_disc():
-    assert arpabet.arpabet_to_disc['AA'] == 'A'
+    assert arpabet.arpabet_to_disc['AA'] == '#'
+    assert arpabet.arpabet_to_disc['AY'] == '2'
+    assert arpabet.arpabet_to_disc['OW'] == '5'
     assert arpabet.arpabet_to_disc['M'] == 'm'
     assert arpabet.arpabet_to_disc['NG'] == 'N'
     assert arpabet.arpabet_to_disc['EN'] == 'H'
-    assert arpabet.disc_to_arpabet['C'] == 'NG'
+    assert 'UX' not in arpabet.arpabet_to_disc
+    assert arpabet.disc_to_arpabet['h'] == 'HH'
+
+
+def test_arpabet_spelling_follows_the_aligned_notation():
+    assert arpabet.arpabet_to_ipa['G'] == 'ɡ'
+    assert arpabet.arpabet_to_ipa['CH'] == 't͡ʃ'
+    assert arpabet.arpabet_to_ipa['JH'] == 'd͡ʒ'
+    assert arpabet.arpabet_to_ipa['AY'] == 'aɪ'
+    assert arpabet.arpabet_to_ipa['IY'] == 'i'
+
+
+def test_arpabet_exact_tables_are_inverses_apart_from_h():
+    for forward, inverse in (('arpabet_to_ipa', 'ipa_to_arpabet'),
+            ('arpabet_to_disc', 'disc_to_arpabet')):
+        table = getattr(arpabet, forward)
+        back = getattr(arpabet, inverse)
+        assert {v: k for k, v in table.items() if k != 'H'} == back
+
+
+@pytest.mark.parametrize('disc,arpa', [
+    ('Q', 'AA'), ('5', 'OW'), ('7', 'IH'), ('9', 'UW'), ('C', 'EN'),
+    ('R', 'R'), ('c', 'AE'), ('#', 'AA')])
+def test_arpabet_nearest_from_english_disc(disc, arpa):
+    assert arpabet.disc_to_arpabet_nearest[disc] == arpa
+
+
+def test_arpabet_nearest_tables_cover_every_symbol():
+    from phone_mapper import celex_disc
+    english = celex_disc.disc_to_ipa['eng']
+    assert set(arpabet.disc_to_arpabet_nearest) == set(english)
+    assert set(arpabet.ipa_to_arpabet_nearest) == set(english.values())
+    assert set(arpabet.arpabet_to_disc_nearest) == set(arpabet.arpabet_to_ipa)
+    assert arpabet.arpabet_to_disc_nearest['DX'] == 't'
 
 
 def test_arpabet_example_words():

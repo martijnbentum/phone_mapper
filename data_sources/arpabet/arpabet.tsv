@@ -1,0 +1,52 @@
+arpabet	ipa	disc	note
+AA	ɑ	#	balm; AA also covers American bot, which English CELEX writes Q (ɒ)
+AE	æ	{	
+AH	ʌ	V	
+AO	ɔ	$	
+AW	aʊ	6	
+AX	ə	@	
+AY	aɪ	2	
+EH	ɛ	E	
+ER	ɝ	3	American r-coloured vowel; English CELEX ɜː (burn)
+EY	eɪ	1	
+IH	ɪ	I	
+IX	ɨ		no English CELEX phone; see nearest
+IY	i	i	no length in ARPAbet; English CELEX iː
+OW	oʊ	5	American oʊ; English CELEX əʊ (no)
+OY	ɔɪ	4	
+UH	ʊ	U	
+UW	u	u	no length in ARPAbet; English CELEX uː
+UX	ʉ		no English CELEX phone; see nearest
+B	b	b	
+CH	t͡ʃ	J	
+D	d	d	
+DH	ð	D	
+DX	ɾ		no English CELEX phone; see nearest
+EL	l̩	P	
+EM	m̩	F	
+EN	n̩	H	
+F	f	f	
+G	ɡ	g	
+HH	h	h	
+H	h	h	variant of HH (CMUdict writes HH); the inverse points to HH
+JH	d͡ʒ	_	
+K	k	k	
+L	l	l	
+M	m	m	
+N	n	n	
+NX	ɾ̃		no English CELEX phone; see nearest
+NG	ŋ	N	
+P	p	p	
+Q	ʔ		no English CELEX phone; see nearest
+R	ɹ	r	
+S	s	s	
+SH	ʃ	S	
+T	t	t	
+TH	θ	T	
+V	v	v	
+W	w	w	
+WH	ʍ		no English CELEX phone; see nearest
+X	x	x	
+Y	j	j	
+Z	z	z	
+ZH	ʒ	Z	

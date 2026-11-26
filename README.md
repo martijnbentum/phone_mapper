@@ -38,7 +38,8 @@ diphone, MAUS) each live in their own module:
 ```python
 from phone_mapper import arpabet, baldey, cgn, coolest, diphone
 
-arpabet.arpabet_to_disc['AA']   # 'A'
+arpabet.arpabet_to_disc['AA']   # '#' (English CELEX DISC)
+arpabet.disc_to_arpabet_nearest['7']  # 'IH' (peer, CMUdict P IH1 R)
 arpabet.arpabet_to_example_words['IY']  # 'b(ea)t'
 cgn.cgn_to_ipa['A~']            # 'ɑ̃ː'
 baldey.baldey_to_disc['A+']     # 'M'

@@ -126,5 +126,6 @@
   "ɐ̯": "non-syllabic near-open central vowel",
   "ã": "nasalized open front unrounded vowel",
   "ẽ": "nasalized close-mid front unrounded vowel",
-  "õ": "nasalized close-mid back rounded vowel"
+  "õ": "nasalized close-mid back rounded vowel",
+  "ʳ": "possible linking r (pronounced only before a vowel)"
 }
