@@ -39,7 +39,7 @@ SOURCES = {
         'coolest': coolest.coolest_to_ipa.values(),
         'diphone': diphone.to_ipa.values(),
         'maus': maus.maus_sampa_to_ipa['nld'].values(),
-        'example_words': ipa_to_example_words['dutch'].keys(),
+        'example_words': ipa_to_example_words['nld'].keys(),
     },
 }
 

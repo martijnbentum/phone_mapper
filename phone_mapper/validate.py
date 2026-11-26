@@ -122,7 +122,7 @@ def language_tables(language):
             'coolest': set(coolest.coolest_to_ipa.values()),
             'diphone': set(diphone.to_ipa.values()),
             'maus': set(maus.maus_sampa_to_ipa['nld'].values()),
-            'example_words': set(ipa_to_example_words['dutch']),
+            'example_words': set(ipa_to_example_words['nld']),
         }
     raise KeyError(language)
 

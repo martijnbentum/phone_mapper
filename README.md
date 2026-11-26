@@ -27,8 +27,8 @@ mapper.ipa_to_sampa['tʃ']       # 'tS'
 mapper.celex_to_ipa['w']        # 'ʋ' (w is realised as ʋ in Dutch)
 
 # Example words per language:
-mapper.ipa_to_example_words['dutch']['p']    # 'put'
-mapper.ipa_to_example_words['german']['p']   # 'Pakt'
+mapper.ipa_to_example_words['nld']['p']    # 'put'
+mapper.ipa_to_example_words['deu']['p']    # 'Pakt'
 ```
 
 Phoneme sets tied to a particular language, corpus, or experiment
@@ -123,9 +123,10 @@ holds `disc_to_ipa` and `ipa_to_disc`); the loader derives the key names
 from the filename.
 
 Files directly in `data/` are the general mappings loaded by the
-`Mapper`, including `ipa_to_example_words.json`, which holds the
-example words for all languages under one key per language — adding a
-language means adding a key to that file. Each remaining subfolder
+`Mapper`. `data/example_words/<iso>.json` holds the example words of one
+language (ISO 639-3 code: `nld`, `eng`, `deu`); the `Mapper` loads them
+as `ipa_to_example_words[iso]`, and adding a language means adding a file
+and its code to `mapper.example_word_languages`. Each remaining subfolder
 (`data/arpabet/`, `data/cgn/`, `data/baldey/`, `data/coolest/`,
 `data/maus/`, `data/celex/` for `celex_disc`, `data/inventory/`) belongs to
 the module of the same name, not to the `Mapper`.

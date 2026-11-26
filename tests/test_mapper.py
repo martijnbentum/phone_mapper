@@ -207,9 +207,9 @@ def test_arpabet_example_words():
 
 
 def test_example_words(mapper):
-    assert mapper.ipa_to_example_words['dutch']['p'] == 'put'
-    assert mapper.ipa_to_example_words['english']['p'] == 'pat'
-    assert mapper.ipa_to_example_words['german']['p'] == 'Pakt'
+    assert mapper.ipa_to_example_words['nld']['p'] == 'put'
+    assert mapper.ipa_to_example_words['eng']['p'] == 'pat'
+    assert mapper.ipa_to_example_words['deu']['p'] == 'Pakt'
 
 
 # ── module-level lookups ───────────────────────────────────────────────────
@@ -239,7 +239,7 @@ def test_validate_no_problems(mapper):
 def test_validate_reports_problems():
     m = Mapper()
     m.sampa_to_ipa['zz'] = 'not-ipa'
-    m.ipa_to_example_words['dutch']['qq'] = 'word'
+    m.ipa_to_example_words['nld']['qq'] = 'word'
     problems = validate(m)
     assert any('zz' in p for p in problems)
     assert any('qq' in p for p in problems)
@@ -248,9 +248,9 @@ def test_validate_reports_problems():
 def test_instances_are_isolated():
     m1, m2 = Mapper(), Mapper()
     m1.sampa_to_ipa['ZZ'] = 'test'
-    m1.ipa_to_example_words['dutch']['zz'] = 'test'
+    m1.ipa_to_example_words['nld']['zz'] = 'test'
     assert 'ZZ' not in m2.sampa_to_ipa
-    assert 'zz' not in m2.ipa_to_example_words['dutch']
+    assert 'zz' not in m2.ipa_to_example_words['nld']
 
 
 def test_module_level_sampa_to_ipa():
