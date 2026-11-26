@@ -16,19 +16,20 @@ KEYBOARD_G = 'g'
 
 def table_hashes(language):
     '''Return {table: sha256} of every table that defines a language.'''
-    if language != 'nld':
+    if language not in ('nld', 'deu'):
         raise KeyError(language)
     tables = {
-        'celex_disc': {key: getattr(celex_disc, key)['nld'] for key in
+        'celex_disc': {key: getattr(celex_disc, key)[language] for key in
             ('disc_to_ipa', 'celex_to_ipa')},
-        'cgn': cgn.cgn_to_ipa,
-        'baldey': baldey.baldey_to_ipa,
-        'coolest': coolest.coolest_to_ipa,
-        'diphone': diphone.to_ipa,
-        'maus': maus.maus_sampa_to_ipa['nld'],
-        'inventory': {'labels': inventory.ipa_inventory['nld'],
-            'aliases': inventory.ipa_aliases['nld']},
+        'maus': maus.maus_sampa_to_ipa[language],
+        'inventory': {'labels': inventory.ipa_inventory[language],
+            'aliases': inventory.ipa_aliases[language]},
     }
+    if language == 'nld':
+        tables.update({'cgn': cgn.cgn_to_ipa,
+            'baldey': baldey.baldey_to_ipa,
+            'coolest': coolest.coolest_to_ipa,
+            'diphone': diphone.to_ipa})
     return {name: hashlib.sha256(json.dumps(table, ensure_ascii=False,
         sort_keys=True).encode()).hexdigest() for name, table in tables.items()}
 
@@ -191,7 +192,7 @@ def write_snapshot(language):
     path.write_text(json.dumps(table_hashes(language), indent=1) + '\n')
 
 
-@pytest.mark.parametrize('language', ['nld'])
+@pytest.mark.parametrize('language', ['nld', 'deu'])
 def test_reviewed_language_snapshot(language):
     expected = json.loads((SNAPSHOTS / f'{language}.json').read_text())
     assert table_hashes(language) == expected
