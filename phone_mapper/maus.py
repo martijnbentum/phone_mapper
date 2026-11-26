@@ -14,7 +14,7 @@ hun, ita, pol, spa):
   for what a symbol stands for in that language (English R and r -> ɹ,
   Spanish r -> ɾ, Polish s_j -> ɕ, ...; see
   data_sources/maus/corrections_<iso>.tsv for each fix and its evidence),
-  then normalised notation: NFC, tie bars on affricates (t͡ʃ, t͡s),
+  then normalised notation: NFC, tie bars on affricates (t͡ʃ, t͡s, p͡f),
   palatalisation before length (tʲː). It also holds a few symbols that
   are not in BAS but are written by corpus fixes (English @` = ɚ, see
   the corrections file; German 6_^ = ɐ̯). Non-speech labels: (...) pause,

@@ -111,6 +111,13 @@ def test_german_celex_labels_follow_notation_rules():
         assert notation_problems(ipa) == [], ipa
 
 
+
+@pytest.mark.parametrize('symbol,ipa', [
+    ('g', IPA_G), ('pf', 'p͡f'), ('ts', 't͡s'), ('tS', 't͡ʃ'), ('dZ', 'd͡ʒ'),
+    ('aI', 'aɪ'), ('aU', 'aʊ'), ('OY', 'ɔʏ')])
+def test_german_maus(symbol, ipa):
+    assert maus.maus_sampa_to_ipa['deu'][symbol] == ipa
+
 # ── inventories ───────────────────────────────────────────────────────────
 
 @pytest.mark.parametrize('language', inventory.languages)

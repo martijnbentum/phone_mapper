@@ -20,8 +20,8 @@ Steps per language:
 3. Normalise notation:
    - U+0342 (Greek perispomeni, BAS typo for nasal schwa) -> U+0303
    - Unicode NFC
-   - affricates get a tie bar (tʃ -> t͡ʃ, ts -> t͡s); MAUS gemination on
-     the stop moves behind the affricate (tːʃ -> t͡ʃː)
+   - affricates get a tie bar (tʃ -> t͡ʃ, ts -> t͡s, pf -> p͡f); MAUS
+     gemination on the stop moves behind the affricate (tːʃ -> t͡ʃː)
    - palatalisation precedes length (tːʲ -> tʲː)
 '''
 import json
@@ -48,7 +48,8 @@ LANGUAGES = {
 TIE_BAR = '͡'
 LONG = 'ː'
 PALATALIZED = 'ʲ'
-AFFRICATE = re.compile(r'^(t)(ː?)([ʃs])(ʲ?)(ː?)$|^(d)(ː?)([ʒz])(ʲ?)(ː?)$')
+AFFRICATE = re.compile(r'^(t)(ː?)([ʃs])(ʲ?)(ː?)$|^(d)(ː?)([ʒz])(ʲ?)(ː?)$'
+    r'|^(p)(ː?)(f)(ʲ?)(ː?)$')
 
 
 def read_table(name):
