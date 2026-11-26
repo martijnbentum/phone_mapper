@@ -134,6 +134,33 @@ def test_german_example_words_cover_the_celex_labels():
     assert set(words) == set(celex_disc.disc_to_ipa['deu'].values())
     assert words['aɪ'] == 'weit' and words['aʊ'] == 'Haut'
 
+
+# ── English review decisions (2026-11): CELEX ─────────────────────────────
+
+@pytest.mark.parametrize('disc,ipa', [
+    ('g', IPA_G), ('w', 'w'), ('r', 'ɹ'), ('R', 'ʳ'), ('J', 't͡ʃ'),
+    ('_', 'd͡ʒ'), ('2', 'aɪ'), ('Q', 'ɒ'), ('U', 'ʊ'), ('c', 'æ̃'),
+    ('5', 'əʊ'), ('x', 'x'), ('C', 'ŋ̩'), ('P', 'l̩')])
+def test_english_celex_disc(disc, ipa):
+    assert celex_disc.disc_to_ipa['eng'][disc] == ipa
+
+
+@pytest.mark.parametrize('celex,ipa', [
+    ('O', 'ɒ'), ('O:', 'ɔː'), ('U', 'ʊ'), ('r*', 'ʳ'), ('&~', 'æ̃'),
+    ('tS', 't͡ʃ')])
+def test_english_celex_tokens_follow_the_guide(celex, ipa):
+    assert celex_disc.celex_to_ipa['eng'][celex] == ipa
+
+
+def test_english_celex_tables_are_exact_inverses():
+    for forward, inverse in (('disc_to_ipa', 'ipa_to_disc'),
+            ('celex_to_ipa', 'ipa_to_celex')):
+        table = getattr(celex_disc, forward)['eng']
+        back = getattr(celex_disc, inverse)['eng']
+        assert {ipa: symbol for symbol, ipa in table.items()} == back
+    for ipa in celex_disc.disc_to_ipa['eng'].values():
+        assert notation_problems(ipa) == [], ipa
+
 # ── inventories ───────────────────────────────────────────────────────────
 
 @pytest.mark.parametrize('language', inventory.languages)

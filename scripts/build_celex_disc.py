@@ -34,6 +34,7 @@ OUT = DATA / 'celex'
 SYMBOLS = {
     'nld': '!()*<@AEGIKLMNOSZ_abdefghijklmnoprstuvwxyz|}',
     'deu': '#$&)+/012346=@ABEIJNOSUVWXYZ^_abcdefghijklmnopqrstuvwxyz{|~',
+    'eng': '#$0123456789@CDEFHIJNPQRSTUVZ_bcdfghijklmnpqrstuvwxz{~',
 }
 
 

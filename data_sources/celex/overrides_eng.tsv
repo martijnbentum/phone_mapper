@@ -1,0 +1,6 @@
+disc	source_ipa	ipa	reason
+J	ʧ	t͡ʃ	affricates carry a tie bar instead of a ligature (cheap)
+_	ʤ	d͡ʒ	affricates carry a tie bar instead of a ligature (jeep)
+r	r	ɹ	English r is the approximant; the guide's broad r stands for that one sound, and MAUS and ARPAbet write ɹ (rat)
+R	*	ʳ	possible linking r (car, here, father): kept apart from ɹ, written ʳ U+02B3 as in pronouncing dictionaries (Cambridge EPD /ˈfɑː.ðəʳ/) instead of the guide's non-IPA *; revisit if needed
+c	æ	æ̃	guide typo: the IPA cell lacks the tilde, but its CELEX token &~ and the data (timbre) mark a nasal vowel
