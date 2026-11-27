@@ -19,12 +19,11 @@ def small_library(**extra_diacritics):
         't͡s': {'place': 'alveolar', 'manner': 'affricate',
             'voicing': 'voiceless'}}
     vowels = {
-        'a': {'height': 'open', 'backness': 'front', 'rounding': 'unrounded',
-            'tense': ''},
+        'a': {'height': 'open', 'backness': 'front', 'rounding': 'unrounded'},
         'ɐ': {'height': 'near-open', 'backness': 'central',
-            'rounding': 'unrounded', 'tense': ''},
+            'rounding': 'unrounded'},
         'ɪ': {'height': 'near-close', 'backness': 'front',
-            'rounding': 'unrounded', 'tense': 'lax'}}
+            'rounding': 'unrounded'}}
     diacritics = {
         'ː': {'name': 'long', 'applies_to': 'any', 'descriptor': 'length',
             'value': 'long'},
@@ -165,16 +164,21 @@ def test_library_checks_its_tables():
         IPALibrary({'a': lib.consonants['n']}, lib.vowels, {})
     with pytest.raises(ValueError):
         IPALibrary(lib.consonants, {'e': {'height': 'high',
-            'backness': 'front', 'rounding': 'unrounded', 'tense': ''}}, {})
+            'backness': 'front', 'rounding': 'unrounded'}}, {})
     with pytest.raises(ValueError):
         IPALibrary(lib.consonants, lib.vowels, {'ː': {'name': 'long',
             'applies_to': 'both', 'descriptor': 'length', 'value': 'long'}})
 
 
-def test_tense_empty_gives_zero():
-    lib = small_library()
-    assert lib['a'].features['tense'] == '0'
-    assert lib['ɪ'].features['tense'] == '-'
-    assert LIBRARY['i'].features['tense'] == '+'
-    lax = lib['a'].in_language('nld', override={'tense': '-'})
-    assert lax.features['tense'] == '-'
+def test_tense_is_set_by_the_language():
+    for label in ('a', 'aː', 'i', 'ɛi', 'ɔː'):
+        assert LIBRARY[label].features['tense'] == '0'
+    free = LIBRARY['aː'].in_language('nld', tense='tense')
+    assert free.features['tense'] == '+'
+    assert free.refinements['tense'] == 'tense'
+    assert LIBRARY['ɛi'].in_language('nld', tense='lax').features['tense'] \
+        == '-'
+    with pytest.raises(ValueError):
+        LIBRARY['p'].in_language('nld', tense='lax')
+    with pytest.raises(ValueError):
+        LIBRARY['a'].in_language('nld', tense='free')

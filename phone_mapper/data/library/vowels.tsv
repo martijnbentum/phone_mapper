@@ -1,18 +1,18 @@
-ipa	height	backness	rounding	tense	note
-a	open	front	unrounded	lax	
-e	close-mid	front	unrounded	tense	
-i	close	front	unrounded	tense	
-o	close-mid	back	rounded	tense	
-u	close	back	rounded	tense	
-y	close	front	rounded	tense	
-æ	near-open	front	unrounded	lax	
-ø	close-mid	front	rounded	tense	
-œ	open-mid	front	rounded	lax	
-ɑ	open	back	unrounded	lax	
-ɒ	open	back	rounded	lax	
-ɔ	open-mid	back	rounded	lax	
-ə	mid	central	unrounded	lax	
-ɛ	open-mid	front	unrounded	lax	
-ɪ	near-close	front	unrounded	lax	
-ʊ	near-close	back	rounded	lax	
-ʏ	near-close	front	rounded	lax	
+ipa	height	backness	rounding	note
+a	open	front	unrounded	
+e	close-mid	front	unrounded	
+i	close	front	unrounded	
+o	close-mid	back	rounded	
+u	close	back	rounded	
+y	close	front	rounded	
+æ	near-open	front	unrounded	
+ø	close-mid	front	rounded	
+œ	open-mid	front	rounded	
+ɑ	open	back	unrounded	
+ɒ	open	back	rounded	
+ɔ	open-mid	back	rounded	
+ə	mid	central	unrounded	
+ɛ	open-mid	front	unrounded	
+ɪ	near-close	front	unrounded	
+ʊ	near-close	back	rounded	
+ʏ	near-close	front	rounded	

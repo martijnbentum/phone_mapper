@@ -2,8 +2,8 @@
 
 Loaded from phone_mapper/data/languages/<id>/:
 
-    phones.tsv              ipa, attested, unspecified, override, note
-                            (unspecified: feature names, comma separated;
+    phones.tsv              ipa, attested, tense, unspecified, override,
+                            note (tense: tense, lax or empty; unspecified: feature names, comma separated;
                             override: feature=value, comma separated)
     mappings/<alphabet>.tsv label, ipa, kind, variant_of, source_ipa,
                             reason; one file per alphabet, every label of
@@ -54,6 +54,7 @@ class Language:
                 unspecified=_split(row.get('unspecified')),
                 override=_pairs(row.get('override')),
                 note=row.get('note') or '',
+                tense=row.get('tense') or '',
                 attested=_yes_no(row.get('attested') or 'yes'))
         mappings = {}
         for path in sorted((directory / 'mappings').glob('*.tsv')):

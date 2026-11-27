@@ -3,7 +3,7 @@
 The library is built from parts, read from phone_mapper/data/library/:
 
     consonants.tsv      base consonants: place, manner, voicing
-    vowels.tsv          base vowels: height, backness, rounding, tense
+    vowels.tsv          base vowels: height, backness, rounding
     diacritics.tsv      marks that change one descriptor (ː long,
                         combining tilde nasal); applies_to says whether a
                         mark goes on consonants, vowels or any base
@@ -17,8 +17,9 @@ vowel segments give a diphthong, whose features come from its first part
 
 The library knows no languages: language-specific facts (attested,
 covers, notes) belong to a language subset (phone_mapper.language). Only
-rows reviewed here go into the tables. Tense: a vowel without a tense
-value gets tense 0; a language may set it.
+rows reviewed here go into the tables. Tenseness is how a language groups
+its vowels, not something the IPA label says: library vowels have tense 0
+and each language sets it (phone_mapper.language).
 '''
 import csv
 import unicodedata
@@ -30,14 +31,13 @@ from .phone import Phone
 
 DIRECTORY = Path(__file__).parent / 'data' / 'library'
 CONSONANT_DESCRIPTORS = ('place', 'manner', 'voicing')
-VOWEL_DESCRIPTORS = ('height', 'backness', 'rounding', 'tense')
+VOWEL_DESCRIPTORS = ('height', 'backness', 'rounding')
 ALLOWED = {
     'voicing': ('voiced', 'voiceless'),
     'height': ('close', 'near-close', 'close-mid', 'mid', 'open-mid',
         'near-open', 'open'),
     'backness': ('front', 'central', 'back'),
     'rounding': ('rounded', 'unrounded'),
-    'tense': ('tense', 'lax'),
     'length': ('long', 'short'),
     'nasality': ('nasal', 'oral'),
     'palatalized': ('yes', 'no'),
@@ -63,11 +63,10 @@ def derive_features(category, d):
         return features.override(changes) if changes else features
     features = vowel_features(d['height'], d['backness'],
         d['rounding'] == 'rounded', d.get('length') == 'long',
-        d.get('tense') == 'tense', d.get('nasality') == 'nasal')
-    changes = {}
+        False, d.get('nasality') == 'nasal')
+    changes = {'tense': '0'}  # set by the language
     if d.get('syllabic') == 'no': changes['syllabic'] = '-'
-    if not d.get('tense'): changes['tense'] = '0'
-    return features.override(changes) if changes else features
+    return features.override(changes)
 
 
 def nfc(text):
@@ -77,7 +76,7 @@ def nfc(text):
 class IPALibrary:
     '''Library phones, built on request from base sounds and diacritics.
     consonants      {ipa: {place, manner, voicing}}
-    vowels          {ipa: {height, backness, rounding, tense}}
+    vowels          {ipa: {height, backness, rounding}}
     diacritics      {mark: {name, applies_to, descriptor, value}}
     non_speech      labels that are not sounds
     '''
@@ -210,7 +209,6 @@ class IPALibrary:
 
 def _check_value(where, name, value):
     if not value:
-        if name == 'tense': return
         raise ValueError(f'{where!r}: {name} is empty')
     if name in ALLOWED and value not in ALLOWED[name]:
         raise ValueError(f'{where!r}: {name} {value!r} not in {ALLOWED[name]}')
