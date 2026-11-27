@@ -20,3 +20,9 @@ current inventories that are not yet in the library (descriptors to review
 per language): nld `aːi eːu iu oːi yu ãː õː ɔ̃ː ɛ̃ː`; deu `p͡f ãː æ̃ː õ õː
 œ̃ː ɛ̃ː ẽ`; eng `ae iə iːə oe oə oʊ æo æ̃ː õ ŋ̩ ɒɪ ɔe ɔə ɔɛ ɛə ɪiː ɾ̃ ʊʉ ʌi
 ʌə ʌʉ ʌʊ ʍ ʳ ẽ`.
+
+Status: the rows seeded from phraser's non-Dutch declarations are not
+reviewed (those files were work in progress, and 248 of their 354 rows
+were copied from a Dutch template); a row counts as reviewed once its
+language has been reviewed here. Tenseness is left to the languages for
+`ɔː` and `ɨ` (tense column empty, feature 0).

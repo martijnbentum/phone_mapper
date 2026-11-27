@@ -13,6 +13,9 @@ Descriptor columns (empty when not applicable):
     syllabic, rhotic, optional
     components                              diphthong parts, space separated
 Diphthongs take their features from the first component, as in phraser.
+Tenseness is how a language classifies its vowels, not a fact of the IPA
+label: a vowel without a tense descriptor gets tense 0 (unspecified), and
+the language sets it (English ɔː tense, Dutch ɔː lax).
 Modifiers: length long sets long; palatalized yes adds a palatal secondary
 articulation; syllabic yes/no sets syllabic; rhotic yes is a descriptor
 only (the feature set has no rhotic feature); optional yes marks a phone
@@ -61,9 +64,10 @@ def derive_features(category, d):
     features = vowel_features(d['height'], d['backness'],
         d['rounding'] == 'rounded', d.get('length') == 'long',
         d.get('tense') == 'tense', d.get('nasality') == 'nasal')
-    if d.get('syllabic') == 'no':
-        features = features.override({'syllabic': '-'})
-    return features
+    changes = {}
+    if d.get('syllabic') == 'no': changes['syllabic'] = '-'
+    if not d.get('tense'): changes['tense'] = '0'
+    return features.override(changes) if changes else features
 
 
 class IPALibrary:

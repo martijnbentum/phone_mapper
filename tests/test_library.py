@@ -104,3 +104,11 @@ def test_library_rejects_duplicates_and_missing_components():
     diphthong = Phone('ax', 'diphthong', {'components': 'a x'})
     with pytest.raises(ValueError):
         IPALibrary([diphthong])
+
+
+def test_tense_is_left_to_the_language_where_languages_differ():
+    assert LIBRARY['ɔː'].features['tense'] == '0'
+    assert LIBRARY['ɨ'].features['tense'] == '0'
+    assert LIBRARY['i'].features['tense'] == '+'
+    dutch = LIBRARY['ɔː'].in_language('nld', override={'tense': '-'})
+    assert dutch.features['tense'] == '-'

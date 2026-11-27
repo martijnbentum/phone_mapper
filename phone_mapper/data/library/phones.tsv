@@ -110,7 +110,7 @@ yː	vowel	y				close	front	rounded	tense	long	oral
 ɒ	vowel	ɒ				open	back	rounded	lax	short	oral						
 ɒ̃ː	vowel	ɒ				open	back	rounded	lax	long	nasal						
 ɔ	vowel	ɔ				open-mid	back	rounded	lax	short	oral						
-ɔː	vowel	ɔ				open-mid	back	rounded	tense	long	oral						
+ɔː	vowel	ɔ				open-mid	back	rounded		long	oral						tense left to the language (English ɔː tense, Dutch lax)
 ɔ̃	vowel	ɔ				open-mid	back	rounded	lax	short	nasal						
 ə	vowel	ə				mid	central	unrounded	lax	short	oral						
 ə̃	vowel	ə				mid	central	unrounded	lax	short	nasal						
@@ -120,7 +120,7 @@ yː	vowel	y				close	front	rounded	tense	long	oral
 ɛ̃	vowel	ɛ				open-mid	front	unrounded	lax	short	nasal						
 ɜː	vowel	ɜ				open-mid	central	unrounded	tense	long	oral						
 ɝ	vowel	ɝ				open-mid	central	unrounded	lax	short	oral			yes			
-ɨ	vowel	ɨ				close	central	unrounded	lax	short	oral						
+ɨ	vowel	ɨ				close	central	unrounded		short	oral						tense left to the language (Polish lax, phraser Dutch list tense)
 ɪ	vowel	ɪ				near-close	front	unrounded	lax	short	oral						
 ʉ	vowel	ʉ				close	central	rounded	lax	short	oral						added as a diphthong component
 ʉː	vowel	ʉ				close	central	rounded	tense	long	oral						
