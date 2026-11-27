@@ -152,8 +152,10 @@ def test_every_dutch_speech_phone_has_a_status():
 def test_dutch_aa_is_back():
     a = NLD.phones['aː']
     assert a.features['back'] == '+' and a.base.features['back'] == '-'
-    [adaptation] = a.refinements['adaptations']
-    assert adaptation.feature == 'back' and 'Booij' in adaptation.source
+    assert a.features['front'] == '-'  # follows from back + (Booij: [back])
+    assert {(x.feature, x.value) for x in a.refinements['adaptations']} == {
+        ('back', '+'), ('front', '-')}
+    assert all('Booij' in x.source for x in a.refinements['adaptations'])
 
 
 def test_adaptation_and_status_guards():
