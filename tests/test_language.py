@@ -9,11 +9,19 @@ from phone_mapper.mapping import Alphabet, Mapping
 
 NLD = language('nld')
 UNATTESTED = set('aːi eːu iu oːi yu ãː õː ɔ̃ː ɛ̃ː'.split())
+# deliberate changes from the 0.1 Dutch tables: {0.1 label: 0.2 phone}
+CHANGED = {'h': 'ɦ'}  # Dutch h is voiced (Booij, Gussenhoven)
 
 
-def test_dutch_celex_disc_tables_match_the_01_tables():
-    assert NLD.celex_disc.table() == disc_to_ipa['nld']
-    assert NLD.celex_disc.inverse() == ipa_to_disc['nld']
+def changed(label):
+    return CHANGED.get(label, label)
+
+
+def test_dutch_celex_disc_tables_match_the_01_tables_apart_from_changes():
+    expected = {disc: changed(ipa) for disc, ipa in disc_to_ipa['nld'].items()}
+    assert NLD.celex_disc.table() == expected
+    inverse = {changed(ipa): disc for ipa, disc in ipa_to_disc['nld'].items()}
+    assert NLD.celex_disc.inverse() == inverse
 
 
 def test_alphabet_calls():
@@ -27,7 +35,7 @@ def test_alphabet_calls():
 
 
 def test_dutch_phones_are_the_inventory():
-    assert set(NLD.phones) == set(ipa_inventory['nld'])
+    assert set(NLD.phones) == {changed(ipa) for ipa in ipa_inventory['nld']}
     for phone in NLD.phones.values():
         assert phone.language == 'nld' and phone.base.is_library_phone
 

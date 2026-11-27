@@ -45,10 +45,10 @@ KNOWN = {
     'm': {'anterior': ('0', '+')}, 'p': {'anterior': ('0', '+')},
     'v': {'anterior': ('0', '+')},
     'ʋ': {'anterior': ('0', '+')},
-    # laryngeals: our rules (ported from phraser) give h, ʔ consonantal -,
-    # sonorant -, place features 0, h spread glottis +; PanPhon differs;
-    # to review (Booij, Gussenhoven; a Dutch finding goes to Dutch)
-    'h': {'sonorant': ('-', '+'), 'consonantal': ('-', '+'),
+    # laryngeals: our rules (ported from phraser) give ɦ, ʔ consonantal -,
+    # sonorant -, place features 0, ɦ spread glottis +; PanPhon differs;
+    # library question, to review with general sources (library_review.md)
+    'ɦ': {'sonorant': ('-', '+'), 'consonantal': ('-', '+'),
         'spread_glottis': ('+', '-'), 'back': ('0', '+')},
     'ʔ': {'sonorant': ('-', '+'), 'back': ('0', '+')},
 }
