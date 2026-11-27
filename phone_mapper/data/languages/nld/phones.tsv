@@ -13,7 +13,7 @@ f
 ɦ				
 i	core	tense		
 iu				BAS MAUS label; long vowel + glide in Booij (pp. 10, 44); mapping open
-iː	marginal			loan vowel
+iː	marginal	tense		loan vowel; tense because long (Booij: long = two timing units, as the native tense vowels); Gussenhoven lists loans as a separate marginal set (may need review)
 j				
 k				
 l				
@@ -30,7 +30,7 @@ v
 x				
 y	core	tense		
 yu				BAS MAUS label; long vowel + glide in Booij (pp. 10, 44); mapping open
-yː	marginal			loan vowel
+yː	marginal	tense		loan vowel; tense because long (Booij: long = two timing units, as the native tense vowels); Gussenhoven lists loans as a separate marginal set (may need review)
 z				
 ãː	marginal			BAS MAUS label; long nasal vowel in French loans
 æ̃	marginal			loan vowel
@@ -39,7 +39,7 @@ z
 øː	core	tense		
 ŋ				
 œy	core	tense		
-œː	marginal			loan vowel
+œː	marginal	tense		loan vowel; tense because long (Booij: long = two timing units, as the native tense vowels); Gussenhoven lists loans as a separate marginal set (may need review)
 œ̃	marginal			loan vowel
 ɑ	core	lax		
 ɑu	core	tense		
@@ -47,14 +47,14 @@ z
 ɑ̃ː	marginal			loan vowel
 ɒ̃ː	marginal			loan vowel
 ɔ	core	lax		
-ɔː	marginal			loan vowel
+ɔː	marginal	tense		loan vowel; tense because long (Booij: long = two timing units, as the native tense vowels); Gussenhoven lists loans as a separate marginal set (may need review)
 ɔ̃	marginal			loan vowel
 ɔ̃ː	marginal			BAS MAUS label; long nasal vowel in French loans
 ə	core			
 əʊ	undescribed			BAS map @U (marked aus, Australian English); 0 in every Dutch corpus; drop with the webmaus alphabets
 ɛ	core	lax		
 ɛi	core	tense		
-ɛː	marginal			loan vowel
+ɛː	marginal	tense		loan vowel; tense because long (Booij: long = two timing units, as the native tense vowels); Gussenhoven lists loans as a separate marginal set (may need review)
 ɛ̃	marginal			loan vowel
 ɛ̃ː	marginal			BAS MAUS label; long nasal vowel in French loans
 ɡ				

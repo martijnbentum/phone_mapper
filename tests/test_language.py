@@ -64,7 +64,9 @@ def test_dutch_native_vowels_tense_and_status():
     assert {i for i in lax if NLD.phones[i].features['tense'] == '-'} == lax
     assert {i for i in tense if NLD.phones[i].features['tense'] == '+'} == tense
     assert NLD.phones['ə'].features['tense'] == '0'  # reduced: neither set
-    assert NLD.phones['ɔː'].status == 'marginal'
+    for ipa in 'iː yː ɛː œː ɔː'.split():  # loans: tense because long
+        assert NLD.phones[ipa].status == 'marginal'
+        assert NLD.phones[ipa].features['tense'] == '+'
 
 
 def test_dutch_aa_is_back():
