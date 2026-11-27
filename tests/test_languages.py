@@ -68,7 +68,7 @@ def test_dutch_celex(disc, ipa):
 
 def test_dutch_zone_vowel_is_open_mid():
     assert cgn.cgn_to_ipa['O:'] == 'ɔː'
-    assert celex_disc.celex_to_ipa['nld']['Q:'] == 'ɔː'
+    assert celex_disc.celex_to_ipa['nld']['O:'] == 'ɔː'  # zone [zO:] (guide p. 3-27)
 
 
 def test_dutch_celex_tables_are_exact_inverses():

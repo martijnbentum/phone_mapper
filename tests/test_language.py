@@ -46,6 +46,16 @@ def test_overrides_carry_source_and_reason():
     assert all(m.reason for m in overrides.values())
 
 
+def test_dutch_r_is_a_cover():
+    r = NLD.phones['r']
+    place = ('coronal', 'anterior', 'distributed', 'dorsal', 'high', 'low',
+        'back')
+    assert all(r.features[name] == '0' for name in place)
+    assert r.base.features['coronal'] == '+'  # the library r is alveolar
+    assert NLD.celex_disc.to_ipa('r') == 'r'
+    assert {m.label for m in NLD.celex_disc.overrides()} >= {'r'}
+
+
 def dutch(*ipas):
     library = ipa_library()
     return {ipa: library[ipa].in_language('nld') for ipa in ipas}
