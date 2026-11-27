@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "phone_mapper"
-version = "0.2.6"
+version = "0.2.7"
 description = "Phoneme mapping between IPA, SAMPA, CELEX, DISC, CGN, ARPAbet, Baldey, COOLEST, and WebMAUS"
 readme = "README.md"
 license = "MIT"
@@ -25,5 +25,6 @@ phone_mapper = ["data/*.json", "data/**/*.json", "data/**/*.tsv"]
 
 [dependency-groups]
 dev = [
+    "panphon>=0.22.2",
     "pytest>=9.0.3",
 ]
