@@ -1,3 +1,17 @@
+'''phone_mapper: phone labels mapped between transcription alphabets.
+
+0.2 (per language; Dutch so far):
+
+    from phone_mapper import language
+    nld = language('nld')
+    nld.celex_disc.to_ipa('K')      # 'ɛi'
+    nld.webmaus_sampa.table()       # {label: ipa}
+    nld.phones['ɛi'].features
+
+0.1 module tables (celex_disc, maus, cgn, ...) and the names below stay
+unchanged until every language is in 0.2; then they are removed in one
+release (working notes, level 3).
+'''
 from .mapper import (
     Mapper,
     celex_to_ipa,
@@ -14,7 +28,26 @@ from .mapper import (
 )
 from .validate import validate
 
+from .features import Features
+from .language import Language, language
+from .library import IPALibrary, ipa_library
+from .mapping import Alphabet, Mapping
+from .phone import Adaptation, Phone
+from .report import report
+
 __all__ = [
+    # 0.2
+    'Adaptation',
+    'Alphabet',
+    'Features',
+    'IPALibrary',
+    'Language',
+    'Mapping',
+    'Phone',
+    'ipa_library',
+    'language',
+    'report',
+    # 0.1
     'Mapper',
     'celex_to_ipa',
     'counts',

@@ -56,6 +56,11 @@ class Language:
     def load(cls, id, library=None, directory=DIRECTORY):
         '''Return the language read from its directory.'''
         library = library or ipa_library()
+        if not (Path(directory) / id / 'phones.tsv').exists():
+            known = sorted(p.name for p in Path(directory).iterdir()
+                if (p / 'phones.tsv').exists())
+            raise ValueError(f'{id!r} is not a 0.2 language yet (0.2 has '
+                f'{", ".join(known)}); use the 0.1 tables for it')
         directory = Path(directory) / id
         adaptations = {}
         path = directory / 'feature_adaptations.tsv'

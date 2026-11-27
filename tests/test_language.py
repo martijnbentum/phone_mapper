@@ -95,6 +95,16 @@ def test_webmaus_sequences_and_ipa_alphabet():
         Mapping('x_ipa', 'aːi', tuple(dutch('aː', 'j').values()))
 
 
+def test_public_api():
+    import phone_mapper
+    nld = phone_mapper.language('nld')
+    assert nld is NLD and nld.celex_disc.to_ipa('K') == 'ɛi'
+    assert phone_mapper.report('nld').warnings == ()
+    with pytest.raises(ValueError, match='not a 0.2 language yet'):
+        phone_mapper.language('deu')
+    assert phone_mapper.disc_to_ipa  # 0.1 names stay
+
+
 def test_alphabet_calls():
     assert NLD.celex_disc.to_ipa('K') == 'ɛi'
     assert NLD.celex_disc.from_ipa('ɛi') == 'K'
