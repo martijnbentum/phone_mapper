@@ -27,9 +27,9 @@ x	core
 y	core	tense		
 yː	marginal	tense		loan vowel; tense because long (Booij: long = two timing units, as the native tense vowels); Gussenhoven lists loans as a separate marginal set (may need review)
 z	core			
-ãː	marginal			BAS MAUS label; long nasal vowel in French loans
+ãː	undescribed			BAS MAUS label (BAS marks it deu, no example word); long nasal vowel described by no Dutch source and with no example in CGN or CELEX; BAS adds French, German and English phonemes for foreign words (maus_dutch_phoneme_map.txt); undescribed
 ð	undescribed			English loans in the BAS map; 0 in every Dutch corpus
-õː	marginal			BAS MAUS label; long nasal vowel in French loans
+õː	undescribed			BAS MAUS label (BAS marks it deu, no example word); long nasal vowel described by no Dutch source and with no example in CGN or CELEX; BAS adds French, German and English phonemes for foreign words (maus_dutch_phoneme_map.txt); undescribed
 øː	core	tense		
 ŋ	core			
 œy	core	tense		
@@ -41,14 +41,14 @@ z	core
 ɔ	core	lax		
 ɔː	marginal	tense		loan vowel; tense because long (Booij: long = two timing units, as the native tense vowels); Gussenhoven lists loans as a separate marginal set (may need review)
 ɔ̃	marginal			loan vowel
-ɔ̃ː	marginal			BAS MAUS label; long nasal vowel in French loans
+ɔ̃ː	undescribed			BAS MAUS label (BAS marks it nld, no example word); long nasal vowel described by no Dutch source and with no example in CGN or CELEX; BAS adds French, German and English phonemes for foreign words (maus_dutch_phoneme_map.txt); undescribed
 ə	core			
 əʊ	undescribed			BAS map @U (marked aus, Australian English); 0 in every Dutch corpus; drop with the webmaus alphabets
 ɛ	core	lax		
 ɛi	core	tense		
 ɛː	marginal	tense		loan vowel; tense because long (Booij: long = two timing units, as the native tense vowels); Gussenhoven lists loans as a separate marginal set (may need review)
 ɛ̃	marginal			loan vowel
-ɛ̃ː	marginal			BAS MAUS label; long nasal vowel in French loans
+ɛ̃ː	undescribed			BAS MAUS label (BAS marks it deu, no example word); long nasal vowel described by no Dutch source and with no example in CGN or CELEX; BAS adds French, German and English phonemes for foreign words (maus_dutch_phoneme_map.txt); undescribed
 ɡ	marginal			Gussenhoven: marginal [g] in a few loans; WebMAUS also writes it for voiced k (ik ben)
 ɣ	core			
 ɪ	core	lax		

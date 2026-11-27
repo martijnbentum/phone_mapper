@@ -100,7 +100,7 @@ def test_public_api():
     import phone_mapper
     nld = phone_mapper.language('nld')
     assert nld is NLD and nld.celex_disc.to_ipa('K') == 'ɛi'
-    assert len(phone_mapper.report('nld').warnings) == 4  # see test_report
+    assert phone_mapper.report('nld').warnings == ()
     with pytest.raises(ValueError, match='not a 0.2 language yet'):
         phone_mapper.language('deu')
     assert phone_mapper.disc_to_ipa  # 0.1 names stay
@@ -109,6 +109,11 @@ def test_public_api():
 def test_dutch_examples():
     e = NLD.example('ɦ')
     assert (e.word, e.ipa) == ('had', 'ɦ ɑ t')
+    assert repr(e) == "Example('had', '[ɦ] ɑ t')"
+    assert NLD.example('ʏ').marked() == 'p [ʏ] t'  # put: target only
+    lines = repr(NLD.example_table()).splitlines()
+    assert lines[0].split() == ['phone', 'word', 'transcription']
+    assert 'had' in dict(line.split()[:2] for line in lines[1:]).values()
     assert e.in_alphabet('webmaus_sampa') == 'h A t'
     assert e.in_alphabet('cgn_sampa') == 'h A t'
     assert [x.word for x in NLD.examples('ɦ')] == ['had', 'geheel']
@@ -131,6 +136,8 @@ def test_example_guards():
         lang.add_example('kei', 'k ɛi', 'ɛi', '')  # no source
     lang.add_example('kei', 'k ɛi', 'ɛi', 'test')
     assert lang.example_table() == {'ɛi': 'kei'}
+    assert repr(lang.example_table()).splitlines()[1].split() == [
+        'ɛi', 'kei', 'k', '[ɛi]']
 
 
 def test_alphabet_calls():

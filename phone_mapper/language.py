@@ -26,7 +26,7 @@ language's refinements. Each alphabet is an attribute of the language:
     nld.celex_disc.to_ipa('K')      -> 'ɛi'
     nld.celex_disc.from_ipa('ɛi')   -> 'K'
     nld.celex_disc.table()          -> {label: ipa}
-    nld.example('ɦ').word           -> 'had'
+    nld.example('ɦ')                -> Example('had', '[ɦ] ɑ t')
     nld.example('ɦ').in_alphabet('webmaus_sampa')  -> 'h A t'
     nld.example_table()             -> {ipa: word}, one main word per phone
 '''
@@ -47,13 +47,28 @@ class Example:
     phones it illustrates, and where it comes from.'''
 
     def __init__(self, language, word, phones, illustrates, source,
-            note=''):
+            note='', target=None):
         self.language = language
         self.word = word
         self.phones = tuple(phones)
         self.illustrates = tuple(illustrates)
         self.source = source
         self.note = note
+        self.target = target  # the phone it was looked up for, if any
+
+    def for_phone(self, ipa):
+        '''Return this example with ipa as its target (shown in [ ]).'''
+        return Example(self.language, self.word, self.phones,
+            self.illustrates, self.source, self.note, ipa)
+
+    def marked(self, target=None):
+        '''Return the transcription with the target phone in [ ] (default:
+        the target it was looked up for, else the phones it illustrates):
+        'had' -> '[ɦ] ɑ t'.'''
+        if target is None: target = self.target
+        shown = (target,) if target else self.illustrates
+        return ' '.join(f'[{p.ipa}]' if p.ipa in shown else p.ipa
+            for p in self.phones)
 
     @property
     def ipa(self):
@@ -66,7 +81,36 @@ class Example:
         return ' '.join(alphabet.from_ipa(p.ipa) for p in self.phones)
 
     def __repr__(self):
-        return f'Example({self.word!r}, {self.ipa!r})'
+        return f'Example({self.word!r}, {self.marked()!r})'
+
+
+class ExampleTable(dict):
+    '''{ipa: word}, the main example word per phone, that prints as a
+    table: phone, word, transcription with the phone in [ ].'''
+
+    def __init__(self, examples):
+        super().__init__((ipa, e.word) for ipa, e in examples.items())
+        self.examples = examples
+
+    def __repr__(self):
+        if not self: return 'ExampleTable({})'
+        width = max(map(_width, list(self) + ['phone'])) + 2
+        wordw = max(_width(e.word) for e in self.examples.values()) + 2
+        lines = [_pad('phone', width) + _pad('word', wordw) + 'transcription']
+        for ipa, e in self.examples.items():
+            lines.append(_pad(ipa, width) + _pad(e.word, wordw) + e.marked())
+        return '\n'.join(lines)
+
+    __str__ = __repr__
+
+
+def _width(text):
+    '''Screen width: combining marks (tie bar, tilde) take no space.'''
+    return sum(1 for c in text if not unicodedata.combining(c))
+
+
+def _pad(text, width):
+    return text + ' ' * (width - _width(text))
 
 
 class Language:
@@ -148,7 +192,8 @@ class Language:
         '''Return the example words, or those that illustrate one phone.'''
         if ipa is None: return tuple(self._examples)
         ipa = unicodedata.normalize('NFC', ipa)
-        return tuple(e for e in self._examples if ipa in e.illustrates)
+        return tuple(e.for_phone(ipa) for e in self._examples
+            if ipa in e.illustrates)
 
     def example(self, ipa):
         '''Return the main (first) example word for a phone.'''
@@ -157,11 +202,12 @@ class Language:
         return found[0]
 
     def example_table(self):
-        '''Return {ipa: word}: the main example word per phone.'''
-        table = {}
+        '''Return {ipa: word}, the main example word per phone, in the
+        order of the examples file; prints as a table.'''
+        main = {}
         for e in self._examples:
-            for ipa in e.illustrates: table.setdefault(ipa, e.word)
-        return table
+            for ipa in e.illustrates: main.setdefault(ipa, e.for_phone(ipa))
+        return ExampleTable(main)
 
     def __getattr__(self, name):
         alphabets = self.__dict__.get('alphabets', {})

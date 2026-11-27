@@ -9,9 +9,7 @@ from phone_mapper.report import (language_findings, overview_findings,
 
 def test_dutch_has_no_warnings():
     r = report('nld')
-    # open: the BAS long nasal vowels have no Dutch example
-    assert {(f.subject, f.message) for f in r.warnings} == {
-        (f'nld {v}', 'no example word') for v in ('ãː', 'õː', 'ɔ̃ː', 'ɛ̃ː')}
+    assert r.warnings == ()
     assert r.rows[0]['language'] == 'nld' and r.rows[0]['alphabets'] == 7
     assert 'nld' in str(r)
 
