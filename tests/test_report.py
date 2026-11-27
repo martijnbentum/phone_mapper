@@ -11,8 +11,9 @@ def test_dutch_has_no_warnings():
     r = report('nld')
     assert r.warnings == ()
     messages = [f.message for f in r.infos if f.subject == 'nld aː']
-    assert messages == ['with its adaptations it has the features of '
-        'library ɑː']
+    assert messages == ['after the adaptations (back +, front -) its '
+        'features are those of the IPA symbol ɑː (apart from tense, which '
+        'the language sets): in features, nld aː is ɑː']
     assert r.rows[0]['language'] == 'nld' and r.rows[0]['alphabets'] == 7
     assert 'nld' in str(r)
 
@@ -40,8 +41,8 @@ def test_phone_checks():
     assert ('tst a', 'no status (not reviewed)') in warnings
     assert ('tst a', 'no alphabet maps to this phone') in warnings
     infos = messages(phone_findings(lang), 'info')
-    assert ('tst h', 'with its adaptations it has the features of library '
-        'ɦ') in infos   # the h -> ɦ case
+    assert ('tst h', 'after the adaptations (voice +) its features are '
+        'those of the IPA symbol ɦ: in features, tst h is ɦ') in infos
     same = Adaptation('voice', '-', 'test', 'already voiceless')
     assert ('tst h', 'adaptation voice - equals the library value') in \
         messages(phone_findings(toy(adapt=[same])), 'warning')

@@ -6,7 +6,8 @@ deserves a look, at three levels:
 
     phone       per language phone: no status, not used by any alphabet,
                 an adaptation that changes nothing, contradictory values
-                (warnings); a closer library symbol exists (info)
+                (warnings); with its adaptations the phone has the features
+                of another IPA symbol (info)
     language    counts of adaptations, covers and overrides, phones per
                 status (info); an override without a reason (warning)
     overview    one row per language; symbols adapted differently by
@@ -121,12 +122,16 @@ def phone_findings(lang):
             if phone.features[one] == phone.features[other] == '+':
                 add('warning', f'{one} + and {other} + together')
         if adaptations:
+            changes = ', '.join(f'{a.feature} {a.value}' for a in adaptations)
             for symbol, features in candidates:
                 if symbol == ipa: continue
                 differ = set(phone.features.differs(features))
                 if differ <= set(LANGUAGE_SET):
-                    add('info', f'with its adaptations it has the features '
-                        f'of library {symbol}')
+                    rest = ' (apart from ' + ', '.join(sorted(differ)) + \
+                        ', which the language sets)' if differ else ''
+                    add('info', f'after the adaptations ({changes}) its '
+                        f'features are those of the IPA symbol {symbol}'
+                        f'{rest}: in features, {lang.id} {ipa} is {symbol}')
     return findings
 
 
