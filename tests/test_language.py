@@ -18,7 +18,8 @@ CHANGED = {'h': 'ɦ'}  # Dutch h is voiced (Booij, Gussenhoven)
 # BAS vowel + glide labels: sequences, not Dutch phones
 SEQUENCES = {'a:i': 'aː j', 'o:i': 'oː j', 'e:u': 'eː ʋ', 'iu': 'i ʋ',
     'yu': 'y ʋ'}
-DROPPED = {'aːi', 'oːi', 'eːu', 'iu', 'yu'}
+DROPPED = {'aːi', 'oːi', 'eːu', 'iu', 'yu',
+    'æ̃', 'ɑ̃ː', 'ɒ̃ː'}  # CGN nasals: the rationale gives ɛ̃ ɑ̃ ɔ̃
 # WebMAUS: the G2P writes 9: for the native eu
 WEBMAUS_CHANGED = {'9:': 'øː'}
 
@@ -45,10 +46,12 @@ def test_dutch_celex_clx_tables_match_the_01_tables_apart_from_changes():
 def test_dutch_cgn_and_diphone_match_01_apart_from_changes():
     from phone_mapper.cgn import cgn_to_ipa, ipa_to_cgn
     from phone_mapper import diphone
-    assert NLD.cgn_sampa.table() == {k: changed(v) for k, v in
-        cgn_to_ipa.items()}
-    assert NLD.cgn_sampa.inverse() == {changed(k): v for k, v in
-        ipa_to_cgn.items()}
+    # nasal vowels from the CGN rationale (p. 13; 0.1 borrowed CELEX's)
+    nasal = {'E~': 'ɛ̃', 'A~': 'ɑ̃', 'O~': 'ɔ̃'}
+    assert NLD.cgn_sampa.table() == {k: nasal.get(k) or changed(v)
+        for k, v in cgn_to_ipa.items()}
+    assert NLD.cgn_sampa.inverse() == {nasal.get(v) or changed(k): v
+        for k, v in ipa_to_cgn.items()}
     assert NLD.diphone_codes.table() == {k: changed(v) for k, v in
         diphone.to_ipa.items()}
     assert NLD.diphone_codes.from_ipa('d͡ʒ') == 'dj'

@@ -19,8 +19,8 @@ Z	ʒ	exact
 j	j	exact			
 x	x	exact			
 G	ɣ	exact			
-h	ɦ	exact			Dutch h is voiced (Booij 1995: 7, 10; Gussenhoven 1992 writes /ɦ/); may need further review
-w	ʋ	exact			
+h	ɦ	exact		h	Dutch h is voiced (Booij 1995: 7, 10; Gussenhoven 1992 writes /ɦ/); may need further review
+w	ʋ	exact		w/ʋ	weer: the rationale gives w or ʋ (p. 15); Dutch w is labiodental ʋ (Booij 1995: 7)
 i	i	exact			
 a	aː	exact			
 u	u	exact			
@@ -33,14 +33,14 @@ e	eː	exact
 o	oː	exact			
 E+	ɛi	exact			
 Y+	œy	exact			
-A+	ɑu	exact			
+A+	ɑu	exact		ɑu/ɔu	koud: the rationale gives ɑu or ɔu (pp. 11-12; CGN, SAMPA, CELEX have ɑ)
 I	ɪ	exact			
 E	ɛ	exact			
 A	ɑ	exact			
 O	ɔ	exact			
-Y	ʏ	exact			
+Y	ʏ	exact		œ/ʏ	put: the rationale gives œ or ʏ (p. 10); ʏ as CELEX, WebMAUS and Booij
 @	ə	exact			
-Y~	œ̃	exact			
-E~	æ̃	exact			
-A~	ɑ̃ː	exact			
-O~	ɒ̃ː	exact			
+Y~	œ̃	exact			parfum; CGN rationale (Fonemische Transcriptie v2, 2000), p. 13; data_sources/cgn/README.md
+E~	ɛ̃	exact			vaccin; CGN rationale (Fonemische Transcriptie v2, 2000), p. 13; data_sources/cgn/README.md (0.1 had æ̃, borrowed from CELEX English/German)
+A~	ɑ̃	exact			croissant; CGN rationale (Fonemische Transcriptie v2, 2000), p. 13; data_sources/cgn/README.md (0.1 had ɑ̃ː)
+O~	ɔ̃	exact			congé; printed ø̃, the document font prints ɔ as ø (koud åu/øu = ɑu/ɔu, p. 12); CGN rationale (Fonemische Transcriptie v2, 2000), p. 13; data_sources/cgn/README.md (0.1 had ɒ̃ː)
