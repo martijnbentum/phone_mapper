@@ -1,17 +1,23 @@
-'''Language: a language's phones, alphabets and mappings.
+'''Language: a language's phones and alphabets.
 
 Loaded from phone_mapper/data/languages/<id>/:
 
     phones.tsv              ipa, attested, tense, unspecified, override,
-                            note (tense: tense, lax or empty; unspecified: feature names, comma separated;
-                            override: feature=value, comma separated)
+                            note (tense: tense, lax or empty; unspecified:
+                            feature names, comma separated; override:
+                            feature=value, comma separated)
     mappings/<alphabet>.tsv label, ipa, kind, variant_of, source_ipa,
-                            reason; one file per alphabet, every label of
-                            the source listed (identity rows too)
+                            reason; one file per alphabet, named
+                            <source>_<notation>; every label of the
+                            source listed (identity rows too)
 
 The language's phones are library phones (phone_mapper.library) with the
-language's refinements. The dict tables callers use are generated from
-the mappings: table() label -> IPA, inverse() IPA -> main label.
+language's refinements. Each alphabet is an attribute of the language:
+
+    nld = language('nld')
+    nld.celex_disc.to_ipa('K')      -> 'ɛi'
+    nld.celex_disc.from_ipa('ɛi')   -> 'K'
+    nld.celex_disc.table()          -> {label: ipa}
 '''
 import csv
 import unicodedata
@@ -25,21 +31,21 @@ DIRECTORY = Path(__file__).parent / 'data' / 'languages'
 
 
 class Language:
-    '''One language (or variety): its phones, alphabets and mappings.
+    '''One language (or variety): its phones and alphabets.
     id              e.g. 'nld', 'eng-GB'
     phones          {ipa: language Phone}
-    mappings        {alphabet name: (Mapping, ...)}
+    alphabets       {name: Alphabet}; each also an attribute (nld.celex_disc)
     '''
 
-    def __init__(self, id, phones, mappings):
+    def __init__(self, id, phones, alphabets=()):
         self.id = id
         self.phones = dict(phones)
-        self.mappings = {name: tuple(rows) for name, rows in mappings.items()}
+        self.alphabets = {}
         for phone in self.phones.values():
             if phone.language != id:
                 raise ValueError(f'{phone!r} is not a phone of {id}')
-        for name, rows in self.mappings.items():
-            self._check_alphabet(name, rows)
+        for alphabet in alphabets:
+            self._add(alphabet)
 
     @classmethod
     def load(cls, id, library=None, directory=DIRECTORY):
@@ -56,61 +62,40 @@ class Language:
                 note=row.get('note') or '',
                 tense=row.get('tense') or '',
                 attested=_yes_no(row.get('attested') or 'yes'))
-        mappings = {}
+        alphabets = []
         for path in sorted((directory / 'mappings').glob('*.tsv')):
-            alphabet = Alphabet(path.stem, id)
-            mappings[alphabet.name] = [_mapping(alphabet, row, phones)
+            mappings = [_mapping(id, path.stem, row, phones)
                 for row in _read(path)]
-        return cls(id, phones, mappings)
+            alphabets.append(Alphabet(path.stem, id, mappings))
+        return cls(id, phones, alphabets)
+
+    def __getattr__(self, name):
+        alphabets = self.__dict__.get('alphabets', {})
+        if name in alphabets: return alphabets[name]
+        raise AttributeError(f'{self.__dict__.get("id")!r} has no '
+            f'alphabet or attribute {name!r}')
 
     def __repr__(self):
         return f'Language({self.id!r}, {len(self.phones)} phones, '\
-            f'alphabets {sorted(self.mappings)})'
+            f'alphabets {sorted(self.alphabets)})'
 
-    def alphabets(self):
-        return tuple(self.mappings)
-
-    def table(self, alphabet):
-        '''Return {label: ipa} for one alphabet.'''
-        return {m.label: m.phone.ipa for m in self.mappings[alphabet]}
-
-    def inverse(self, alphabet):
-        '''Return {ipa: label} for one alphabet, main labels only.'''
-        return {m.phone.ipa: m.label for m in self.mappings[alphabet]
-            if m.kind != 'variant'}
-
-    def overrides(self, alphabet):
-        '''Return the mappings whose phone differs from the source.'''
-        return tuple(m for m in self.mappings[alphabet] if m.is_override)
-
-    def _check_alphabet(self, name, rows):
-        labels, main = {}, {}
-        for m in rows:
-            if m.label in labels:
-                raise ValueError(f'{self.id} {name}: duplicate {m.label!r}')
-            labels[m.label] = m
-            if m.kind == 'variant': continue
-            if m.phone.ipa in main:
-                m_ = f'{self.id} {name}: {m.label!r} and '
-                m_ += f'{main[m.phone.ipa]!r} both map to {m.phone.ipa!r}; '
-                raise ValueError(m_ + 'make one a variant')
-            main[m.phone.ipa] = m.label
-        for m in rows:
-            if m.kind != 'variant': continue
-            target = labels.get(m.variant_of)
-            if target is None or target.kind == 'variant':
-                m_ = f'{self.id} {name}: {m.label!r} variant of '
-                raise ValueError(m_ + f'{m.variant_of!r}, not a main label')
-            if target.phone is not m.phone:
-                m_ = f'{self.id} {name}: variant {m.label!r} maps to '
-                m_ += f'{m.phone.ipa!r}, its main label to '
-                raise ValueError(m_ + repr(target.phone.ipa))
+    def _add(self, alphabet):
+        if alphabet.language != self.id:
+            raise ValueError(f'{alphabet!r} is not an alphabet of {self.id}')
+        if not alphabet.name.isidentifier() or hasattr(Language,
+                alphabet.name):
+            raise ValueError(f'{alphabet.name!r} cannot be an attribute')
+        for m in alphabet.mappings.values():
+            if self.phones.get(m.phone.ipa) is not m.phone:
+                e = f'{alphabet!r} {m.label!r}: {m.phone!r} is not a phone'
+                raise ValueError(e + f' of {self.id}')
+        self.alphabets[alphabet.name] = alphabet
 
 
-def _mapping(alphabet, row, phones):
+def _mapping(id, alphabet, row, phones):
     ipa = unicodedata.normalize('NFC', row['ipa'])
     if ipa not in phones:
-        m = f'{alphabet.language} {alphabet.name} {row["label"]!r}: '
+        m = f'{id}.{alphabet} {row["label"]!r}: '
         raise ValueError(m + f'{ipa!r} is not a phone of the language')
     return Mapping(alphabet, row['label'], phones[ipa],
         kind=row.get('kind') or 'exact',

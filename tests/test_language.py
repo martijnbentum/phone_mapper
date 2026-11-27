@@ -12,8 +12,18 @@ UNATTESTED = set('aːi eːu iu oːi yu ãː õː ɔ̃ː ɛ̃ː'.split())
 
 
 def test_dutch_celex_disc_tables_match_the_01_tables():
-    assert NLD.table('celex_disc') == disc_to_ipa['nld']
-    assert NLD.inverse('celex_disc') == ipa_to_disc['nld']
+    assert NLD.celex_disc.table() == disc_to_ipa['nld']
+    assert NLD.celex_disc.inverse() == ipa_to_disc['nld']
+
+
+def test_alphabet_calls():
+    assert NLD.celex_disc.to_ipa('K') == 'ɛi'
+    assert NLD.celex_disc.from_ipa('ɛi') == 'K'
+    assert NLD.celex_disc.phone('K') is NLD.phones['ɛi']
+    with pytest.raises(KeyError):
+        NLD.celex_disc.to_ipa('ɛi')
+    with pytest.raises(AttributeError):
+        NLD.webmaus_klingon
 
 
 def test_dutch_phones_are_the_inventory():
@@ -28,7 +38,7 @@ def test_bas_symbols_are_kept_but_not_attested():
 
 
 def test_overrides_carry_source_and_reason():
-    overrides = {m.label: m for m in NLD.overrides('celex_disc')}
+    overrides = {m.label: m for m in NLD.celex_disc.overrides()}
     assert overrides['<'].source_ipa == 'ɒː'
     assert overrides['<'].phone.ipa == 'ɔː'
     assert all(m.reason for m in overrides.values())
@@ -39,38 +49,62 @@ def dutch(*ipas):
     return {ipa: library[ipa].in_language('nld') for ipa in ipas}
 
 
-def test_language_rejects_two_main_labels_for_one_phone():
+def test_ipa_alphabet_override_is_the_label():
+    phones = dutch('ʋ', 'n')
+    webmaus = Alphabet('webmaus_ipa', 'nld', [
+        Mapping('webmaus_ipa', 'w', phones['ʋ'], reason='labiodental'),
+        Mapping('webmaus_ipa', 'n', phones['n'])])
+    assert webmaus.to_ipa('w') == 'ʋ'
+    assert [m.label for m in webmaus.overrides()] == ['w']
+    with pytest.raises(ValueError):
+        Alphabet('webmaus_ipa', 'nld', [Mapping('webmaus_ipa', 'w',
+            phones['ʋ'], source_ipa='w')])
+
+
+def test_alphabet_rejects_two_main_labels_for_one_phone():
     phones = dutch('ɛi')
-    alphabet = Alphabet('test', 'nld')
-    rows = [Mapping(alphabet, 'K', phones['ɛi']),
-        Mapping(alphabet, 'EI', phones['ɛi'])]
+    rows = [Mapping('test_disc', 'K', phones['ɛi']),
+        Mapping('test_disc', 'EI', phones['ɛi'])]
     with pytest.raises(ValueError):
-        Language('nld', phones, {'test': rows})
-    rows[1] = Mapping(alphabet, 'EI', phones['ɛi'], 'variant', 'K')
-    nld = Language('nld', phones, {'test': rows})
-    assert nld.table('test') == {'K': 'ɛi', 'EI': 'ɛi'}
-    assert nld.inverse('test') == {'ɛi': 'K'}
+        Alphabet('test_disc', 'nld', rows)
+    rows[1] = Mapping('test_disc', 'EI', phones['ɛi'], 'variant', 'K')
+    alphabet = Alphabet('test_disc', 'nld', rows)
+    assert alphabet.table() == {'K': 'ɛi', 'EI': 'ɛi'}
+    assert alphabet.inverse() == {'ɛi': 'K'}
+    nld = Language('nld', phones, [alphabet])
+    assert nld.test_disc.from_ipa('ɛi') == 'K'
 
 
-def test_language_rejects_bad_variants_and_duplicates():
+def test_alphabet_rejects_bad_variants_and_duplicates():
     phones = dutch('ɛi', 'œy')
-    alphabet = Alphabet('test', 'nld')
-    k = Mapping(alphabet, 'K', phones['ɛi'])
+    k = Mapping('test_disc', 'K', phones['ɛi'])
     with pytest.raises(ValueError):
-        Language('nld', phones, {'test': [k, k]})
-    wrong = Mapping(alphabet, 'L', phones['œy'], 'variant', 'K')
+        Alphabet('test_disc', 'nld', [k, k])
+    wrong = Mapping('test_disc', 'L', phones['œy'], 'variant', 'K')
     with pytest.raises(ValueError):
-        Language('nld', phones, {'test': [k, wrong]})
+        Alphabet('test_disc', 'nld', [k, wrong])
+
+
+def test_language_rejects_foreign_phones_and_bad_names():
+    phones = dutch('ɛi')
+    other = dutch('ɛi')  # equal label, but not this language's Phone
+    alphabet = Alphabet('test_disc', 'nld',
+        [Mapping('test_disc', 'K', other['ɛi'])])
+    with pytest.raises(ValueError):
+        Language('nld', phones, [alphabet])
+    clash = Alphabet('load', 'nld', [Mapping('load', 'K', phones['ɛi'])])
+    with pytest.raises(ValueError):
+        Language('nld', phones, [clash])
 
 
 def test_mapping_guards():
     phones = dutch('ɔː')
-    alphabet = Alphabet('test', 'nld')
     with pytest.raises(ValueError):
-        Mapping(alphabet, '<', phones['ɔː'], kind='alias')
+        Mapping('test_disc', '<', phones['ɔː'], kind='alias')
     with pytest.raises(ValueError):
-        Mapping(alphabet, '<', phones['ɔː'], variant_of='O')
+        Mapping('test_disc', '<', phones['ɔː'], variant_of='O')
     with pytest.raises(ValueError):
-        Mapping(alphabet, '<', phones['ɔː'], source_ipa='ɔː')
+        Mapping('test_disc', '<', phones['ɔː'], source_ipa='ɔː')
     with pytest.raises(ValueError):
-        Mapping(Alphabet('test', 'deu'), '<', phones['ɔː'])
+        Alphabet('test_disc', 'deu', [Mapping('test_disc', '<',
+            phones['ɔː'])])
