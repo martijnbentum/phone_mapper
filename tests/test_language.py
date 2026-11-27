@@ -1,7 +1,8 @@
 '''Language, Alphabet and Mapping: the Dutch slice.'''
 import pytest
 
-from phone_mapper.celex_disc import disc_to_ipa, ipa_to_disc
+from phone_mapper.celex_disc import (celex_to_ipa, disc_to_ipa, ipa_to_celex,
+    ipa_to_disc)
 from phone_mapper.inventory import ipa_inventory
 from phone_mapper.language import Language, language
 from phone_mapper.library import ipa_library
@@ -31,6 +32,14 @@ def test_dutch_celex_disc_tables_match_the_01_tables_apart_from_changes():
     assert NLD.celex_disc.table() == expected
     inverse = {changed(ipa): disc for ipa, disc in ipa_to_disc['nld'].items()}
     assert NLD.celex_disc.inverse() == inverse
+
+
+def test_dutch_celex_clx_tables_match_the_01_tables_apart_from_changes():
+    expected = {clx: changed(ipa) for clx, ipa in celex_to_ipa['nld'].items()}
+    assert NLD.celex_clx.table() == expected
+    inverse = {changed(ipa): clx for ipa, clx in ipa_to_celex['nld'].items()}
+    assert NLD.celex_clx.inverse() == inverse
+    assert NLD.celex_clx.to_ipa('O:') == 'ɔː'  # zone [zO:] (guide p. 3-27)
 
 
 def test_dutch_webmaus_sampa_matches_01_apart_from_changes():

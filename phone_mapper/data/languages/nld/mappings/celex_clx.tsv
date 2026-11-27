@@ -1,0 +1,45 @@
+label	ipa	kind	variant_of	source_ipa	reason
+i::	iː	exact		iːː	Dutch loan long i (analyse; 101 CELEX words) is iː once native tense i is written i
+y::	yː	exact		yːː	Dutch loan long y (centrifuge; 8 CELEX words) is yː once native tense y is written y
+E:	ɛː	exact			
+U:	œː	exact			
+O:	ɔː	exact		ɒː	Dutch loan long o is open-mid (zone, amazone; 388 CELEX words); CELEX Dutch never uses ɔː, so nothing merges
+@	ə	exact			
+A	ɑ	exact			
+E	ɛ	exact			
+G	ɣ	exact			
+I	ɪ	exact			
+EI	ɛi	exact			
+UI	œy	exact			
+AU	ɑu	exact			
+N	ŋ	exact			
+O	ɔ	exact			
+S	ʃ	exact			
+Z	ʒ	exact			
+dZ	d͡ʒ	exact		dʒ	affricates carry a tie bar (jazz, manager)
+a:	aː	exact			
+b	b	exact			
+d	d	exact			
+e:	eː	exact			
+f	f	exact			
+g	ɡ	exact		g	IPA g U+0261 instead of keyboard g U+0067 (voiced velar plosive: goal; k voiced in "ik ben")
+h	ɦ	exact		h	Dutch h is voiced (Booij 1995: 7, 10, "a voiced glottal fricative"; Gussenhoven 1992 writes /ɦ/); may need further review
+i:	i	exact		iː	Dutch tense i is written short, as in the CGN WebMAUS store and MAUS (niet, die); long only before r, unmarked in every source
+j	j	exact			
+k	k	exact			
+l	l	exact			
+m	m	exact			
+n	n	exact			
+o:	oː	exact			
+p	p	exact			
+r	r	exact		ʀ, r	the Dutch CELEX guide gives uvular and alveolar r (Table 2, p. 3-27); the Dutch phone r is a cover (place unspecified)
+s	s	exact			
+t	t	exact			
+u:	u	exact		uː	Dutch tense u is written short, as in the CGN WebMAUS store and MAUS (moet, boek)
+v	v	exact			
+w	ʋ	exact			
+x	x	exact			
+y:	y	exact		yː	Dutch tense y is written short, as in the CGN WebMAUS store and MAUS (nu, buut)
+z	z	exact			
+&:	øː	exact			
+U	ʏ	exact		ʉ	Dutch short u (put, bus; 24,889 CELEX words) is ʏ, as in the CGN WebMAUS store (215k phones) and MAUS
