@@ -6,6 +6,7 @@ from phone_mapper.inventory import ipa_inventory
 from phone_mapper.language import Language, language
 from phone_mapper.library import ipa_library
 from phone_mapper.mapping import Alphabet, Mapping
+from phone_mapper.phone import Adaptation
 
 NLD = language('nld')
 # deliberate changes from the 0.1 Dutch tables: {0.1 label: 0.2 phone}
@@ -54,6 +55,36 @@ def test_dutch_r_is_a_cover():
     assert r.base.features['coronal'] == '+'  # the library r is alveolar
     assert NLD.celex_disc.to_ipa('r') == 'r'
     assert {m.label for m in NLD.celex_disc.overrides()} >= {'r'}
+
+
+def test_dutch_native_vowels_tense_and_status():
+    lax, tense = set('ɪ ɛ ɑ ɔ ʏ'.split()), set('i y u eː øː aː oː ɛi œy ɑu'.split())
+    for ipa in lax | tense | {'ə'}:
+        assert NLD.phones[ipa].status == 'core'
+    assert {i for i in lax if NLD.phones[i].features['tense'] == '-'} == lax
+    assert {i for i in tense if NLD.phones[i].features['tense'] == '+'} == tense
+    assert NLD.phones['ə'].features['tense'] == '0'  # reduced: neither set
+    assert NLD.phones['ɔː'].status == 'marginal'
+
+
+def test_dutch_aa_is_back():
+    a = NLD.phones['aː']
+    assert a.features['back'] == '+' and a.base.features['back'] == '-'
+    [adaptation] = a.refinements['adaptations']
+    assert adaptation.feature == 'back' and 'Booij' in adaptation.source
+
+
+def test_adaptation_and_status_guards():
+    library = ipa_library()
+    with pytest.raises(ValueError):
+        Adaptation('back', '+', '', 'no source')
+    with pytest.raises(ValueError):
+        Adaptation('back', 'yes', 'Booij', 'bad value')
+    back = Adaptation('back', '+', 'Booij', 'patterns as back')
+    with pytest.raises(ValueError):
+        library['aː'].in_language('nld', adaptations=[back, back])
+    with pytest.raises(ValueError):
+        library['aː'].in_language('nld', status='common')
 
 
 def dutch(*ipas):

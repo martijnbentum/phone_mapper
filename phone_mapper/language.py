@@ -2,9 +2,14 @@
 
 Loaded from phone_mapper/data/languages/<id>/:
 
-    phones.tsv              ipa, tense, unspecified, override, note (tense: tense, lax or empty; unspecified:
-                            feature names, comma separated; override:
-                            feature=value, comma separated)
+    phones.tsv              ipa, status, tense, unspecified, note
+                            (status: core, marginal, undescribed or empty
+                            = not yet reviewed; tense: tense, lax or
+                            empty; unspecified: feature names, comma
+                            separated)
+    feature_adaptations.tsv ipa, feature, value, source, reason; one row
+                            per feature the language uses differently
+                            from the library symbol (optional file)
     mappings/<alphabet>.tsv label, ipa, kind, variant_of, source_ipa,
                             reason; one file per alphabet, named
                             <source>_<notation>; every label of the
@@ -25,6 +30,7 @@ from pathlib import Path
 
 from .library import ipa_library
 from .mapping import Alphabet, Mapping
+from .phone import Adaptation
 
 DIRECTORY = Path(__file__).parent / 'data' / 'languages'
 
@@ -51,15 +57,25 @@ class Language:
         '''Return the language read from its directory.'''
         library = library or ipa_library()
         directory = Path(directory) / id
+        adaptations = {}
+        path = directory / 'feature_adaptations.tsv'
+        for row in _read(path) if path.exists() else []:
+            ipa = unicodedata.normalize('NFC', row['ipa'])
+            adaptations.setdefault(ipa, []).append(Adaptation(row['feature'],
+                row['value'], row['source'], row['reason']))
         phones = {}
         for row in _read(directory / 'phones.tsv'):
             ipa = row['ipa']
             if ipa in phones: raise ValueError(f'{id}: duplicate {ipa!r}')
             phones[ipa] = library.phone(ipa).in_language(id,
                 unspecified=_split(row.get('unspecified')),
-                override=_pairs(row.get('override')),
+                adaptations=adaptations.pop(ipa, ()),
                 note=row.get('note') or '',
-                tense=row.get('tense') or '')
+                tense=row.get('tense') or '',
+                status=row.get('status') or '')
+        if adaptations:
+            raise ValueError(f'{id}: adaptations for unknown phones '
+                f'{sorted(adaptations)}')
         alphabets = []
         for path in sorted((directory / 'mappings').glob('*.tsv')):
             mappings = [_mapping(id, path.stem, row, phones)
@@ -110,14 +126,6 @@ def _read(path):
 def _split(text):
     return tuple(part.strip() for part in (text or '').split(',')
         if part.strip())
-
-
-def _pairs(text):
-    pairs = {}
-    for part in _split(text):
-        name, _, value = part.partition('=')
-        pairs[name.strip()] = value.strip()
-    return pairs or None
 
 
 @lru_cache(maxsize=None)

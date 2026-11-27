@@ -1,69 +1,69 @@
-ipa	tense	unspecified	override	note
+ipa	status	tense	unspecified	note
 (.)				
 (..)				
 (...)				
-aː				
+aː	core	tense		
 aːi				BAS MAUS label; long vowel + glide in Booij (pp. 10, 44); mapping open
 b				
 d				
 d͡ʒ				
-eː				
+eː	core	tense		
 eːu				BAS MAUS label; long vowel + glide in Booij (pp. 10, 44); mapping open
 f				
 ɦ				
-i				
+i	core	tense		
 iu				BAS MAUS label; long vowel + glide in Booij (pp. 10, 44); mapping open
-iː				
+iː	marginal			loan vowel
 j				
 k				
 l				
 m				
 n				
-oː				
+oː	core	tense		
 oːi				BAS MAUS label; long vowel + glide in Booij (pp. 10, 44); mapping open
 p				
-r		coronal,anterior,distributed,dorsal,high,low,back		cover for any Dutch r (alveolar, uvular, tap, approximant; Booij 1995: 7); every Dutch source writes one r
+r			coronal,anterior,distributed,dorsal,high,low,back	cover for any Dutch r (alveolar, uvular, tap, approximant; Booij 1995: 7); every Dutch source writes one r
 s				
 t				
-u				
+u	core	tense		
 v				
 x				
-y				
+y	core	tense		
 yu				BAS MAUS label; long vowel + glide in Booij (pp. 10, 44); mapping open
-yː				
+yː	marginal			loan vowel
 z				
-ãː				BAS MAUS label; long nasal vowel in French loans
-æ̃				
+ãː	marginal			BAS MAUS label; long nasal vowel in French loans
+æ̃	marginal			loan vowel
 ð				
-õː				BAS MAUS label; long nasal vowel in French loans
-øː				
+õː	marginal			BAS MAUS label; long nasal vowel in French loans
+øː	core	tense		
 ŋ				
-œy				
-œː				
-œ̃				
-ɑ				
-ɑu				
-ɑ̃				
-ɑ̃ː				
-ɒ̃ː				
-ɔ				
-ɔː				
-ɔ̃				
-ɔ̃ː				BAS MAUS label; long nasal vowel in French loans
-ə				
-əʊ				
-ɛ				
-ɛi				
-ɛː				
-ɛ̃				
-ɛ̃ː				BAS MAUS label; long nasal vowel in French loans
+œy	core	tense		
+œː	marginal			loan vowel
+œ̃	marginal			loan vowel
+ɑ	core	lax		
+ɑu	core	tense		
+ɑ̃	marginal			loan vowel
+ɑ̃ː	marginal			loan vowel
+ɒ̃ː	marginal			loan vowel
+ɔ	core	lax		
+ɔː	marginal			loan vowel
+ɔ̃	marginal			loan vowel
+ɔ̃ː	marginal			BAS MAUS label; long nasal vowel in French loans
+ə	core			
+əʊ	undescribed			BAS map @U (marked aus, Australian English); 0 in every Dutch corpus; drop with the webmaus alphabets
+ɛ	core	lax		
+ɛi	core	tense		
+ɛː	marginal			loan vowel
+ɛ̃	marginal			loan vowel
+ɛ̃ː	marginal			BAS MAUS label; long nasal vowel in French loans
 ɡ				
 ɣ				
-ɪ				
+ɪ	core	lax		
 ɲ				
 ʃ				
 ʋ				
-ʏ				
+ʏ	core	lax		
 ʒ				
 ʔ				
 θ				
