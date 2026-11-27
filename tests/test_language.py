@@ -42,6 +42,29 @@ def test_dutch_celex_clx_tables_match_the_01_tables_apart_from_changes():
     assert NLD.celex_clx.to_ipa('O:') == 'ɔː'  # zone [zO:] (guide p. 3-27)
 
 
+def test_dutch_cgn_and_diphone_match_01_apart_from_changes():
+    from phone_mapper.cgn import cgn_to_ipa, ipa_to_cgn
+    from phone_mapper import diphone
+    assert NLD.cgn_sampa.table() == {k: changed(v) for k, v in
+        cgn_to_ipa.items()}
+    assert NLD.cgn_sampa.inverse() == {changed(k): v for k, v in
+        ipa_to_cgn.items()}
+    assert NLD.diphone_codes.table() == {k: changed(v) for k, v in
+        diphone.to_ipa.items()}
+    assert NLD.diphone_codes.from_ipa('d͡ʒ') == 'dj'
+
+
+def test_dutch_baldey_matches_its_textgrids():
+    from phone_mapper.baldey import baldey_to_ipa
+    table = NLD.baldey_sampa.table()
+    # 0.1 labels that never occur in the 5,541 BALDEY TextGrids
+    assert set(baldey_to_ipa) - set(table) == {'Ei', 'Au', '2', 'S'}
+    assert table['T'] == 'øː' and baldey_to_ipa['T'] == 'θ'  # eu (teubel)
+    for label, ipa in table.items():
+        if label != 'T': assert ipa == changed(baldey_to_ipa[label])
+    assert NLD.baldey_sampa.from_ipa('ɛi') == 'E+'
+
+
 def test_dutch_webmaus_sampa_matches_01_apart_from_changes():
     expected = {}
     for label, ipa in maus_sampa_to_ipa['nld'].items():
