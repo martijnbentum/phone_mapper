@@ -3,41 +3,41 @@ ipa	status	tense	unspecified	note
 (..)				
 (...)				
 aː	core	tense		
-aːi				BAS MAUS label; long vowel + glide in Booij (pp. 10, 44); mapping open
-b				
-d				
-d͡ʒ				
+aːi	undescribed			BAS MAUS label; long vowel + glide in Booij (pp. 10, 44); maps to vowel + glide, dropped with the webmaus alphabets
+b	core			
+d	core			
+d͡ʒ	marginal			loans only (jazz)
 eː	core	tense		
-eːu				BAS MAUS label; long vowel + glide in Booij (pp. 10, 44); mapping open
-f				
-ɦ				
+eːu	undescribed			BAS MAUS label; long vowel + glide in Booij (pp. 10, 44); maps to vowel + glide, dropped with the webmaus alphabets
+f	core			
+ɦ	core			
 i	core	tense		
-iu				BAS MAUS label; long vowel + glide in Booij (pp. 10, 44); mapping open
+iu	undescribed			BAS MAUS label; long vowel + glide in Booij (pp. 10, 44); maps to vowel + glide, dropped with the webmaus alphabets
 iː	marginal	tense		loan vowel; tense because long (Booij: long = two timing units, as the native tense vowels); Gussenhoven lists loans as a separate marginal set (may need review)
-j				
-k				
-l				
-m				
-n				
+j	core			
+k	core			
+l	core			
+m	core			
+n	core			
 oː	core	tense		
-oːi				BAS MAUS label; long vowel + glide in Booij (pp. 10, 44); mapping open
-p				
-r			coronal,anterior,distributed,dorsal,high,low,back	cover for any Dutch r (alveolar, uvular, tap, approximant; Booij 1995: 7); every Dutch source writes one r
-s				
-t				
+oːi	undescribed			BAS MAUS label; long vowel + glide in Booij (pp. 10, 44); maps to vowel + glide, dropped with the webmaus alphabets
+p	core			
+r	core		coronal,anterior,distributed,dorsal,high,low,back	cover for any Dutch r (alveolar, uvular, tap, approximant; Booij 1995: 7); every Dutch source writes one r
+s	core			
+t	core			
 u	core	tense		
-v				
-x				
+v	core			
+x	core			
 y	core	tense		
-yu				BAS MAUS label; long vowel + glide in Booij (pp. 10, 44); mapping open
+yu	undescribed			BAS MAUS label; long vowel + glide in Booij (pp. 10, 44); maps to vowel + glide, dropped with the webmaus alphabets
 yː	marginal	tense		loan vowel; tense because long (Booij: long = two timing units, as the native tense vowels); Gussenhoven lists loans as a separate marginal set (may need review)
-z				
+z	core			
 ãː	marginal			BAS MAUS label; long nasal vowel in French loans
 æ̃	marginal			loan vowel
-ð				
+ð	undescribed			English loans in the BAS map; 0 in every Dutch corpus
 õː	marginal			BAS MAUS label; long nasal vowel in French loans
 øː	core	tense		
-ŋ				
+ŋ	core			
 œy	core	tense		
 œː	marginal	tense		loan vowel; tense because long (Booij: long = two timing units, as the native tense vowels); Gussenhoven lists loans as a separate marginal set (may need review)
 œ̃	marginal			loan vowel
@@ -57,13 +57,13 @@ z
 ɛː	marginal	tense		loan vowel; tense because long (Booij: long = two timing units, as the native tense vowels); Gussenhoven lists loans as a separate marginal set (may need review)
 ɛ̃	marginal			loan vowel
 ɛ̃ː	marginal			BAS MAUS label; long nasal vowel in French loans
-ɡ				
-ɣ				
+ɡ	marginal			Gussenhoven: marginal [g] in a few loans; WebMAUS also writes it for voiced k (ik ben)
+ɣ	core			
 ɪ	core	lax		
-ɲ				
-ʃ				
-ʋ				
+ɲ	marginal			/n/ before /j/ (oranje; Booij 1995: 7; Gussenhoven 1992); CELEX writes n j
+ʃ	marginal			/s/ before /j/, and loans (chef) (Booij 1995: 7; Gussenhoven 1992)
+ʋ	core			
 ʏ	core	lax		
-ʒ				
-ʔ				
-θ				
+ʒ	marginal			/z/ before /j/, and loans (jury) (Booij 1995: 7; Gussenhoven 1992)
+ʔ	marginal			predictable before vowel-initial syllables (beamen; Gussenhoven 1992); not in Booij
+θ	undescribed			English loans in the BAS map (and BALDEY); 0 in every Dutch corpus

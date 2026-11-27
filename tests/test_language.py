@@ -69,6 +69,14 @@ def test_dutch_native_vowels_tense_and_status():
         assert NLD.phones[ipa].features['tense'] == '+'
 
 
+def test_every_dutch_speech_phone_has_a_status():
+    missing = [ipa for ipa, p in NLD.phones.items()
+        if p.category != 'non-speech' and not p.status]
+    assert missing == []
+    assert NLD.phones['ʔ'].status == 'marginal'
+    assert NLD.phones['θ'].status == 'undescribed'
+
+
 def test_dutch_aa_is_back():
     a = NLD.phones['aː']
     assert a.features['back'] == '+' and a.base.features['back'] == '-'
