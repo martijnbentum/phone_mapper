@@ -1,25 +1,24 @@
-'''IPALibrary: every phone any language uses, language-neutral.
+'''IPALibrary: every phone the reviewed languages use, language-neutral.
 
-Loaded from phone_mapper/data/library/phones.tsv, one row per IPA label
-with its category and articulatory descriptors; the features are derived
-from the descriptors (phone_mapper.features). The library knows no
-languages: language-specific facts (roles, cover meanings, notes, aliases)
-belong to a language subset.
+The library is built from parts, read from phone_mapper/data/library/:
 
-Descriptor columns (empty when not applicable):
-    place, manner, voicing                  consonants
-    height, backness, rounding, tense       vowels and diphthongs
-    length, nasality, palatalized,          modifiers
-    syllabic, rhotic, optional
-    components                              diphthong parts, space separated
-Diphthongs take their features from the first component, as in phraser.
-Tenseness is how a language classifies its vowels, not a fact of the IPA
-label: a vowel without a tense descriptor gets tense 0 (unspecified), and
-the language sets it (English ɔː tense, Dutch ɔː lax).
-Modifiers: length long sets long; palatalized yes adds a palatal secondary
-articulation; syllabic yes/no sets syllabic; rhotic yes is a descriptor
-only (the feature set has no rhotic feature); optional yes marks a phone
-that may or may not be said (ʳ, possible linking r).
+    consonants.tsv      base consonants: place, manner, voicing
+    vowels.tsv          base vowels: height, backness, rounding, tense
+    diacritics.tsv      marks that change one descriptor (ː long,
+                        combining tilde nasal); applies_to says whether a
+                        mark goes on consonants, vowels or any base
+    non_speech.tsv      labels that are not sounds (MAUS pauses)
+
+A label is split into segments: a base (an affricate with tie bar is one
+base) followed by its diacritics. One segment gives a consonant or vowel
+phone: the base's descriptors changed by its diacritics. Two or more
+vowel segments give a diphthong, whose features come from its first part
+(as in phraser). Anything else is not a library phone.
+
+The library knows no languages: language-specific facts (attested,
+covers, notes) belong to a language subset (phone_mapper.language). Only
+rows reviewed here go into the tables. Tense: a vowel without a tense
+value gets tense 0; a language may set it.
 '''
 import csv
 import unicodedata
@@ -29,10 +28,9 @@ from pathlib import Path
 from .features import consonant_features, vowel_features
 from .phone import Phone
 
-PATH = Path(__file__).parent / 'data' / 'library' / 'phones.tsv'
-DESCRIPTORS = ('base', 'place', 'manner', 'voicing', 'height', 'backness',
-    'rounding', 'tense', 'length', 'nasality', 'palatalized', 'syllabic',
-    'rhotic', 'optional', 'components')
+DIRECTORY = Path(__file__).parent / 'data' / 'library'
+CONSONANT_DESCRIPTORS = ('place', 'manner', 'voicing')
+VOWEL_DESCRIPTORS = ('height', 'backness', 'rounding', 'tense')
 ALLOWED = {
     'voicing': ('voiced', 'voiceless'),
     'height': ('close', 'near-close', 'close-mid', 'mid', 'open-mid',
@@ -47,6 +45,8 @@ ALLOWED = {
     'rhotic': ('yes', 'no'),
     'optional': ('yes', 'no'),
 }
+APPLIES_TO = ('consonant', 'vowel', 'any')
+TIE_BAR = '͡'
 PALATAL = {'dorsal': '+', 'high': '+', 'low': '-', 'front': '+', 'back': '-'}
 
 
@@ -70,71 +70,164 @@ def derive_features(category, d):
     return features.override(changes) if changes else features
 
 
-class IPALibrary:
-    '''All library phones, keyed by IPA label.'''
+def nfc(text):
+    return unicodedata.normalize('NFC', text)
 
-    def __init__(self, phones):
+
+class IPALibrary:
+    '''Library phones, built on request from base sounds and diacritics.
+    consonants      {ipa: {place, manner, voicing}}
+    vowels          {ipa: {height, backness, rounding, tense}}
+    diacritics      {mark: {name, applies_to, descriptor, value}}
+    non_speech      labels that are not sounds
+    '''
+
+    def __init__(self, consonants, vowels, diacritics, non_speech=()):
+        self.consonants = {nfc(k): dict(v) for k, v in consonants.items()}
+        self.vowels = {nfc(k): dict(v) for k, v in vowels.items()}
+        self.diacritics = {k: dict(v) for k, v in diacritics.items()}
+        self.non_speech = tuple(nfc(label) for label in non_speech)
+        self._check()
         self._phones = {}
-        for phone in phones:
-            if phone.ipa in self._phones:
-                raise ValueError(f'duplicate library phone {phone.ipa!r}')
-            if not phone.is_library_phone:
-                raise ValueError(f'{phone!r} is not a library phone')
-            self._phones[phone.ipa] = phone
-        self._check_components()
 
     @classmethod
-    def load(cls, path=PATH):
-        '''Return the library read from a phones TSV file.'''
-        with Path(path).open(encoding='utf-8') as handle:
-            rows = list(csv.DictReader(handle, delimiter='\t'))
-        return cls(phone_from_row(row) for row in rows)
+    def load(cls, directory=DIRECTORY):
+        '''Return the library read from its four TSV files.'''
+        directory = Path(directory)
+        consonants = _rows_by(directory / 'consonants.tsv', 'ipa',
+            CONSONANT_DESCRIPTORS)
+        vowels = _rows_by(directory / 'vowels.tsv', 'ipa', VOWEL_DESCRIPTORS)
+        diacritics = _rows_by(directory / 'diacritics.tsv', 'mark',
+            ('name', 'applies_to', 'descriptor', 'value'))
+        non_speech = _rows_by(directory / 'non_speech.tsv', 'ipa', ())
+        return cls(consonants, vowels, diacritics, non_speech)
 
-    def __getitem__(self, ipa):
-        return self._phones[unicodedata.normalize('NFC', ipa)]
+    def __getitem__(self, label):
+        return self.phone(label)
 
-    def __contains__(self, ipa):
-        return unicodedata.normalize('NFC', ipa) in self._phones
-
-    def __iter__(self):
-        return iter(self._phones.values())
-
-    def __len__(self):
-        return len(self._phones)
+    def __contains__(self, label):
+        try: self.phone(label)
+        except ValueError: return False
+        return True
 
     def __repr__(self):
-        return f'IPALibrary({len(self)} phones)'
+        n = len(self.consonants) + len(self.vowels)
+        return f'IPALibrary({n} base sounds, {len(self.diacritics)} '\
+            'diacritics)'
 
-    def labels(self):
-        return tuple(self._phones)
+    def bases(self):
+        '''Return the base sounds (consonants, then vowels).'''
+        return tuple(self.consonants) + tuple(self.vowels)
 
-    def category(self, category):
-        '''Return the phones of one category.'''
-        return tuple(p for p in self if p.category == category)
+    def phone(self, label):
+        '''Return the library Phone for an IPA label (any normalisation).
+        Raises ValueError when the label does not follow from the parts.
+        '''
+        label = nfc(label)
+        if label not in self._phones:
+            self._phones[label] = self._build(label)
+        return self._phones[label]
 
-    def _check_components(self):
-        for phone in self:
-            parts = phone.descriptors.get('components', '').split()
-            missing = [part for part in parts if part not in self._phones]
-            if missing:
-                m = f'{phone.ipa!r}: components {missing} not in the library'
+    def segments(self, label):
+        '''Return [(base, marks)] for a label; marks in NFD order.'''
+        text = unicodedata.normalize('NFD', label)
+        result, i = [], 0
+        while i < len(text):
+            base = text[i]
+            i += 1
+            if i < len(text) and text[i] == TIE_BAR:
+                base += text[i:i + 2]
+                i += 2
+            marks = ''
+            while i < len(text) and self._is_mark(text[i]):
+                marks += text[i]
+                i += 1
+            result.append((nfc(base), marks))
+        return result
+
+    def _is_mark(self, char):
+        return char in self.diacritics or unicodedata.combining(char)
+
+    def _build(self, label):
+        if label in self.non_speech:
+            return Phone(label, 'non-speech')
+        segments = self.segments(label)
+        parts = [self._segment(label, base, marks)
+            for base, marks in segments]
+        if len(parts) == 1:
+            category, descriptors = parts[0]
+            return Phone(label, category, descriptors,
+                derive_features(category, descriptors))
+        if any(category != 'vowel' for category, _ in parts):
+            m = f'{label!r}: a sequence that is not a diphthong'
+            raise ValueError(m)
+        descriptors = dict(parts[0][1])
+        descriptors['components'] = ' '.join(nfc(b + m)
+            for b, m in segments)
+        return Phone(label, 'diphthong', descriptors,
+            derive_features('diphthong', descriptors))
+
+    def _segment(self, label, base, marks):
+        '''Return (category, descriptors) for one base plus its marks.'''
+        if base in self.consonants:
+            category, row = 'consonant', self.consonants[base]
+        elif base in self.vowels:
+            category, row = 'vowel', self.vowels[base]
+        else:
+            raise ValueError(f'{label!r}: no base sound {base!r}')
+        descriptors = {k: v for k, v in row.items() if v}
+        descriptors['base'] = base
+        descriptors['length'] = 'short'
+        if category == 'vowel': descriptors['nasality'] = 'oral'
+        for mark in marks:
+            if mark not in self.diacritics:
+                m = f'{label!r}: unknown diacritic U+{ord(mark):04X}'
                 raise ValueError(m)
+            diacritic = self.diacritics[mark]
+            if diacritic['applies_to'] not in ('any', category):
+                m = f'{label!r}: {diacritic["name"]} does not go on a '
+                raise ValueError(m + category)
+            descriptors[diacritic['descriptor']] = diacritic['value']
+        return category, descriptors
+
+    def _check(self):
+        for table, names in ((self.consonants, CONSONANT_DESCRIPTORS),
+                (self.vowels, VOWEL_DESCRIPTORS)):
+            for ipa, row in table.items():
+                for name in names:
+                    _check_value(ipa, name, row.get(name, ''))
+        both = set(self.consonants) & set(self.vowels)
+        if both: raise ValueError(f'both consonant and vowel: {both}')
+        for mark, row in self.diacritics.items():
+            if row['applies_to'] not in APPLIES_TO:
+                m = f'diacritic {row["name"]}: applies_to '
+                raise ValueError(m + repr(row['applies_to']))
+            if row['descriptor'] not in ALLOWED:
+                m = f'diacritic {row["name"]}: unknown descriptor '
+                raise ValueError(m + repr(row['descriptor']))
+            _check_value(mark, row['descriptor'], row['value'])
 
 
-def phone_from_row(row):
-    '''Return a library Phone from one phones.tsv row.'''
-    ipa = row['ipa']
-    if unicodedata.normalize('NFC', ipa) != ipa:
-        raise ValueError(f'{ipa!r} is not NFC')
-    category = row['category']
-    descriptors = {key: row[key] for key in DESCRIPTORS if row.get(key)}
-    for key, value in descriptors.items():
-        if key in ALLOWED and value not in ALLOWED[key]:
-            raise ValueError(f'{ipa!r}: {key} {value!r} not in {ALLOWED[key]}')
-    if category == 'diphthong' and not descriptors.get('components'):
-        raise ValueError(f'{ipa!r}: a diphthong needs components')
-    return Phone(ipa, category, descriptors, derive_features(category,
-        descriptors))
+def _check_value(where, name, value):
+    if not value:
+        if name == 'tense': return
+        raise ValueError(f'{where!r}: {name} is empty')
+    if name in ALLOWED and value not in ALLOWED[name]:
+        raise ValueError(f'{where!r}: {name} {value!r} not in {ALLOWED[name]}')
+
+
+def _rows_by(path, key, columns):
+    '''Return {row[key]: {column: value}} from a TSV file.'''
+    with Path(path).open(encoding='utf-8') as handle:
+        rows = list(csv.DictReader(handle, delimiter='\t'))
+    result = {}
+    for row in rows:
+        name = row[key]
+        if name in result: raise ValueError(f'{path.name}: duplicate {name!r}')
+        if key == 'ipa' and nfc(name) != name:
+            raise ValueError(f'{path.name}: {name!r} is not NFC')
+        result[name] = {column: row.get(column) or '' for column in columns}
+    return result
 
 
 @lru_cache(maxsize=None)

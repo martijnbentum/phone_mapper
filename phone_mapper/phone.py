@@ -27,7 +27,8 @@ class Phone:
     features        Features, or None for non-speech labels
     language        None for a library phone, else a language id ('nld')
     base            for a language phone: the library Phone it refines
-    refinements     language refinements: unspecified, override, note
+    refinements     language refinements: attested, unspecified,
+                    override, note
     '''
     ipa: str
     category: str
@@ -64,16 +65,24 @@ class Phone:
         return self.features is not None and self.features['syllabic'] == '+'
 
     @property
+    def attested(self):
+        '''False for a language phone the language does not use (a label
+        a source alphabet has, e.g. BAS Dutch ãː); True otherwise.'''
+        return self.refinements.get('attested', True)
+
+    @property
     def optional(self):
         '''True for a phone that may or may not be pronounced (ʳ).'''
         return self.descriptors.get('optional') == 'yes'
 
-    def in_language(self, language, unspecified=(), override=None, note=''):
+    def in_language(self, language, unspecified=(), override=None, note='',
+            attested=True):
         '''Return this library phone as used in one language.
         language        language id, e.g. 'nld' or 'eng-GB'
         unspecified     features the language leaves open (set to 0)
         override        {feature: value}, declared changes (last resort)
         note            language remarks
+        attested        False for a label the language does not use
         '''
         if not self.is_library_phone:
             raise ValueError(f'{self!r} is already a language phone')
@@ -83,6 +92,7 @@ class Phone:
         if features is not None and override:
             features = features.override(override)
         refinements = {}
+        if not attested: refinements['attested'] = False
         if unspecified: refinements['unspecified'] = tuple(unspecified)
         if override: refinements['override'] = dict(override)
         if note: refinements['note'] = note
