@@ -20,6 +20,15 @@ not copied into this public repo):
   example words (pp. 1-2); rule B.9 (p. 3): the loan vowel and nasal
   vowel symbols `E: Y: O: E~ A~ O~ Y~` only in loan words.
 
+- Lexicon: CGN lexicon 2.0, `CGN2/data/lexicon/
+  text/cgnlex_2.0.txt` (fields separated by `\`; field 7 Dutch canonical
+  transcription, field 10 "Uitspraak CELEX": syllables and main stress,
+  CGN symbol set, mostly checked by hand, field 11 status V/O). Field
+  documentation: `doc_Dutch/topics/lexicon/README_cgnlex_V2.0.htm`, which
+  calls the CELEX-column representation "phonemic, at a level between
+  phonological and phonetic". Source of most Dutch example transcriptions
+  (`phone_mapper/data/languages/nld/examples.tsv`).
+
 Notes on the rationale's IPA column:
 
 - Length is not marked on the native long vowels (`i y e ø a o u`): "since

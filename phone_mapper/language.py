@@ -10,6 +10,10 @@ Loaded from phone_mapper/data/languages/<id>/:
     feature_adaptations.tsv ipa, feature, value, source, reason; one row
                             per feature the language uses differently
                             from the library symbol (optional file)
+    examples.tsv            word, ipa, phones, source, note; ipa is the
+                            word's transcription (phones separated by
+                            spaces), phones the phone(s) it illustrates;
+                            the first word for a phone is its main example
     mappings/<alphabet>.tsv label, ipa, kind, variant_of, source_ipa,
                             reason; one file per alphabet, named
                             <source>_<notation>; every label of the
@@ -22,6 +26,9 @@ language's refinements. Each alphabet is an attribute of the language:
     nld.celex_disc.to_ipa('K')      -> 'ɛi'
     nld.celex_disc.from_ipa('ɛi')   -> 'K'
     nld.celex_disc.table()          -> {label: ipa}
+    nld.example('ɦ').word           -> 'had'
+    nld.example('ɦ').in_alphabet('webmaus_sampa')  -> 'h A t'
+    nld.example_table()             -> {ipa: word}, one main word per phone
 '''
 import csv
 import unicodedata
@@ -35,6 +42,33 @@ from .phone import Adaptation
 DIRECTORY = Path(__file__).parent / 'data' / 'languages'
 
 
+class Example:
+    '''An example word: its transcription in the language's phones, the
+    phones it illustrates, and where it comes from.'''
+
+    def __init__(self, language, word, phones, illustrates, source,
+            note=''):
+        self.language = language
+        self.word = word
+        self.phones = tuple(phones)
+        self.illustrates = tuple(illustrates)
+        self.source = source
+        self.note = note
+
+    @property
+    def ipa(self):
+        return ' '.join(p.ipa for p in self.phones)
+
+    def in_alphabet(self, name):
+        '''Return the transcription in one alphabet (main labels, spaces
+        between phones); KeyError if a phone has no label there.'''
+        alphabet = self.language.alphabets[name]
+        return ' '.join(alphabet.from_ipa(p.ipa) for p in self.phones)
+
+    def __repr__(self):
+        return f'Example({self.word!r}, {self.ipa!r})'
+
+
 class Language:
     '''One language (or variety): its phones and alphabets.
     id              e.g. 'nld', 'eng-GB'
@@ -46,6 +80,7 @@ class Language:
         self.id = id
         self.phones = dict(phones)
         self.alphabets = {}
+        self._examples = []
         for phone in self.phones.values():
             if phone.language != id:
                 raise ValueError(f'{phone!r} is not a phone of {id}')
@@ -86,7 +121,47 @@ class Language:
             mappings = [_mapping(id, path.stem, row, phones)
                 for row in _read(path)]
             alphabets.append(Alphabet(path.stem, id, mappings))
-        return cls(id, phones, alphabets)
+        language = cls(id, phones, alphabets)
+        path = directory / 'examples.tsv'
+        for row in _read(path) if path.exists() else []:
+            language.add_example(row['word'], row['ipa'], row['phones'],
+                row['source'], row.get('note') or '')
+        return language
+
+    def add_example(self, word, ipa, illustrates, source, note=''):
+        '''Add an example word; ipa and illustrates are IPA labels
+        separated by spaces, all phones of this language.'''
+        where = f'{self.id} example {word!r}'
+        labels = unicodedata.normalize('NFC', ipa).split()
+        shown = unicodedata.normalize('NFC', illustrates).split()
+        for label in labels:
+            if label not in self.phones:
+                raise ValueError(f'{where}: {label!r} is not a phone')
+        if not shown or not set(shown) <= set(labels):
+            raise ValueError(f'{where}: illustrates {shown}, not all in '
+                f'{labels}')
+        if not source: raise ValueError(f'{where}: no source')
+        self._examples.append(Example(self, word,
+            [self.phones[label] for label in labels], shown, source, note))
+
+    def examples(self, ipa=None):
+        '''Return the example words, or those that illustrate one phone.'''
+        if ipa is None: return tuple(self._examples)
+        ipa = unicodedata.normalize('NFC', ipa)
+        return tuple(e for e in self._examples if ipa in e.illustrates)
+
+    def example(self, ipa):
+        '''Return the main (first) example word for a phone.'''
+        found = self.examples(ipa)
+        if not found: raise KeyError(f'{self.id} has no example for {ipa!r}')
+        return found[0]
+
+    def example_table(self):
+        '''Return {ipa: word}: the main example word per phone.'''
+        table = {}
+        for e in self._examples:
+            for ipa in e.illustrates: table.setdefault(ipa, e.word)
+        return table
 
     def __getattr__(self, name):
         alphabets = self.__dict__.get('alphabets', {})

@@ -5,6 +5,7 @@ IPA labels) are enforced when a Language is loaded. This report lists what
 deserves a look, at three levels:
 
     phone       per language phone: no status, not used by any alphabet,
+                no example word (core and marginal phones),
                 an adaptation that changes nothing, contradictory values
                 (warnings); with its adaptations the phone has the features
                 of another IPA symbol (info)
@@ -113,6 +114,8 @@ def phone_findings(lang):
             add('warning', 'no status (not reviewed)')
         if ipa not in used:
             add('warning', 'no alphabet maps to this phone')
+        if phone.status in ('core', 'marginal') and not lang.examples(ipa):
+            add('warning', 'no example word')
         adaptations = phone.refinements.get('adaptations', ())
         for a in adaptations:
             if phone.base.features[a.feature] == a.value:

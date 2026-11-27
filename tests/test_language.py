@@ -48,10 +48,11 @@ def test_dutch_cgn_and_diphone_match_01_apart_from_changes():
     from phone_mapper import diphone
     # nasal vowels from the CGN rationale (p. 13; 0.1 borrowed CELEX's)
     nasal = {'E~': 'ɛ̃', 'A~': 'ɑ̃', 'O~': 'ɔ̃'}
+    added = {'J': 'ɲ'}  # in the CGN protocol and data, missing from 0.1
     assert NLD.cgn_sampa.table() == {k: nasal.get(k) or changed(v)
-        for k, v in cgn_to_ipa.items()}
+        for k, v in cgn_to_ipa.items()} | added
     assert NLD.cgn_sampa.inverse() == {nasal.get(v) or changed(k): v
-        for k, v in ipa_to_cgn.items()}
+        for k, v in ipa_to_cgn.items()} | {v: k for k, v in added.items()}
     assert NLD.diphone_codes.table() == {k: changed(v) for k, v in
         diphone.to_ipa.items()}
     assert NLD.diphone_codes.from_ipa('d͡ʒ') == 'dj'
@@ -99,10 +100,37 @@ def test_public_api():
     import phone_mapper
     nld = phone_mapper.language('nld')
     assert nld is NLD and nld.celex_disc.to_ipa('K') == 'ɛi'
-    assert phone_mapper.report('nld').warnings == ()
+    assert len(phone_mapper.report('nld').warnings) == 4  # see test_report
     with pytest.raises(ValueError, match='not a 0.2 language yet'):
         phone_mapper.language('deu')
     assert phone_mapper.disc_to_ipa  # 0.1 names stay
+
+
+def test_dutch_examples():
+    e = NLD.example('ɦ')
+    assert (e.word, e.ipa) == ('had', 'ɦ ɑ t')
+    assert e.in_alphabet('webmaus_sampa') == 'h A t'
+    assert e.in_alphabet('cgn_sampa') == 'h A t'
+    assert [x.word for x in NLD.examples('ɦ')] == ['had', 'geheel']
+    table = NLD.example_table()
+    assert table['ʏ'] == 'put' and table['ɲ'] == 'oranje'
+    assert table['ʔ'] == 'beamen' and table['iː'] == 'analyse'
+    with pytest.raises(KeyError):
+        NLD.example('θ')  # undescribed: no example needed
+    with pytest.raises(KeyError):  # no CELEX label for ʔ
+        NLD.example('ʔ').in_alphabet('celex_disc')
+
+
+def test_example_guards():
+    lang = Language('nld', dutch('ɛi', 'k'), [])
+    with pytest.raises(ValueError):
+        lang.add_example('wijk', 'ʋ ɛi k', 'ɛi', 'test')  # ʋ not a phone
+    with pytest.raises(ValueError):
+        lang.add_example('kei', 'k ɛi', 'k ɛi ɛi x', 'test')
+    with pytest.raises(ValueError):
+        lang.add_example('kei', 'k ɛi', 'ɛi', '')  # no source
+    lang.add_example('kei', 'k ɛi', 'ɛi', 'test')
+    assert lang.example_table() == {'ɛi': 'kei'}
 
 
 def test_alphabet_calls():

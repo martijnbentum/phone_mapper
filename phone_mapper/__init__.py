@@ -29,7 +29,7 @@ from .mapper import (
 from .validate import validate
 
 from .features import Features
-from .language import Language, language
+from .language import Example, Language, language
 from .library import IPALibrary, ipa_library
 from .mapping import Alphabet, Mapping
 from .phone import Adaptation, Phone
@@ -39,6 +39,7 @@ __all__ = [
     # 0.2
     'Adaptation',
     'Alphabet',
+    'Example',
     'Features',
     'IPALibrary',
     'Language',
