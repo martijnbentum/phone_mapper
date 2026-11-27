@@ -149,13 +149,13 @@ def test_every_dutch_speech_phone_has_a_status():
     assert NLD.phones['θ'].status == 'undescribed'
 
 
-def test_dutch_aa_is_back():
+def test_dutch_aa_is_not_adapted():
+    # Booij's back /a/ was adapted, then dropped: Dutch aː
+    # keeps the library features of a U+0061 (open front)
     a = NLD.phones['aː']
-    assert a.features['back'] == '+' and a.base.features['back'] == '-'
-    assert a.features['front'] == '-'  # follows from back + (Booij: [back])
-    assert {(x.feature, x.value) for x in a.refinements['adaptations']} == {
-        ('back', '+'), ('front', '-')}
-    assert all('Booij' in x.source for x in a.refinements['adaptations'])
+    assert a.features['back'] == '-' and a.features['front'] == '+'
+    assert 'adaptations' not in a.refinements
+    assert 'Booij' in a.refinements['note']
 
 
 def test_adaptation_and_status_guards():

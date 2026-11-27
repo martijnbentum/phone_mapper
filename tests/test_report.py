@@ -10,10 +10,6 @@ from phone_mapper.report import (language_findings, overview_findings,
 def test_dutch_has_no_warnings():
     r = report('nld')
     assert r.warnings == ()
-    messages = [f.message for f in r.infos if f.subject == 'nld aː']
-    assert messages == ['after the adaptations (back +, front -) its '
-        'features are those of the IPA symbol ɑː (apart from tense, which '
-        'the language sets): in features, nld aː is ɑː']
     assert r.rows[0]['language'] == 'nld' and r.rows[0]['alphabets'] == 7
     assert 'nld' in str(r)
 
@@ -42,7 +38,9 @@ def test_phone_checks():
     assert ('tst a', 'no alphabet maps to this phone') in warnings
     infos = messages(phone_findings(lang), 'info')
     assert ('tst h', 'after the adaptations (voice +) its features are '
-        'those of the IPA symbol ɦ: in features, tst h is ɦ') in infos
+        'those of another IPA symbol. tst h (U+0068 LATIN SMALL LETTER H; '
+        'voiceless glottal fricative); other symbol ɦ (U+0266 LATIN SMALL '
+        'LETTER H WITH HOOK; voiced glottal fricative)') in infos
     same = Adaptation('voice', '-', 'test', 'already voiceless')
     assert ('tst h', 'adaptation voice - equals the library value') in \
         messages(phone_findings(toy(adapt=[same])), 'warning')

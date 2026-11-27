@@ -21,6 +21,7 @@ deserves a look, at three levels:
 Thresholds for "many differences" are not set yet (decide when a second
 language is in; working notes, parking item 13).
 '''
+import unicodedata
 from collections import Counter
 from dataclasses import dataclass
 
@@ -129,9 +130,11 @@ def phone_findings(lang):
                 if differ <= set(LANGUAGE_SET):
                     rest = ' (apart from ' + ', '.join(sorted(differ)) + \
                         ', which the language sets)' if differ else ''
+                    other = ipa_library()[symbol]
                     add('info', f'after the adaptations ({changes}) its '
-                        f'features are those of the IPA symbol {symbol}'
-                        f'{rest}: in features, {lang.id} {ipa} is {symbol}')
+                        f'features are those of another IPA symbol{rest}. '
+                        f'{lang.id} {describe(phone.base)}; other symbol '
+                        f'{describe(other)}')
     return findings
 
 
@@ -179,6 +182,30 @@ def overview_findings(adapted, ids):
         if others: message += '; library value in ' + ', '.join(others)
         findings.append(Finding('overview', 'info', 'all', message))
     return findings
+
+
+def describe(phone):
+    '''Return the label with its code points, Unicode names and phonetic
+    description, so look-alike symbols can be told apart:
+    "ɑː (U+0251 LATIN SMALL LETTER ALPHA, U+02D0 MODIFIER LETTER
+    TRIANGULAR COLON; open back unrounded long vowel)".'''
+    chars = ', '.join(f'U+{ord(c):04X} {unicodedata.name(c, "?")}'
+        for c in phone.ipa)
+    return f'{phone.ipa} ({chars}; {description(phone)})'
+
+
+def description(phone):
+    '''Return a phonetic description from the descriptors.'''
+    d = phone.descriptors
+    if phone.category == 'consonant':
+        words = [d.get('voicing'), d.get('place'), d.get('manner')]
+    elif phone.category == 'vowel':
+        words = [d.get('height'), d.get('backness'), d.get('rounding'),
+            'nasal' if d.get('nasality') == 'nasal' else '',
+            'long' if d.get('length') == 'long' else '', 'vowel']
+    else:
+        return phone.category
+    return ' '.join(w for w in words if w)
 
 
 def _candidates():
