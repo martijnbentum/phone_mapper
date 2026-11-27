@@ -8,7 +8,6 @@ from phone_mapper.library import ipa_library
 from phone_mapper.mapping import Alphabet, Mapping
 
 NLD = language('nld')
-UNATTESTED = set('aːi eːu iu oːi yu ãː õː ɔ̃ː ɛ̃ː'.split())
 # deliberate changes from the 0.1 Dutch tables: {0.1 label: 0.2 phone}
 CHANGED = {'h': 'ɦ'}  # Dutch h is voiced (Booij, Gussenhoven)
 
@@ -38,11 +37,6 @@ def test_dutch_phones_are_the_inventory():
     assert set(NLD.phones) == {changed(ipa) for ipa in ipa_inventory['nld']}
     for phone in NLD.phones.values():
         assert phone.language == 'nld' and phone.base.is_library_phone
-
-
-def test_bas_symbols_are_kept_but_not_attested():
-    unattested = {ipa for ipa, p in NLD.phones.items() if not p.attested}
-    assert unattested == UNATTESTED
 
 
 def test_overrides_carry_source_and_reason():

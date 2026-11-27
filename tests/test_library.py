@@ -143,8 +143,6 @@ def test_in_language_keeps_the_library_phone():
     assert german.features['coronal'] == '0'
     assert r.features['coronal'] == '+'
     assert german.refinements['note'] == 'cover'
-    assert german.attested
-    assert not r.in_language('nld', attested=False).attested
     with pytest.raises(ValueError):
         german.in_language('nld')
 

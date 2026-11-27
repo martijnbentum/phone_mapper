@@ -2,8 +2,7 @@
 
 Loaded from phone_mapper/data/languages/<id>/:
 
-    phones.tsv              ipa, attested, tense, unspecified, override,
-                            note (tense: tense, lax or empty; unspecified:
+    phones.tsv              ipa, tense, unspecified, override, note (tense: tense, lax or empty; unspecified:
                             feature names, comma separated; override:
                             feature=value, comma separated)
     mappings/<alphabet>.tsv label, ipa, kind, variant_of, source_ipa,
@@ -60,8 +59,7 @@ class Language:
                 unspecified=_split(row.get('unspecified')),
                 override=_pairs(row.get('override')),
                 note=row.get('note') or '',
-                tense=row.get('tense') or '',
-                attested=_yes_no(row.get('attested') or 'yes'))
+                tense=row.get('tense') or '')
         alphabets = []
         for path in sorted((directory / 'mappings').glob('*.tsv')):
             mappings = [_mapping(id, path.stem, row, phones)
@@ -120,11 +118,6 @@ def _pairs(text):
         name, _, value = part.partition('=')
         pairs[name.strip()] = value.strip()
     return pairs or None
-
-
-def _yes_no(text):
-    if text not in ('yes', 'no'): raise ValueError(f'not yes/no: {text!r}')
-    return text == 'yes'
 
 
 @lru_cache(maxsize=None)

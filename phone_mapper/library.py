@@ -15,7 +15,7 @@ phone: the base's descriptors changed by its diacritics. Two or more
 vowel segments give a diphthong, whose features come from its first part
 (as in phraser). Anything else is not a library phone.
 
-The library knows no languages: language-specific facts (attested,
+The library knows no languages: language-specific facts (tense,
 covers, notes) belong to a language subset (phone_mapper.language). Only
 rows reviewed here go into the tables. Tenseness is how a language groups
 its vowels, not something the IPA label says: library vowels have tense 0

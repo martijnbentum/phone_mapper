@@ -1,69 +1,69 @@
-ipa	attested	tense	unspecified	override	note
-(.)	yes				
-(..)	yes				
-(...)	yes				
-aː	yes				
-aːi	no				BAS Dutch MAUS symbol, not used in Dutch
-b	yes				
-d	yes				
-d͡ʒ	yes				
-eː	yes				
-eːu	no				BAS Dutch MAUS symbol, not used in Dutch
-f	yes				
-ɦ	yes				
-i	yes				
-iu	no				BAS Dutch MAUS symbol, not used in Dutch
-iː	yes				
-j	yes				
-k	yes				
-l	yes				
-m	yes				
-n	yes				
-oː	yes				
-oːi	no				BAS Dutch MAUS symbol, not used in Dutch
-p	yes				
-r	yes				
-s	yes				
-t	yes				
-u	yes				
-v	yes				
-x	yes				
-y	yes				
-yu	no				BAS Dutch MAUS symbol, not used in Dutch
-yː	yes				
-z	yes				
-ãː	no				BAS Dutch MAUS symbol, not used in Dutch
-æ̃	yes				
-ð	yes				
-õː	no				BAS Dutch MAUS symbol, not used in Dutch
-øː	yes				
-ŋ	yes				
-œy	yes				
-œː	yes				
-œ̃	yes				
-ɑ	yes				
-ɑu	yes				
-ɑ̃	yes				
-ɑ̃ː	yes				
-ɒ̃ː	yes				
-ɔ	yes				
-ɔː	yes				
-ɔ̃	yes				
-ɔ̃ː	no				BAS Dutch MAUS symbol, not used in Dutch
-ə	yes				
-əʊ	yes				
-ɛ	yes				
-ɛi	yes				
-ɛː	yes				
-ɛ̃	yes				
-ɛ̃ː	no				BAS Dutch MAUS symbol, not used in Dutch
-ɡ	yes				
-ɣ	yes				
-ɪ	yes				
-ɲ	yes				
-ʃ	yes				
-ʋ	yes				
-ʏ	yes				
-ʒ	yes				
-ʔ	yes				
-θ	yes				
+ipa	tense	unspecified	override	note
+(.)				
+(..)				
+(...)				
+aː				
+aːi				BAS MAUS label; long vowel + glide in Booij (pp. 10, 44); mapping open
+b				
+d				
+d͡ʒ				
+eː				
+eːu				BAS MAUS label; long vowel + glide in Booij (pp. 10, 44); mapping open
+f				
+ɦ				
+i				
+iu				BAS MAUS label; long vowel + glide in Booij (pp. 10, 44); mapping open
+iː				
+j				
+k				
+l				
+m				
+n				
+oː				
+oːi				BAS MAUS label; long vowel + glide in Booij (pp. 10, 44); mapping open
+p				
+r				
+s				
+t				
+u				
+v				
+x				
+y				
+yu				BAS MAUS label; long vowel + glide in Booij (pp. 10, 44); mapping open
+yː				
+z				
+ãː				BAS MAUS label; long nasal vowel in French loans
+æ̃				
+ð				
+õː				BAS MAUS label; long nasal vowel in French loans
+øː				
+ŋ				
+œy				
+œː				
+œ̃				
+ɑ				
+ɑu				
+ɑ̃				
+ɑ̃ː				
+ɒ̃ː				
+ɔ				
+ɔː				
+ɔ̃				
+ɔ̃ː				BAS MAUS label; long nasal vowel in French loans
+ə				
+əʊ				
+ɛ				
+ɛi				
+ɛː				
+ɛ̃				
+ɛ̃ː				BAS MAUS label; long nasal vowel in French loans
+ɡ				
+ɣ				
+ɪ				
+ɲ				
+ʃ				
+ʋ				
+ʏ				
+ʒ				
+ʔ				
+θ				
