@@ -1,0 +1,64 @@
+label	ipa	kind	variant_of	source_ipa	reason
+(..)	(..)	exact			
+(.)	(.)	exact			
+(...)	(...)	exact			optional pause
+oːi	oː j	sequence			long vowel + glide (Booij 1995: 10, 44); Dutch WebMAUS G2P writes two labels and never this one (Common Voice, CGN)
+ɔ̃ː	ɔ̃ː	exact			
+õː	õː	exact			
+eːu	eː ʋ	sequence			long vowel + glide (Booij 1995: 10, 44); Dutch WebMAUS G2P writes two labels and never this one (Common Voice, CGN)
+ɛ̃ː	ɛ̃ː	exact			
+aːi	aː j	sequence			long vowel + glide (Booij 1995: 10, 44); Dutch WebMAUS G2P writes two labels and never this one (Common Voice, CGN)
+ãː	ãː	exact			
+yu	y ʋ	sequence			long vowel + glide (Booij 1995: 10, 44); Dutch WebMAUS G2P writes two labels and never this one (Common Voice, CGN)
+ui	œy	variant	œy		the G2P writes ui for spelling ui = œy (huidige, uit, vliegtuig; 14,729 in Common Voice Dutch KAN-MAU (dutch_review.md)); MAUS realises it as 9y in 4 of 5 words
+əʊ	əʊ	exact			
+ɔː	ɔː	exact			
+ɔ̃	ɔ̃	exact			
+oː	oː	exact			
+iu	i ʋ	sequence			long vowel + glide (Booij 1995: 10, 44); Dutch WebMAUS G2P writes two labels and never this one (Common Voice, CGN)
+ɛɪ	ɛi	variant	ɛi		BAS marks EI English (ɛɪ); the Dutch ei/ij diphthong is ɛi; the G2P writes Ei
+ɛi	ɛi	exact			
+ɛː	ɛː	exact			
+ɛ̃	ɛ̃	exact			
+eː	eː	exact			
+ɑu	ɑu	exact			
+ɑ̃	ɑ̃	exact			
+aː	aː	exact			
+œy	œy	exact			
+œː	øː	exact			the G2P writes 9: for the native eu (steun, euro, gebeuren; 5,875 in Common Voice Dutch KAN-MAU (dutch_review.md), 2: never), which other sources write øː
+øː	øː	variant	œː		MAUS realises the G2P 9: as 2: in part of the cases (1,949 MAU intervals); same Dutch vowel
+ʒ	ʒ	exact			
+z	z	exact			
+ʏ	ʏ	exact			
+y	y	exact			
+x	x	exact			
+w	ʋ	exact			Dutch w is labiodental ʋ (Booij 1995: 7; Gussenhoven 1992)
+v	v	exact			
+u	u	exact			
+θ	θ	exact			
+t	t	exact			
+ʃ	ʃ	exact			
+s	s	exact			
+r	r	exact			
+p	p	exact			
+ɔ	ɔ	exact			
+ŋ	ŋ	exact			
+n	n	exact			
+m	m	exact			
+l	l	exact			
+k	k	exact			
+ɲ	ɲ	exact			
+j	j	exact			
+ɪ	ɪ	exact			
+i	i	exact			
+h	ɦ	exact			Dutch h is voiced (Booij 1995: 7, 10; Gussenhoven 1992 writes /ɦ/); may need further review
+ɣ	ɣ	exact			
+ɡ	ɡ	exact			
+f	f	exact			
+ɛ	ɛ	exact			
+ð	ð	exact			
+d	d	exact			
+b	b	exact			
+ɑ	ɑ	exact			
+ə	ə	exact			
+ʔ	ʔ	exact			

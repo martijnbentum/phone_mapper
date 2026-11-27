@@ -100,18 +100,22 @@ class Language:
                 alphabet.name):
             raise ValueError(f'{alphabet.name!r} cannot be an attribute')
         for m in alphabet.mappings.values():
-            if self.phones.get(m.phone.ipa) is not m.phone:
-                e = f'{alphabet!r} {m.label!r}: {m.phone!r} is not a phone'
-                raise ValueError(e + f' of {self.id}')
+            for phone in m.phones:
+                if self.phones.get(phone.ipa) is not phone:
+                    e = f'{alphabet!r} {m.label!r}: {phone!r} is not a '
+                    raise ValueError(e + f'phone of {self.id}')
         self.alphabets[alphabet.name] = alphabet
 
 
 def _mapping(id, alphabet, row, phones):
-    ipa = unicodedata.normalize('NFC', row['ipa'])
-    if ipa not in phones:
-        m = f'{id}.{alphabet} {row["label"]!r}: '
-        raise ValueError(m + f'{ipa!r} is not a phone of the language')
-    return Mapping(alphabet, row['label'], phones[ipa],
+    ipas = unicodedata.normalize('NFC', row['ipa']).split()
+    for ipa in ipas:
+        if ipa not in phones:
+            m = f'{id}.{alphabet} {row["label"]!r}: '
+            raise ValueError(m + f'{ipa!r} is not a phone of the language')
+    phone = tuple(phones[ipa] for ipa in ipas)
+    if len(phone) == 1: phone = phone[0]
+    return Mapping(alphabet, row['label'], phone,
         kind=row.get('kind') or 'exact',
         variant_of=row.get('variant_of') or '',
         source_ipa=row.get('source_ipa') or '',

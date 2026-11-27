@@ -5,12 +5,21 @@ from phone_mapper.celex_disc import disc_to_ipa, ipa_to_disc
 from phone_mapper.inventory import ipa_inventory
 from phone_mapper.language import Language, language
 from phone_mapper.library import ipa_library
+from phone_mapper.maus import maus_sampa_to_ipa, ipa_to_maus_sampa
 from phone_mapper.mapping import Alphabet, Mapping
 from phone_mapper.phone import Adaptation
 
 NLD = language('nld')
 # deliberate changes from the 0.1 Dutch tables: {0.1 label: 0.2 phone}
 CHANGED = {'h': 'ɦ'}  # Dutch h is voiced (Booij, Gussenhoven)
+
+
+# BAS vowel + glide labels: sequences, not Dutch phones
+SEQUENCES = {'a:i': 'aː j', 'o:i': 'oː j', 'e:u': 'eː ʋ', 'iu': 'i ʋ',
+    'yu': 'y ʋ'}
+DROPPED = {'aːi', 'oːi', 'eːu', 'iu', 'yu'}
+# WebMAUS: the G2P writes 9: for the native eu
+WEBMAUS_CHANGED = {'9:': 'øː'}
 
 
 def changed(label):
@@ -24,6 +33,33 @@ def test_dutch_celex_disc_tables_match_the_01_tables_apart_from_changes():
     assert NLD.celex_disc.inverse() == inverse
 
 
+def test_dutch_webmaus_sampa_matches_01_apart_from_changes():
+    expected = {}
+    for label, ipa in maus_sampa_to_ipa['nld'].items():
+        expected[label] = SEQUENCES.get(label) or WEBMAUS_CHANGED.get(label) \
+            or changed(ipa)
+    assert NLD.webmaus_sampa.table() == expected
+    inverse = NLD.webmaus_sampa.inverse()
+    # main labels: what the G2P writes (0.1 took BAS table order)
+    assert inverse['œy'] == '9y' and ipa_to_maus_sampa['nld']['œy'] == 'ui'
+    assert inverse['ɛi'] == 'Ei' and inverse['øː'] == '9:'
+    assert 'œː' not in inverse and 'aː j' not in inverse
+
+
+def test_webmaus_sequences_and_ipa_alphabet():
+    assert NLD.webmaus_sampa.to_ipa('a:i') == 'aː j'
+    assert [p.ipa for p in NLD.webmaus_sampa.phone('a:i')] == ['aː', 'j']
+    ipa = NLD.webmaus_ipa
+    assert ipa.to_ipa('w') == 'ʋ' and ipa.to_ipa('h') == 'ɦ'
+    assert ipa.to_ipa('ui') == 'œy' and ipa.to_ipa('oːi') == 'oː j'
+    assert ipa.to_ipa('œː') == 'øː'
+    assert ipa.to_ipa('a\u0303ː') == 'ãː'  # NFD input, NFC label
+    assert {m.label for m in ipa.overrides()} == {'oːi', 'eːu', 'aːi', 'yu',
+        'iu', 'ui', 'ɛɪ', 'œː', 'w', 'h'}
+    with pytest.raises(ValueError):  # several phones need kind sequence
+        Mapping('x_ipa', 'aːi', tuple(dutch('aː', 'j').values()))
+
+
 def test_alphabet_calls():
     assert NLD.celex_disc.to_ipa('K') == 'ɛi'
     assert NLD.celex_disc.from_ipa('ɛi') == 'K'
@@ -35,7 +71,8 @@ def test_alphabet_calls():
 
 
 def test_dutch_phones_are_the_inventory():
-    assert set(NLD.phones) == {changed(ipa) for ipa in ipa_inventory['nld']}
+    expected = {changed(ipa) for ipa in ipa_inventory['nld']} - DROPPED
+    assert set(NLD.phones) == expected
     for phone in NLD.phones.values():
         assert phone.language == 'nld' and phone.base.is_library_phone
 

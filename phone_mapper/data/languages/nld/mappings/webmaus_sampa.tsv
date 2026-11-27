@@ -1,0 +1,68 @@
+label	ipa	kind	variant_of	source_ipa	reason
+<usb>	(..)	exact			
+<nib>	(.)	exact			
+<p:>	(...)	exact			optional pause
+<p>	(...)	variant	<p:>		pause
+o:i	oː j	sequence		oːi	long vowel + glide (Booij 1995: 10, 44); Dutch WebMAUS G2P writes two labels and never this one (Common Voice, CGN)
+O:~	ɔ̃ː	exact			
+o:~	õː	exact			
+e:u	eː ʋ	sequence		eːu	long vowel + glide (Booij 1995: 10, 44); Dutch WebMAUS G2P writes two labels and never this one (Common Voice, CGN)
+E:~	ɛ̃ː	exact			
+a:i	aː j	sequence		aːi	long vowel + glide (Booij 1995: 10, 44); Dutch WebMAUS G2P writes two labels and never this one (Common Voice, CGN)
+a:~	ãː	exact			
+yu	y ʋ	sequence		yu	long vowel + glide (Booij 1995: 10, 44); Dutch WebMAUS G2P writes two labels and never this one (Common Voice, CGN)
+ui	œy	variant	9y	ui	the G2P writes ui for spelling ui = œy (huidige, uit, vliegtuig; 14,729 in Common Voice Dutch KAN-MAU (dutch_review.md)); MAUS realises it as 9y in 4 of 5 words
+@U	əʊ	exact			
+O:	ɔː	exact			
+O~	ɔ̃	exact			
+o:	oː	exact			
+iu	i ʋ	sequence		iu	long vowel + glide (Booij 1995: 10, 44); Dutch WebMAUS G2P writes two labels and never this one (Common Voice, CGN)
+EI	ɛi	variant	Ei	ɛɪ	BAS marks EI English (ɛɪ); the Dutch ei/ij diphthong is ɛi; the G2P writes Ei
+Ei	ɛi	exact			
+E:	ɛː	exact			
+E~	ɛ̃	exact			
+e:	eː	exact			
+Au	ɑu	exact			
+A~	ɑ̃	exact			
+a:	aː	exact			
+9y	œy	exact			
+9:	øː	exact		œː	the G2P writes 9: for the native eu (steun, euro, gebeuren; 5,875 in Common Voice Dutch KAN-MAU (dutch_review.md), 2: never), which other sources write øː
+2:	øː	variant	9:		MAUS realises the G2P 9: as 2: in part of the cases (1,949 MAU intervals); same Dutch vowel
+Z	ʒ	exact			
+z	z	exact			
+Y	ʏ	exact			
+y	y	exact			
+x	x	exact			
+w	ʋ	exact		w	Dutch w is labiodental ʋ (Booij 1995: 7; Gussenhoven 1992)
+v	v	exact			
+u	u	exact			
+T	θ	exact			
+t	t	exact			
+S	ʃ	exact			
+s	s	exact			
+r	r	exact			
+p	p	exact			
+O	ɔ	exact			
+N	ŋ	exact			
+n	n	exact			
+m	m	exact			
+l	l	exact			
+k	k	exact			
+J	ɲ	exact			
+j	j	exact			
+I	ɪ	exact			
+i	i	exact			
+h	ɦ	exact		h	Dutch h is voiced (Booij 1995: 7, 10; Gussenhoven 1992 writes /ɦ/); may need further review
+G	ɣ	exact			
+g	ɡ	exact			
+f	f	exact			
+E	ɛ	exact			
+D	ð	exact			
+d	d	exact			
+b	b	exact			
+A	ɑ	exact			
+#	(...)	variant	<p:>		inter-word silence
+@	ə	exact			
+?	ʔ	exact			
+>	(...)	variant	<p:>		trailing silence
+<	(...)	variant	<p:>		initial silence
