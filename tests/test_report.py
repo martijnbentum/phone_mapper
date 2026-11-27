@@ -37,10 +37,11 @@ def test_phone_checks():
     assert ('tst a', 'no status (not reviewed)') in warnings
     assert ('tst a', 'no alphabet maps to this phone') in warnings
     infos = messages(phone_findings(lang), 'info')
-    assert ('tst h', 'after the adaptations (voice +) its features are '
-        'those of another IPA symbol. tst h (U+0068 LATIN SMALL LETTER H; '
-        'voiceless glottal fricative); other symbol ɦ (U+0266 LATIN SMALL '
-        'LETTER H WITH HOOK; voiced glottal fricative)') in infos
+    assert ('tst h', 'after the adaptations (voice +), phone 1 has the '
+        'features of phone 2\n'
+        '  phone 1  tst h  voiceless glottal fricative  Unicode U+0068\n'
+        '  phone 2      ɦ  voiced glottal fricative     Unicode U+0266') \
+        in infos
     same = Adaptation('voice', '-', 'test', 'already voiceless')
     assert ('tst h', 'adaptation voice - equals the library value') in \
         messages(phone_findings(toy(adapt=[same])), 'warning')

@@ -21,7 +21,6 @@ deserves a look, at three levels:
 Thresholds for "many differences" are not set yet (decide when a second
 language is in; working notes, parking item 13).
 '''
-import unicodedata
 from collections import Counter
 from dataclasses import dataclass
 
@@ -42,7 +41,8 @@ class Finding:
     message: str
 
     def __str__(self):
-        return f'{self.severity:7} {self.subject}: {self.message}'
+        message = self.message.replace('\n', '\n' + ' ' * 10)
+        return f'{self.severity:7} {self.subject}: {message}'
 
 
 class Report:
@@ -129,12 +129,11 @@ def phone_findings(lang):
                 differ = set(phone.features.differs(features))
                 if differ <= set(LANGUAGE_SET):
                     rest = ' (apart from ' + ', '.join(sorted(differ)) + \
-                        ', which the language sets)' if differ else ''
+                        ')' if differ else ''
                     other = ipa_library()[symbol]
-                    add('info', f'after the adaptations ({changes}) its '
-                        f'features are those of another IPA symbol{rest}. '
-                        f'{lang.id} {describe(phone.base)}; other symbol '
-                        f'{describe(other)}')
+                    add('info', f'after the adaptations ({changes}), phone '
+                        f'1 has the features of phone 2{rest}\n' +
+                        compare(phone.base, other, lang.id))
     return findings
 
 
@@ -184,14 +183,28 @@ def overview_findings(adapted, ids):
     return findings
 
 
-def describe(phone):
-    '''Return the label with its code points, Unicode names and phonetic
-    description, so look-alike symbols can be told apart:
-    "ɑː (U+0251 LATIN SMALL LETTER ALPHA, U+02D0 MODIFIER LETTER
-    TRIANGULAR COLON; open back unrounded long vowel)".'''
-    chars = ', '.join(f'U+{ord(c):04X} {unicodedata.name(c, "?")}'
-        for c in phone.ipa)
-    return f'{phone.ipa} ({chars}; {description(phone)})'
+def compare(phone1, phone2, language=''):
+    '''Return two aligned lines, one per phone: label, phonetic
+    description and code points, so look-alike symbols can be told
+    apart (a U+0061 vs ɑ U+0251):
+
+      phone 1  nld aː  open front unrounded long vowel  Unicode U+0061 U+02D0
+      phone 2      ɑː  open back unrounded long vowel   Unicode U+0251 U+02D0
+    '''
+    labels = [f'{language} {phone1.ipa}'.strip(), phone2.ipa]
+    texts = [description(phone1), description(phone2)]
+    lw, tw = max(map(len, labels)), max(map(len, texts))
+    lines = []
+    for i, (phone, label, text) in enumerate(zip((phone1, phone2), labels,
+            texts), 1):
+        lines.append(f'  phone {i}  {label:>{lw}}  {text:<{tw}}  Unicode '
+            + codepoints(phone.ipa))
+    return '\n'.join(lines)
+
+
+def codepoints(text):
+    '''Return the code points of a label: "U+0251 U+02D0".'''
+    return ' '.join(f'U+{ord(c):04X}' for c in text)
 
 
 def description(phone):
