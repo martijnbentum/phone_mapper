@@ -1,5 +1,9 @@
 '''Cross-check the library against PanPhon (dev dependency, test only).
 
+The check is on library phones (phone.base): what the IPA symbol says,
+not how a language uses it. Language sources (Booij for Dutch) inform a
+language's refinements, not these values.
+
 1. Every part of every language phone is a segment PanPhon knows: this
    stands in for diacritic conditions (which bases a mark may attach to).
 2. Features agree with PanPhon's vectors, apart from conventions and the
@@ -33,19 +37,17 @@ KNOWN = {
     # IPA a is open front; PanPhon makes it back
     'aː': {'back': ('-', '+')},
     'ãː': {'back': ('-', '+')},
-    # schwa is central (front -, back -); PanPhon makes it back
+    # schwa is central (front -, back -); PanPhon: back
     'ə': {'back': ('-', '+')},
     # labials: anterior applies to coronals only (Hayes); PanPhon follows
     # SPE (labials anterior +)
     'b': {'anterior': ('0', '+')}, 'f': {'anterior': ('0', '+')},
     'm': {'anterior': ('0', '+')}, 'p': {'anterior': ('0', '+')},
     'v': {'anterior': ('0', '+')},
-    # ʋ: we treat the labiodental approximant as a consonant (as l, r);
-    # PanPhon as a glide (consonantal -)
-    'ʋ': {'consonantal': ('+', '-'), 'anterior': ('0', '+')},
+    'ʋ': {'anterior': ('0', '+')},
     # laryngeals: our rules (ported from phraser) give h, ʔ consonantal -,
     # sonorant -, place features 0, h spread glottis +; PanPhon differs;
-    # to review with the Dutch review
+    # to review (Booij, Gussenhoven; a Dutch finding goes to Dutch)
     'h': {'sonorant': ('-', '+'), 'consonantal': ('-', '+'),
         'spread_glottis': ('+', '-'), 'back': ('0', '+')},
     'ʔ': {'sonorant': ('-', '+'), 'back': ('0', '+')},
@@ -58,9 +60,10 @@ def table():
 
 
 def speech_phones():
+    '''Yield the library phones the languages use.'''
     for id in LANGUAGES:
         for phone in language(id).phones.values():
-            if phone.category != 'non-speech': yield phone
+            if phone.category != 'non-speech': yield phone.base
 
 
 def nfc(text):

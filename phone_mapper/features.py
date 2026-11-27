@@ -137,7 +137,9 @@ class Features:
         return Features(values)
 
 
-GLIDE_PLACES = ('palatal', 'labial-velar', 'labial-palatal')
+# approximants at these places are glides (consonantal -): j w ɥ, and ʋ
+# (as PanPhon)
+GLIDE_PLACES = ('palatal', 'labial-velar', 'labial-palatal', 'labiodental')
 LABIAL_PLACES = ('bilabial', 'labiodental', 'labial-velar', 'labial-palatal')
 CORONAL_PLACES = ('dental', 'alveolar', 'postalveolar', 'retroflex',
     'alveolo-palatal')
