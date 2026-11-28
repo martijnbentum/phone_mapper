@@ -12,7 +12,8 @@ The library is built from parts (see `phone_mapper/library.py`):
 Long, nasal and other modified phones and diphthongs are not listed: they
 follow from a base sound plus diacritics, or from vowel parts. Only rows
 reviewed here go in; a row in these files is reviewed. The rows hold what
-Dutch needs.
+Dutch needs, plus the German additions (draft; open points
+in working notes).
 
 The 44 base sounds are a draft for the Dutch review,
 taken from the earlier flat library (which was seeded from phraser). That

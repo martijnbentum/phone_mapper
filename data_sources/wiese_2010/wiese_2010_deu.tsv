@@ -1,0 +1,51 @@
+ipa	class	wiese_status	page	note
+p	consonant	phoneme	46	table 14
+b	consonant	phoneme	46	table 14; not word-final (final devoicing, p. 102)
+t	consonant	phoneme	46	table 14
+d	consonant	phoneme	46	table 14; not word-final
+k	consonant	phoneme	46	table 14
+g	consonant	phoneme	46	table 14; not word-final
+f	consonant	phoneme	46	table 14
+v	consonant	phoneme	46	table 14; not word-final
+s	consonant	phoneme	46	table 14
+z	consonant	phoneme	46	table 14; not word-final
+ʃ	consonant	phoneme	46	table 14
+ʒ	consonant	phoneme	46	table 14; loans
+ç	consonant	allophone of /ç/	46, 54	listed in table 14, then analysed as one phoneme with [x]: [ç] after front vowels, after consonants, initial in loans (Chemie, China)
+x	consonant	allophone of /ç/	46, 54	only after non-front vowels u ʊ o ɔ a; domain is the stem (Biochemie [bioçemiː], p. 101)
+h	consonant	phoneme	47	table 14; Wiese doubts the medial pair (p. 53)
+ʁ	consonant	phoneme /ʁ/	47, 55	table 14; one r phoneme, realised regionally as trill, uvular trill, fricative or approximant (p. 45); [ʁ] in the onset, [ɐ] in the rhyme (p. 55)
+l	consonant	phoneme	47	table 14
+j	consonant	phoneme	47	table 14
+m	consonant	phoneme	47	table 14
+n	consonant	phoneme	47	table 14
+ŋ	consonant	questioned	47, 106	table 14; possibly /ng/ via nasal assimilation and g-deletion (p. 106)
+ʔ	consonant	predictable, not a phoneme	56, 83-85	inserted when a foot would begin with a vowel; may be absent in southern varieties (p. 84)
+p͡f	affricate	questioned	51	(17); behaves as a unit (no mirror cluster)
+t͡s	affricate	questioned	51-52	(17), (19); reverse order [st] also occurs initially and finally
+t͡ʃ	affricate	questioned	51	(17)
+d͡ʒ	affricate	questioned	51	(17); loans only; often not counted
+iː	vowel	phoneme	48	table 15; tense
+ɪ	vowel	phoneme	48	table 15; lax
+eː	vowel	phoneme	48	table 15; tense
+ɛ	vowel	phoneme	48	table 15; lax
+ɛː	vowel	phoneme	48	table 15; "a long version of the same vowel" as ɛ; merged with eː by some speakers
+a	vowel	phoneme	48, 37	table 15; Wiese: central, differs from aː in length only; others write [a] – [ɑː] (p. 37)
+aː	vowel	phoneme	48, 37	table 15; whether a/aː differ in tenseness is unclear (p. 49)
+yː	vowel	phoneme	48	table 15; tense
+ʏ	vowel	phoneme	48	table 15; lax
+øː	vowel	phoneme	48	table 15; tense
+œ	vowel	phoneme	48	table 15; lax
+uː	vowel	phoneme	48	table 15; tense
+ʊ	vowel	phoneme	48	table 15; lax
+oː	vowel	phoneme	48	table 15; tense
+ɔ	vowel	phoneme	48	table 15; lax
+ə	vowel	questioned	48, 56	table 15; only in unstressed syllables, inserted or dropped (pp. 107-109); near-minimal pairs only
+ɐ	vowel	allophone of /ʁ/	48, 55, 107-108	table 15, then analysed as vocalised /ʁ/ in the rhyme; obligatory in standard German; syllabic (Filter [fɪltɐ]) or non-syllabic (Dekor [dekoɐ̯])
+aɪ	diphthong	questioned	48, 50-51	table 15 /aɪ/; transcribed [aɪ̯] (p. 39)
+aʊ	diphthong	questioned	48, 50-51	table 15 /aʊ/
+ɔʏ	diphthong	questioned	48, 110	table 15 prints /ɔɪ/; the umlaut section (p. 110) writes /ɔʏ/ (rauben – Räuber)
+ʊɪ̯	diphthong	marginal	39, 51	"marginal diphthong", not in table 15
+ɛɪ̯	diphthong	marginal	52-53	counted as German: not replaced by [aɪ]
+õ	vowel	loan, replaced	53	Duden lists nasal vowels; strong tendency to replace by vowel + ŋ
+ã	vowel	loan, replaced	53	as õ

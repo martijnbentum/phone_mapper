@@ -141,6 +141,12 @@ class IPALibrary:
             while i < len(text) and self._is_mark(text[i]):
                 marks += text[i]
                 i += 1
+            # a base that is one precomposed letter (ç = c + U+0327 in
+            # NFD) keeps its own mark
+            for k in range(len(marks), 0, -1):
+                if nfc(base + marks[:k]) in self.bases():
+                    base, marks = base + marks[:k], marks[k:]
+                    break
             result.append((nfc(base), marks))
         return result
 

@@ -99,6 +99,13 @@ def test_labels_any_normalisation():
     assert decomposed not in lib  # no base e
 
 
+def test_precomposed_base_keeps_its_mark():
+    # ç is c + combining cedilla in NFD; the cedilla is not a diacritic
+    for label in ('ç', 'ç'):
+        assert LIBRARY[label].descriptors['base'] == 'ç'
+    assert LIBRARY['ç'].features['front'] == '+'
+
+
 def test_labels_that_do_not_follow_are_rejected():
     assert 'g' not in LIBRARY  # keyboard g U+0067 is not a base sound
     assert 'ʋ̃' not in LIBRARY  # nasal mark does not go on consonants
