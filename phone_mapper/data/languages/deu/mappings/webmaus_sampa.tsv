@@ -1,0 +1,78 @@
+label	ipa	kind	variant_of	source_ipa	reason
+<usb>	(..)	exact			
+<nib>	(.)	exact			
+<p:>	(...)	exact			optional pause
+<p>	(...)	variant	<p:>		pause
+a:~	ãː	exact			
+E:~	ɛ̃ː	exact			
+o:~	õː	exact			
+2:	øː	exact			
+9:	œː	exact			
+e:	eː	exact			
+e~	ẽ	exact			
+i:	iː	exact			
+E:	ɛː	exact			
+E~	ɛ̃	exact			
+a:	aː	exact			
+o:	oː	exact			
+o~	õ	exact			
+u:	uː	exact			
+y:	yː	exact			
+aI	aɪ	exact			
+aU	aʊ	exact			
+OY	ɔʏ	exact			
+EI	ɛɪ	exact			
+@U	əʊ	exact			
+a~	ã	exact			
+O~	ɔ̃	exact			
+ts	t͡s	exact		ts	affricates carry a tie bar
+tS	t͡ʃ	exact		tʃ	affricates carry a tie bar
+pf	p͡f	exact		pf	affricates carry a tie bar
+dZ	d͡ʒ	exact		dʒ	affricates carry a tie bar
+s	s	exact			
+n	n	exact			
+9	œ	exact			
+6	ɐ	exact			
+2	ø	exact			
+p	p	exact			
+b	b	exact			
+t	t	exact			
+T	θ	exact			
+d	d	exact			
+D	ð	exact			
+k	k	exact			
+g	ɡ	exact			
+Q	ɒ	exact			
+f	f	exact			
+v	v	exact			
+w	w	exact			
+z	z	exact			
+S	ʃ	exact			
+Z	ʒ	exact			
+C	ç	exact			
+j	j	exact			
+x	x	exact			
+h	h	exact			
+m	m	exact			
+N	ŋ	exact			
+l	l	exact			
+L	ʎ	exact			
+r	ʁ	exact		r	German /r/ (war, ihre, gerade); BAS gives the alveolar trill
+R	ʀ	exact			
+I	ɪ	exact			
+i	i	exact			
+E	ɛ	exact			
+e	e	exact			
+a	a	exact			
+O	ɔ	exact			
+o	o	exact			
+U	ʊ	exact			
+u	u	exact			
+Y	ʏ	exact			
+y	y	exact			
+@	ə	exact			
+<	(...)	variant	<p:>		initial silence
+>	(...)	variant	<p:>		trailing silence
+?	ʔ	exact			
+#	(...)	variant	<p:>		inter-word silence
+6_^	ɐ̯	exact			not a BAS label: written by the Common Voice German TextGrid fix (fix_german_r.py) for 6 directly after a vowel (der, wir, mehr); _^ is the X-SAMPA non-syllabic mark

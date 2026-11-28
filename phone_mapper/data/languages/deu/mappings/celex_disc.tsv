@@ -1,0 +1,60 @@
+label	ipa	kind	variant_of	source_ipa	reason
+p	p	exact			
+b	b	exact			
+t	t	exact			
+d	d	exact			
+k	k	exact			
+g	ɡ	exact			
+N	ŋ	exact			
+m	m	exact			
+n	n	exact			
+l	l	exact			
+r	r	exact		ʀ, r	CELEX cover symbol for uvular and alveolar r (guide: ʀ, r); German r is a cover phone; realised as ʁ, ɐ̯ or ɐ in MAUS (relation, parking item 8)
+f	f	exact			
+v	v	exact			
+s	s	exact			
+z	z	exact			
+S	ʃ	exact			
+Z	ʒ	exact			
+j	j	exact			
+x	x	exact		x, ç	CELEX writes x for ach and ich sounds (guide: x, ç); mapped to velar x (no cover); ç is not recoverable from the label alone (Kuchen – Kuhchen)
+h	h	exact			
+w	w	exact			
++	p͡f	exact		pf	affricates carry a tie bar (Pferd)
+=	t͡s	exact		ts	affricates carry a tie bar (Zahl)
+J	t͡ʃ	exact		ʧ	affricates carry a tie bar instead of a ligature (Matsch)
+_	d͡ʒ	exact		ʤ	affricates carry a tie bar instead of a ligature (Gin)
+i	iː	exact			
+#	ɑː	exact			
+a	aː	exact			
+$	ɔː	exact			
+u	uː	exact			
+3	ɜː	exact			
+y	yː	exact			
+)	ɛː	exact			
+e	eː	exact			
+|	øː	exact			
+o	oː	exact			
+1	eɪ	exact			
+2	aɪ	variant	W		English-loan aɪ (Shylock) is the same phone as native weit
+4	ɔɪ	exact			
+6	aʊ	variant	B		English-loan aʊ (Allroundsportler) is the same phone as native Haut
+W	aɪ	exact		ai	native diphthong (weit) spelled aɪ, as in MAUS
+B	aʊ	exact		au	native diphthong (Haut) spelled aʊ, as in MAUS
+X	ɔʏ	exact		ɔy	native diphthong (freut) spelled ɔʏ, as in MAUS
+I	ɪ	exact			
+Y	ʏ	exact			
+E	ɛ	exact			
+/	œ	exact			
+{	æ	exact			
+&	a	exact			
+A	ɑ	exact			
+V	ʌ	exact			
+O	ɔ	exact			
+U	ʊ	exact			
+@	ə	exact			
+^	œ̃ː	exact			
+c	æ̃	exact			
+q	ɑ̃ː	exact			
+0	æ̃ː	exact			
+~	ɒ̃ː	exact			
