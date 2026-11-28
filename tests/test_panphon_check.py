@@ -30,27 +30,46 @@ NAMES = {'syl': 'syllabic', 'son': 'sonorant', 'cons': 'consonantal',
     'cor': 'coronal', 'distr': 'distributed', 'lab': 'labial', 'hi': 'high',
     'lo': 'low', 'back': 'back', 'round': 'round', 'long': 'long'}
 SIGN = {1: '+', -1: '-', 0: '0'}
-LANGUAGES = ('nld',)
+LANGUAGES = ('nld', 'deu')
 
-# {ipa: {feature: (ours, panphon)}}, reviewed
+# {ipa: {feature: (ours, panphon)}}, reviewed (German additions
+#)
 KNOWN = {
     # IPA a is open front; PanPhon makes it back
+    'a': {'back': ('-', '+')},
     'aː': {'back': ('-', '+')},
+    'ã': {'back': ('-', '+')},
     'ãː': {'back': ('-', '+')},
-    # schwa is central (front -, back -); PanPhon: back
+    # schwa and ɜ are central (front -, back -); PanPhon:
+    # back
     'ə': {'back': ('-', '+')},
+    'ɜː': {'back': ('-', '+')},
     # labials: anterior applies to coronals only (Hayes); PanPhon follows
     # SPE (labials anterior +)
     'b': {'anterior': ('0', '+')}, 'f': {'anterior': ('0', '+')},
     'm': {'anterior': ('0', '+')}, 'p': {'anterior': ('0', '+')},
     'v': {'anterior': ('0', '+')},
     'ʋ': {'anterior': ('0', '+')},
-    # laryngeals: our rules (ported from phraser) give ɦ, ʔ consonantal -,
-    # sonorant -, place features 0, ɦ spread glottis +; PanPhon differs;
-    # library question, to review with general sources (library_review.md)
+    'p͡f': {'anterior': ('0', '+')},
+    # laryngeals: our rules (ported from phraser) give h, ɦ, ʔ consonantal
+    # -, sonorant -, place features 0, h ɦ spread glottis +; PanPhon
+    # differs; library question, to review with general sources
+    # (library_review.md)
+    'h': {'sonorant': ('-', '+'), 'consonantal': ('-', '+'),
+        'spread_glottis': ('+', '-'), 'back': ('0', '+')},
     'ɦ': {'sonorant': ('-', '+'), 'consonantal': ('-', '+'),
         'spread_glottis': ('+', '-'), 'back': ('0', '+')},
     'ʔ': {'sonorant': ('-', '+'), 'back': ('0', '+')},
+    # uvular fricative: strident only for sibilants (Hayes, per secondary
+    # sources); SPE and PanPhon count uvulars strident (library_review.md)
+    'ʁ': {'strident': ('-', '+')},
+    # near-open vowels are low + (height rule, as æ); PanPhon gives ɐ low
+    # -; open, provisional (library_review.md)
+    'ɐ': {'low': ('+', '-')},
+    'ɐ̯': {'low': ('+', '-')},
+    # palatal lateral: our palatals are dorsal only; PanPhon also coronal
+    # (laminal); open (library_review.md)
+    'ʎ': {'coronal': ('-', '+'), 'distributed': ('0', '+')},
 }
 
 

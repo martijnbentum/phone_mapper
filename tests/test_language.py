@@ -102,7 +102,7 @@ def test_public_api():
     assert nld is NLD and nld.celex_disc.to_ipa('K') == 'ɛi'
     assert phone_mapper.report('nld').warnings == ()
     with pytest.raises(ValueError, match='not a 0.2 language yet'):
-        phone_mapper.language('deu')
+        phone_mapper.language('eng')
     assert phone_mapper.disc_to_ipa  # 0.1 names stay
 
 
