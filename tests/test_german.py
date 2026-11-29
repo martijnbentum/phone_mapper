@@ -63,3 +63,18 @@ def test_german_status_and_tense():
     assert tense['iː'] == 'tense' and tense['ɪ'] == 'lax'
     assert tense['e'] == 'tense'  # short unstressed (MAUS)
     assert tense['aː'] == tense['a'] == tense['ɛː'] == ''
+
+
+def test_german_examples():
+    e = DEU.example('p͡f')
+    assert repr(e) == "Example('Pferd', '[p͡f] eː ɐ̯ t')"
+    assert DEU.example('ɐ̯').in_alphabet('webmaus_sampa') == 't i: 6_^'
+    assert [x.word for x in DEU.examples('ʔ')] == ['aus', 'Theater']
+    assert DEU.example('r').word == 'Ratte'  # the cover, as CELEX writes it
+    assert DEU.example('ʁ').in_alphabet('webmaus_sampa') == 'v a: r @'
+    # core and marginal phones still without an example (no source or
+    # data gives a transcription; working notes)
+    missing = {ipa for ipa, p in DEU.phones.items()
+        if p.status in ('core', 'marginal') and not DEU.examples(ipa)}
+    assert missing == {'ʀ', 'ø', 'õː', 'ɔ̃', 'ɛ̃', 'ɛ̃ː', 'ẽ', 'æ̃', 'æ̃ː',
+        'œ̃ː'}
