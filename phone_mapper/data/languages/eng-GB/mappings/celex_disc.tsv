@@ -1,0 +1,55 @@
+label	ipa	kind	variant_of	source_ipa	reason
+p	p	exact			
+b	b	exact			
+t	t	exact			
+d	d	exact			
+k	k	exact			
+g	ɡ	exact			
+N	ŋ	exact			
+m	m	exact			
+n	n	exact			
+l	l	exact			
+r	ɹ	exact		r	English r is the approximant; the guide's broad r stands for that one sound, and MAUS and ARPAbet write ɹ (rat)
+f	f	exact			
+v	v	exact			
+T	θ	exact			
+D	ð	exact			
+s	s	exact			
+z	z	exact			
+S	ʃ	exact			
+Z	ʒ	exact			
+j	j	exact			
+x	x	exact			
+h	h	exact			
+w	w	exact			
+J	t͡ʃ	exact		ʧ	affricates carry a tie bar instead of a ligature (cheap)
+_	d͡ʒ	exact		ʤ	affricates carry a tie bar instead of a ligature (jeep)
+C	ŋ̩	exact			
+F	m̩	exact			
+H	n̩	exact			
+P	l̩	exact			
+R	ʳ	exact		*	possible linking r (car, here, father): kept apart from ɹ, written ʳ U+02B3 as in pronouncing dictionaries (Cambridge EPD /ˈfɑː.ðəʳ/) instead of the guide's non-IPA *; revisit if needed
+I	ɪ	exact			
+E	ɛ	exact			
+{	æ	exact			
+V	ʌ	exact			
+Q	ɒ	exact			
+U	ʊ	exact			
+@	ə	exact			
+i	iː	exact			
+#	ɑː	exact			
+$	ɔː	exact			
+u	uː	exact			
+3	ɜː	exact			
+1	eɪ	exact			
+2	aɪ	exact			
+4	ɔɪ	exact			
+5	əʊ	exact			
+6	aʊ	exact			
+7	ɪə	exact			
+8	ɛə	exact			
+9	ʊə	exact			
+c	æ̃	exact		æ	guide typo: the IPA cell lacks the tilde, but its CELEX token &~ and the data (timbre) mark a nasal vowel
+q	ɑ̃ː	exact			
+0	æ̃ː	exact			
+~	ɒ̃ː	exact			

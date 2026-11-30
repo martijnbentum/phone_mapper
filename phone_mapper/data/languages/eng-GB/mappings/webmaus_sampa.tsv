@@ -1,0 +1,59 @@
+label	ipa	kind	variant_of	source_ipa	reason
+<usb>	(..)	exact			
+<nib>	(.)	exact			
+<p:>	(...)	exact			optional pause
+<p>	(...)	variant	<p:>		pause
+U@	ʊə	exact			
+@U	əʊ	exact			
+u:	uː	exact			
+tS	t͡ʃ	exact		tʃ	affricates carry a tie bar
+OI	ɔɪ	exact			
+O:	ɔː	exact			
+o~	õ	exact			
+I@	ɪə	exact			
+i:	iː	exact			
+eI	eɪ	exact			
+E~	ɛ̃	exact			
+e@	eə	exact			
+dZ	d͡ʒ	exact		dʒ	affricates carry a tie bar
+aU	aʊ	exact			
+aI	aɪ	exact			
+A:	ɑː	exact			
+a~	ã	exact			
+3:	ɜː	exact			
+Z	ʒ	exact			
+z	z	exact			
+x	x	exact			
+w	w	exact			
+V	ʌ	exact			
+v	v	exact			
+U	ʊ	exact			
+u	u	exact			
+T	θ	exact			
+t	t	exact			
+S	ʃ	exact			
+s	s	exact			
+r	ɹ	exact		r	English /r/; BAS generic alveolar trill. gb/sc/nz variants: from, right, really
+Q	ɒ	exact			
+p	p	exact			
+N	ŋ	exact			
+n	n	exact			
+m	m	exact			
+l	l	exact			
+k	k	exact			
+j	j	exact			
+I	ɪ	exact			
+i	i	exact			
+h	h	exact			
+g	ɡ	exact			
+f	f	exact			
+e	e	exact			
+D	ð	exact			
+d	d	exact			
+b	b	exact			
+#	(...)	variant	<p:>		inter-word silence
+@	ə	exact			
+{	æ	exact			
+?	ʔ	exact			
+>	(...)	variant	<p:>		trailing silence
+<	(...)	variant	<p:>		initial silence

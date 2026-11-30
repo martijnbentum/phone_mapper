@@ -1,0 +1,49 @@
+'''English (eng-GB) in 0.2: phones and alphabets against the 0.1 tables.'''
+from pathlib import Path
+
+from phone_mapper.celex_disc import (celex_to_ipa, disc_to_ipa, ipa_to_celex,
+    ipa_to_disc)
+from phone_mapper.language import language
+from phone_mapper.maus import maus_sampa_to_ipa
+
+GB = language('eng-GB')
+MAPS = Path(__file__).resolve().parents[1] / 'data_sources' / 'maus'
+
+
+def bas_labels(variety):
+    path = MAPS / f'maus_english_{variety}_phoneme_map.txt'
+    return [line.split('\t')[0] for line in path.read_text().splitlines()
+        if line.strip() and not line.startswith(('%', 'MAUS\t'))]
+
+
+def test_gb_celex_tables_match_01():
+    assert GB.celex_disc.table() == disc_to_ipa['eng']
+    assert GB.celex_disc.inverse() == ipa_to_disc['eng']
+    assert GB.celex_clx.table() == celex_to_ipa['eng']
+    assert GB.celex_clx.inverse() == ipa_to_celex['eng']
+    assert GB.celex_disc.to_ipa('r') == 'ɹ'
+    assert GB.celex_disc.to_ipa('R') == 'ʳ'  # linking r marker
+
+
+def test_gb_webmaus_sampa_is_the_gb_part_of_01():
+    labels = bas_labels('gb')
+    assert set(GB.webmaus_sampa.table()) == set(labels)
+    assert GB.webmaus_sampa.table() == {label: maus_sampa_to_ipa['eng'][label]
+        for label in labels}
+    assert GB.webmaus_ipa.to_ipa('r') == 'ɹ'  # BAS alveolar trill
+
+
+def test_gb_every_phone_is_mapped_and_reviewed():
+    used = {p.ipa for a in GB.alphabets.values()
+        for m in a.mappings.values() for p in m.phones}
+    assert used == set(GB.phones)
+    unreviewed = [ipa for ipa, p in GB.phones.items()
+        if p.category != 'non-speech' and not p.status]
+    assert unreviewed == []
+    status = {ipa: p.status for ipa, p in GB.phones.items()}
+    assert status['ʔ'] == 'core' and status['x'] == 'marginal'
+    assert status['ã'] == 'undescribed'
+    tense = {ipa: p.refinements.get('tense', '') for ipa, p in
+        GB.phones.items()}
+    assert tense['iː'] == 'tense' and tense['ɪ'] == 'lax'
+    assert tense['ɜː'] == 'tense' and tense['ə'] == ''
