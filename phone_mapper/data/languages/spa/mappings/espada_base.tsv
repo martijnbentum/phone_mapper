@@ -1,0 +1,37 @@
+label	ipa	kind	variant_of	source_ipa	reason
+a	a	exact			
+b	b	exact			
+d	d	exact			
+e	e	exact			
+f	f	exact			
+i	i	exact			
+j	j	exact			
+k	k	exact			
+l	l	exact			
+m	m	exact			
+n	n	exact			
+o	o	exact			
+p	p	exact			
+s	s	exact			
+t	t	exact			
+u	u	exact			
+w	w	exact			
+x	x	exact			
+g	ɡ	exact			IPA g U+0261
+A	a	variant	a		stressed (ESPADA marks stress with a capital); stress is not a phone property
+E	e	variant	e		stressed (ESPADA marks stress with a capital); stress is not a phone property
+I	i	variant	i		stressed (ESPADA marks stress with a capital); stress is not a phone property
+O	o	variant	o		stressed (ESPADA marks stress with a capital); stress is not a phone property
+U	u	variant	u		stressed (ESPADA marks stress with a capital); stress is not a phone property
+J	j	variant	j		stressed (ESPADA marks stress with a capital); stress is not a phone property
+W	w	variant	w		stressed (ESPADA marks stress with a capital); stress is not a phone property
+B	β	exact			lenited /b/ (ESPADA marks the approximant); IPA writes the fricative symbol
+D	ð	exact			lenited /d/
+G	ɣ	exact			lenited /g/
+C	t͡ʃ	exact			palato-alveolar affricate (ESPADA C)
+N	ɲ	exact			
+R	r	exact			trill (perro)
+r	ɾ	exact			tap (pero)
+S	ʃ	exact			loans (show, Áncash)
+T	θ	exact			Castilian /θ/ (caza); the IPA column has seseo (s)
+Y	ʎ	exact			palatal lateral (calle)

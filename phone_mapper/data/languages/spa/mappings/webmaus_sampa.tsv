@@ -1,0 +1,67 @@
+label	ipa	kind	variant_of	source_ipa	reason
+<usb>	(..)	exact			
+<nib>	(.)	exact			
+<p:>	(...)	exact			optional pause
+t_h	tʰ	exact			
+p_h	pʰ	exact			
+<p>	(...)	variant	<p:>		pause
+k_h	kʰ	exact			
+y:	yː	exact			
+@U	əʊ	exact			
+tt	tː	exact			
+tS	t͡ʃ	exact		tʃ	affricates carry a tie bar
+rr	r	exact		rː	trill (MAUS geminate symbol): carrera, guerra, rey, río
+pp	pː	exact			
+OI	ɔɪ	exact			
+o~	õ	exact			
+kk	kː	exact			
+jj	ʝ	exact		jː	voiced palatal fricative (MAUS geminate symbol): ya, yo, mayor, incluye
+eU	eʊ	exact			
+eI	eɪ	exact			
+E~	ɛ̃	exact			
+e~	ẽ	exact			
+dZ	d͡ʒ	exact		dʒ	affricates carry a tie bar
+aU	aʊ	exact			
+aI	aɪ	exact			
+a~	ã	exact			
+2:	øː	exact			
+z	z	exact			
+Y	ʏ	exact			
+x	x	exact			
+w	w	exact			
+v	v	exact			
+u	u	exact			
+T	θ	exact			
+t	t	exact			
+S	ʃ	exact			
+s	s	exact			
+r	ɾ	exact		r	tap: por, para, pero
+p	p	exact			
+o	o	exact			
+N	ŋ	exact			
+n	n	exact			
+m	m	exact			
+L	ʎ	exact			
+l	l	exact			
+k	k	exact			
+J	ɲ	exact			
+j	j	exact			
+i	i	exact			
+h	h	exact			
+G	ɣ	exact			
+g	ɡ	exact			
+F	ɱ	exact			
+f	f	exact			
+E	ɛ	exact			
+e	e	exact			
+D	ð	exact			
+d	d	exact			
+B	β	exact			
+b	b	exact			
+a	a	exact			
+9	œ	exact			
+6	ɐ	exact			
+#	(...)	variant	<p:>		inter-word silence
+@	ə	exact			
+>	(...)	variant	<p:>		trailing silence
+<	(...)	variant	<p:>		initial silence
