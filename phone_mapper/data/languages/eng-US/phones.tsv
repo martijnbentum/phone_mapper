@@ -42,7 +42,7 @@ u	core	tense		Hillenbrand 2003 (boot); Tense = free (as eng-GB): checked short v
 ɔ	core	tense		Hillenbrand 2003 (caught); kept distinct from ɑ in southern Michigan, merged in many other regions (cot–caught; Ladefoged 1999) Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
 eɪ	core	tense		Hillenbrand 2003 (bait); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
 oʊ	core	tense		Hillenbrand 2003 (boat); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
-e	core	tense		Hillenbrand 2003 (bait); Hillenbrand writes /e/, Ladefoged /eɪ/ (same vowel; MAUS e) Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+e	core	tense		close-mid front vowel: Hillenbrand 2003 writes /e/ for bait (FACE; Ladefoged /eɪ/); the BAS eng-US map describes MAUS e as the vowel of US bear; never in Common Voice US-model clips. Tense = free (as eng-GB)
 aɪ	core	tense		Hillenbrand 2003 (bite); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
 aʊ	core	tense		Hillenbrand 2003 (bout); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
 ɔɪ	core	tense		Hillenbrand 2003 (boy); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
@@ -54,9 +54,9 @@ uː	core	tense		MAUS eng-US symbol for GA /u/; MAUS eng-US writes this GA vowel 
 ɒ	core	tense		MAUS eng-US symbol for GA /ɑ/; MAUS eng-US writes this GA vowel with an RP-style symbol; both kept, as the sources write them (relation, item 8); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
 ɔː	core	tense		MAUS eng-US symbol for GA /ɔ/; MAUS eng-US writes this GA vowel with an RP-style symbol; both kept, as the sources write them (relation, item 8); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
 əʊ	core	tense		MAUS eng-US symbol for GA /oʊ/; MAUS eng-US writes this GA vowel with an RP-style symbol; both kept, as the sources write them (relation, item 8); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
-ʔ				MAUS ? (10,092 tokens in the US-model sample); ARPAbet: not in CMUdict
-ɦ				MAUS h\ (2,821 tokens in the US-model sample)
-ɐ				MAUS 6 (2,318 tokens in the US-model sample)
+ʔ	core			glottal stop: GA t-glottalisation, /t/ as [ʔ] after a vowel or liquid and before a syllabic n̩ or a consonant (button [ˈbʌʔn̩], what [wʌʔ]; Wikipedia, General American English); MAUS ? (realised tier only, 10,092 tokens in the US-model sample)
+ɦ	undescribed			MAUS h\ (eng-US; realised tier only, 2,821 tokens in the US-model sample); no General American description found (Roach 2004 describes voiced [ɦ] for RP only); print lookup: Ladefoged 1999
+ɐ	undescribed			MAUS 6 (BAS: central neutral vowel; realised tier only, 2,318 tokens in the US-model sample); no General American description found (Gimson 2008: 132, via Wikipedia, describes /ə/ as [ɐ] in open syllables for British English only); print lookup: Ladefoged 1999
 ʍ				ARPAbet WH (which vs witch)
 ɾ̃				ARPAbet NX, nasal flap (winner, winter)
 ɨ				ARPAbet IX (TIMIT reduced vowel, roses)
