@@ -90,3 +90,21 @@ def test_us_examples():
     assert repr(US.example('ɾ')) == "Example('muddy', 'm ʌ [ɾ] i')"
     assert US.example('ɑ').in_alphabet('arpabet') == 'G AA T'
     assert US.example('ɒ').in_alphabet('webmaus_sampa') == 'g Q t'
+
+
+def test_gb_us_differences_are_declared():
+    # varieties are written out in full; every difference between the phones
+    # they share is declared (data_sources/varieties/eng.tsv) and nothing else
+    import csv
+    path = MAPS.parent / 'varieties' / 'eng.tsv'
+    declared = {(r['ipa'], r['field']): (r['eng-GB'], r['eng-US'])
+        for r in csv.DictReader(path.open(encoding='utf-8'), delimiter='\t')}
+    found = {}
+    for ipa in set(GB.phones) & set(US.phones):
+        a, b = GB.phones[ipa], US.phones[ipa]
+        if a.status != b.status: found[(ipa, 'status')] = (a.status, b.status)
+        ta, tb = (p.refinements.get('tense', '') for p in (a, b))
+        if ta != tb: found[(ipa, 'tense')] = (ta, tb)
+        if not found.get((ipa, 'tense')):
+            assert a.features == b.features, ipa  # only tense changes features
+    assert found == declared

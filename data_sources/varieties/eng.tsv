@@ -1,0 +1,13 @@
+ipa	field	eng-GB	eng-US	reason
+e	tense	lax	tense	different vowels behind one symbol: GB e is Roach's DRESS vowel (pet, short, checked); US e is Hillenbrand's bait (FACE) and MAUS eng-US's bear (free)
+ɒ	tense	lax	tense	GB ɒ is the LOT vowel (pot, short, checked); in US it is MAUS eng-US's symbol for GA /ɑ/ (got, free)
+ɑː	status	core	undescribed	RP long vowel (half); General American has no such vowel (MAUS eng-US label never in Common Voice)
+ɑː	tense	tense		follows the status: undescribed in US
+ɜː	status	core	undescribed	RP long vowel (cur); General American has ɝ (rhotic) instead
+ɜː	tense	tense		follows the status: undescribed in US
+ɪə	status	core	undescribed	RP centring diphthong (peer); General American is rhotic and has no centring diphthongs
+ɪə	tense	tense		follows the status: undescribed in US
+eə	status	core	undescribed	RP centring diphthong (pear); as ɪə
+eə	tense	tense		follows the status: undescribed in US
+ʊə	status	core	undescribed	RP centring diphthong (poor); as ɪə
+ʊə	tense	tense		follows the status: undescribed in US
