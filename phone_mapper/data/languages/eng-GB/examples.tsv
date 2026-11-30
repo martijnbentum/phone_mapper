@@ -1,0 +1,60 @@
+word	ipa	phones	source	note
+pat	p æ t	p	word: CELEX English guide example word; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN p { t
+bee	b iː	b	word: Roach 2004: 240; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN b i:
+tack	t æ k	t	word: CELEX English guide example word; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN t { k
+dad	d æ d	d	word: CELEX English guide example word; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN d { d
+cap	k æ p	k	word: Roach 2004: 240; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN k { p
+gap	ɡ æ p	ɡ	word: Roach 2004: 240; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN g { p
+fat	f æ t	f	word: Roach 2004: 240; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN f { t
+van	v æ n	v	word: Common Voice English; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN v { n
+thing	θ ɪ ŋ	θ	word: Roach 2004: 240; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN T I N
+this	ð ɪ s	ð	word: Roach 2004: 240; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN D I s
+sip	s ɪ p	s	word: Roach 2004: 240; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN s I p
+zip	z ɪ p	z	word: Roach 2004: 240; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN z I p
+ship	ʃ ɪ p	ʃ	word: Roach 2004: 240; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN S I p
+measure	m e ʒ ə	ʒ	word: Roach 2004: 240; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN m e Z @
+hat	h æ t	h	word: Roach 2004: 240; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN h { t
+chin	t͡ʃ ɪ n	t͡ʃ	word: Roach 2004: 240; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN tS I n
+gin	d͡ʒ ɪ n	d͡ʒ	word: Roach 2004: 240; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN dZ I n
+map	m æ p	m	word: Roach 2004: 240; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN m { p
+nap	n æ p	n	word: Roach 2004: 240; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN n { p
+hang	h æ ŋ	ŋ	word: Roach 2004: 240; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN h { N
+led	l e d	l	word: Roach 2004: 240; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN l e d
+red	ɹ e d	ɹ	word: Roach 2004: 240; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN r e d
+yet	j e t	j	word: Roach 2004: 240; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN j e t
+wet	w e t	w	word: Roach 2004: 240; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN w e t
+rhythm	ɹ ɪ ð m̩	m̩	word: CELEX EPW (syllabic variant); Roach 2004: 241 (syllabic m n ŋ l r); transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa, one phone changed (note); CELEX EPW agrees	KAN r I D @ m; Common Voice ə m written as syllabic m̩, as CELEX
+bacon	b eɪ k ŋ̩	ŋ̩	word: CELEX English guide example word; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa, one phone changed (note); CELEX EPW agrees	KAN b eI k @ n; Common Voice ə n written as syllabic ŋ̩, as CELEX
+father	f ɑː ð ə ʳ	ʳ	word: CELEX English guide example word; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa, one phone changed (note); CELEX EPW agrees	KAN f A: D @; linking-r marker added as CELEX writes it (father ʳ); its meaning is a relation (design_0.2.md item 8)
+pit	p ɪ t	ɪ	word: Roach 2004: 243; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN p I t
+pet	p e t	e	word: Roach 2004: 243; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN p e t
+pet	p ɛ t	ɛ	word: Roach 2004: 243; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa, one phone changed (note); CELEX EPW agrees	KAN p e t; CELEX symbol ɛ for Roach /e/ (both kept; relation, item 8)
+pat	p æ t	æ	word: Roach 2004: 243; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN p { t
+cut	k ʌ t	ʌ	word: Roach 2004: 243; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN k V t
+pot	p ɒ t	ɒ	word: Roach 2004: 243; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN p Q t
+put	p ʊ t	ʊ	word: Roach 2004: 243; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN p U t
+about	ə b aʊ t	ə	word: Roach 2004: 243; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN @ b aU t
+key	k iː	iː	word: Roach 2004: 243; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN k i:
+half	h ɑː f	ɑː	word: Roach 2004: 243; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN h A: f
+paw	p ɔː	ɔː	word: Roach 2004: 243; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN p O:
+goose	ɡ uː s	uː	word: Wells lexical set keyword (Wikipedia, Lexical set); transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN g u: s
+burn	b ɜː n	ɜː	word: CELEX English guide example word; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN b 3: n
+bay	b eɪ	eɪ	word: Roach 2004: 243; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN b eI
+buy	b aɪ	aɪ	word: Roach 2004: 243; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN b aI
+boy	b ɔɪ	ɔɪ	word: Roach 2004: 243; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN b OI
+go	ɡ əʊ	əʊ	word: Roach 2004: 243; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN g @U
+cow	k aʊ	aʊ	word: Roach 2004: 243; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN k aU
+near	n ɪə	ɪə	word: Wells lexical set keyword (Wikipedia, Lexical set); transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN n I@
+pear	p eə	eə	word: Roach 2004: 243; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN p e@
+pear	p ɛə	ɛə	word: Roach 2004: 243; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa, one phone changed (note); CELEX EPW agrees	KAN p e@; CELEX symbol ɛə for Roach /eə/ (both kept; relation, item 8)
+poor	p ʊə	ʊə	word: Roach 2004: 243; transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa; CELEX EPW agrees	KAN p U@
+happy	h æ p i	i	word: Roach 2004: 243 (weak close vowel); transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa, one phone changed (note); CELEX EPW agrees	KAN h { p I; Common Voice and CELEX write ɪ; Roach writes weak i (neutralised iː/ɪ)
+throughout	θ ɹ u aʊ t	u	word: Roach 2004: 243 (weak close vowel); transcription: Common Voice English GB-model KAN-MAU (WebMAUS), via webmaus_sampa, one phone changed (note); CELEX EPW agrees	KAN T r u: aU t; Common Voice and CELEX write uː; Roach writes weak u
+bottle	b ɒ t l̩	l̩	word and transcription: Roach 2004: 241 /bɒtl̩/; CELEX EPW agrees; Common Voice writes ə l	
+button	b ʌ t n̩	n̩	word and transcription: Roach 2004: 241 /bʌtn̩/; CELEX EPW agrees; Common Voice writes ə n	
+button	b ʌ ʔ n̩	ʔ	word and transcription: Roach 2004: 241 [bʌʔn̩] (t replaced by a glottal stop)	allophonic transcription
+loch	l ɒ x	x	word: CELEX English guide example word; transcription: English Wiktionary (en.wiktionary.org, CC BY-SA 4.0), RP /lɒx/ (also /lɒk/); CELEX EPW agrees (variant); not in Common Voice	marginal; often replaced by k
+timbre	t æ̃ b ɹ ə	æ̃	word: CELEX English guide example word; vowel: CELEX EPW; rest: English Wiktionary (en.wiktionary.org, CC BY-SA 4.0), RP /tɛ̃bɹ(ə)/ (dated), agrees with CELEX EPW; not in Common Voice	CELEX æ̃ = Wiktionary ɛ̃ (relation, item 8)
+lingerie	l æ̃ː ʒ ə ɹ i	æ̃ː	word: CELEX English guide example word; vowel: CELEX EPW; rest: English Wiktionary (en.wiktionary.org, CC BY-SA 4.0), RP /ˈlɒ̃ʒəɹi/; not in Common Voice	CELEX æ̃ː where Wiktionary has ɒ̃
+détente	d eɪ t ɑ̃ː t	ɑ̃ː	word: CELEX English guide example word; vowel: CELEX EPW (detente); rest: English Wiktionary (en.wiktionary.org, CC BY-SA 4.0), RP /deɪˈtɑːnt/; not in Common Voice	CELEX ɑ̃ː = Cambridge dictionary ɑ̃ː (banc)
+bouillon	b uː j ɒ̃ː	ɒ̃ː	word: CELEX English guide example word; transcription: English Wiktionary (en.wiktionary.org, CC BY-SA 4.0), RP /ˈbuː.jɒ̃/ with CELEX ɒ̃ː for ɒ̃; CELEX EPW agrees; not in Common Voice	CELEX ɒ̃ː = Wells ɒ̃ (relation, item 8)

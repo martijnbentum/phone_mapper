@@ -47,3 +47,12 @@ def test_gb_every_phone_is_mapped_and_reviewed():
         GB.phones.items()}
     assert tense['iː'] == 'tense' and tense['ɪ'] == 'lax'
     assert tense['ɜː'] == 'tense' and tense['ə'] == ''
+
+
+def test_gb_examples():
+    missing = {ipa for ipa, p in GB.phones.items()
+        if p.status in ('core', 'marginal') and not GB.examples(ipa)}
+    assert missing == set()
+    assert repr(GB.example('ʳ')) == "Example('father', 'f ɑː ð ə [ʳ]')"
+    assert GB.example('n̩').in_alphabet('celex_disc') == 'b V t H'
+    assert [e.word for e in GB.examples('ʔ')] == ['button']
