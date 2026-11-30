@@ -73,8 +73,8 @@ def test_german_examples():
     assert [x.word for x in DEU.examples('ʔ')] == ['aus', 'Theater']
     assert DEU.example('r').word == 'Ratte'  # the cover, as CELEX writes it
     assert DEU.example('ʁ').in_alphabet('webmaus_sampa') == 'v a: r @'
-    # core and marginal phones still without an example (no source or
-    # data gives a transcription; working notes)
+    # every core and marginal phone has an example
     missing = {ipa for ipa, p in DEU.phones.items()
         if p.status in ('core', 'marginal') and not DEU.examples(ipa)}
-    assert missing == {'ʀ'}
+    assert missing == set()
+    assert repr(DEU.example('ʀ')) == "Example('Ratte', '[ʀ] a t ə')"
