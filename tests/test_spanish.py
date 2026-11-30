@@ -29,5 +29,5 @@ def test_spanish_examples():
     missing = {ipa for ipa, x in SPA.phones.items()
         if x.status in ('core', 'marginal') and not SPA.examples(ipa)}
     assert missing == set()
-    assert SPA.example('θ').word == 'caza'
+    assert SPA.example('θ').word == 'zona'
     assert SPA.example('r').in_alphabet('webmaus_sampa') == 'p e rr o'
