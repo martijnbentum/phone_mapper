@@ -101,7 +101,7 @@ def test_variety_differences_are_declared():
     declared = {(r['variety'], r['ipa'], r['field']): (r['eng-GB'], r['value'])
         for r in csv.DictReader(path.open(encoding='utf-8'), delimiter='\t')}
     found = {}
-    for other in (language('eng-US'), language('eng-AU')):
+    for other in (language('eng-US'), language('eng-AU'), language('eng-NZ')):
         for ipa in set(GB.phones) & set(other.phones):
             a, b = GB.phones[ipa], other.phones[ipa]
             key = (other.id, ipa)
@@ -140,3 +140,21 @@ def test_au_examples():
     assert missing == set()
     assert repr(AU.example('ɑe')) == "Example('nice', 'n [ɑe] s')"
     assert AU.example('ɾ').in_alphabet('webmaus_sampa') == 'b 6 4 @'
+
+
+NZ = language('eng-NZ')
+
+
+def test_nz():
+    labels = set(bas_labels('nz'))
+    assert NZ.webmaus_sampa.table() == {label: maus_sampa_to_ipa['eng'][label]
+        for label in labels}
+    assert NZ.webmaus_sampa.from_ipa('ɹ') == 'r'  # what the NZ model writes
+    used = {p.ipa for a in NZ.alphabets.values()
+        for m in a.mappings.values() for p in m.phones}
+    assert used == set(NZ.phones)
+    assert [ipa for ipa, p in NZ.phones.items()
+        if p.category != 'non-speech' and not p.status] == []
+    missing = {ipa for ipa, p in NZ.phones.items()
+        if p.status in ('core', 'marginal') and not NZ.examples(ipa)}
+    assert missing == set()
