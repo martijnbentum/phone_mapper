@@ -187,3 +187,13 @@ def test_tense_is_set_by_the_language():
         LIBRARY['p'].in_language('nld', tense='lax')
     with pytest.raises(ValueError):
         LIBRARY['a'].in_language('nld', tense='free')
+
+
+def test_exception_linking_r():
+    # ʳ does not follow from parts: ɹ with optional yes
+    library = ipa_library()
+    r = library.phone('ʳ')
+    assert r.category == 'consonant'
+    assert r.descriptors['optional'] == 'yes'
+    assert r.descriptors['base'] == 'ɹ'
+    assert r.features == library.phone('ɹ').features

@@ -8,6 +8,8 @@ The library is built from parts, read from phone_mapper/data/library/:
                         combining tilde nasal); applies_to says whether a
                         mark goes on consonants, vowels or any base
     non_speech.tsv      labels that are not sounds (MAUS pauses)
+    exceptions.tsv      labels that do not follow from parts: a base
+                        sound with one descriptor set (ʳ = ɹ, optional)
 
 A label is split into segments: a base (an affricate with tie bar is one
 base) followed by its diacritics. One segment gives a consonant or vowel
@@ -79,13 +81,17 @@ class IPALibrary:
     vowels          {ipa: {height, backness, rounding}}
     diacritics      {mark: {name, applies_to, descriptor, value}}
     non_speech      labels that are not sounds
+    exceptions      {ipa: {base, descriptor, value}}
     '''
 
-    def __init__(self, consonants, vowels, diacritics, non_speech=()):
+    def __init__(self, consonants, vowels, diacritics, non_speech=(),
+            exceptions=None):
         self.consonants = {nfc(k): dict(v) for k, v in consonants.items()}
         self.vowels = {nfc(k): dict(v) for k, v in vowels.items()}
         self.diacritics = {k: dict(v) for k, v in diacritics.items()}
         self.non_speech = tuple(nfc(label) for label in non_speech)
+        self.exceptions = {nfc(k): dict(v)
+            for k, v in (exceptions or {}).items()}
         self._check()
         self._phones = {}
 
@@ -99,7 +105,10 @@ class IPALibrary:
         diacritics = _rows_by(directory / 'diacritics.tsv', 'mark',
             ('name', 'applies_to', 'descriptor', 'value'))
         non_speech = _rows_by(directory / 'non_speech.tsv', 'ipa', ())
-        return cls(consonants, vowels, diacritics, non_speech)
+        path = directory / 'exceptions.tsv'
+        exceptions = _rows_by(path, 'ipa', ('base', 'descriptor', 'value'))\
+            if path.exists() else {}
+        return cls(consonants, vowels, diacritics, non_speech, exceptions)
 
     def __getitem__(self, label):
         return self.phone(label)
@@ -156,6 +165,15 @@ class IPALibrary:
     def _build(self, label):
         if label in self.non_speech:
             return Phone(label, 'non-speech')
+        if label in self.exceptions:
+            row = self.exceptions[label]
+            category, descriptors = self._segment(label, nfc(row['base']), '')
+            if row['descriptor'] not in ALLOWED or \
+                    row['value'] not in ALLOWED[row['descriptor']]:
+                raise ValueError(f'{label!r}: bad exception descriptor')
+            descriptors[row['descriptor']] = row['value']
+            return Phone(label, category, descriptors,
+                derive_features(category, descriptors))
         segments = self.segments(label)
         parts = [self._segment(label, base, marks)
             for base, marks in segments]
