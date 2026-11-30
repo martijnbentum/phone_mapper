@@ -1,0 +1,74 @@
+label	ipa	kind	variant_of	source_ipa	reason
+(.)	(.)	exact			
+(..)	(..)	exact			
+(...)	(...)	exact			optional pause
+ɔe	ɔe	exact			
+oe	oe	exact			
+ae	ae	exact			
+ʌʉ	ʌʉ	exact			
+aɪ	aɪ	exact			
+iː	iː	exact			
+ɔɪ	ɔɪ	exact			
+ɪə	ɪə	exact			
+iə	iə	exact			
+dʒ	d͡ʒ	exact			affricates carry a tie bar
+eə	eə	exact			
+eɪ	eɪ	exact			
+aʊ	aʊ	exact			
+ɑː	ɑː	exact			
+ɜː	ɜː	exact			
+tʃ	t͡ʃ	exact			affricates carry a tie bar
+ʊə	ʊə	exact			
+əʊ	əʊ	exact			
+uː	uː	exact			
+ɔː	ɔː	exact			
+ã	ã	exact			
+ẽ	ẽ	exact			
+ɛ̃	ɛ̃	exact			
+õ	õ	exact			
+ɔ̃	ɔ̃	exact			
+ə͂	ə̃	exact			BAS IPA writes the nasal mark as U+0342 (combining Greek perispomeni); IPA tilde U+0303
+ɔɛ	ɔɛ	exact			
+ʌə	ʌə	exact			
+ɛə	ɛə	exact			
+ɔə	ɔə	exact			
+oə	oə	exact			
+a	a	exact			
+ʉ	ʉ	exact			
+æ	æ	exact			
+ə	ə	exact			
+b	b	exact			
+d	d	exact			
+ð	ð	exact			
+e	e	exact			
+ɛ	ɛ	exact			
+f	f	exact			
+ɡ	ɡ	exact			
+h	h	exact			
+ɪ	ɪ	exact			
+j	j	exact			
+k	k	exact			
+l	l	exact			
+m	m	exact			
+n	n	exact			
+ŋ	ŋ	exact			
+o	o	exact			
+ɔ	ɔ	exact			
+p	p	exact			
+ɒ	ɒ	exact			
+r	ɹ	exact			English /r/; BAS generic alveolar trill. gb/sc/nz variants: from, right, really
+s	s	exact			
+ʃ	ʃ	exact			
+t	t	exact			
+θ	θ	exact			
+ʊ	ʊ	exact			
+v	v	exact			
+ʌ	ʌ	exact			
+w	w	exact			
+ʍ	ʍ	exact			
+z	z	exact			
+ʒ	ʒ	exact			
+i	i	exact			
+u	u	exact			
+x	x	exact			
+ʔ	ʔ	exact			

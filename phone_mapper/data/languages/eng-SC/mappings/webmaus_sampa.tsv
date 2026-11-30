@@ -1,0 +1,78 @@
+label	ipa	kind	variant_of	source_ipa	reason
+<nib>	(.)	exact			
+<usb>	(..)	exact			
+<p:>	(...)	exact			optional pause
+<p>	(...)	variant	<p:>		pause
+Oe	ɔe	exact			
+oe	oe	exact			
+ae	ae	exact			
+V}	ʌʉ	exact			
+aI	aɪ	exact			
+i:	iː	exact			
+OI	ɔɪ	exact			
+I@	ɪə	exact			
+i@	iə	exact			
+dZ	d͡ʒ	exact		dʒ	affricates carry a tie bar
+e@	eə	exact			
+eI	eɪ	exact			
+aU	aʊ	exact			
+A:	ɑː	exact			
+3:	ɜː	exact			
+tS	t͡ʃ	exact		tʃ	affricates carry a tie bar
+U@	ʊə	exact			
+@U	əʊ	exact			
+u:	uː	exact			
+O:	ɔː	exact			
+a~	ã	exact			
+e~	ẽ	exact			
+E~	ɛ̃	exact			
+o~	õ	exact			
+O~	ɔ̃	exact			
+@~	ə̃	exact		ə͂	BAS IPA writes the nasal mark as U+0342 (combining Greek perispomeni); IPA tilde U+0303
+OE	ɔɛ	exact			
+V@	ʌə	exact			
+E@	ɛə	exact			
+O@	ɔə	exact			
+o@	oə	exact			
+a	a	exact			
+}	ʉ	exact			
+{	æ	exact			
+@	ə	exact			
+b	b	exact			
+d	d	exact			
+D	ð	exact			
+e	e	exact			
+E	ɛ	exact			
+f	f	exact			
+g	ɡ	exact			
+h	h	exact			
+I	ɪ	exact			
+j	j	exact			
+k	k	exact			
+l	l	exact			
+m	m	exact			
+n	n	exact			
+N	ŋ	exact			
+o	o	exact			
+O	ɔ	exact			
+p	p	exact			
+Q	ɒ	exact			
+r	ɹ	exact		r	English /r/; BAS generic alveolar trill. gb/sc/nz variants: from, right, really
+s	s	exact			
+S	ʃ	exact			
+t	t	exact			
+T	θ	exact			
+U	ʊ	exact			
+v	v	exact			
+V	ʌ	exact			
+w	w	exact			
+W	ʍ	exact			
+z	z	exact			
+Z	ʒ	exact			
+i	i	exact			
+u	u	exact			
+x	x	exact			
+?	ʔ	exact			
+<	(...)	variant	<p:>		initial silence
+>	(...)	variant	<p:>		trailing silence
+#	(...)	variant	<p:>		inter-word silence

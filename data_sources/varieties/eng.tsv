@@ -42,3 +42,21 @@ x	status	eng-AU	undescribed	marginal	no Australian source mentions it (Cox & Pal
 ʌ	status	eng-AU	undescribed	core	British-style symbol; Cox & Palethorpe 2007 write this AusE vowel with a Harrington et al. 1997 symbol (see eng-AU phones.tsv); unused or rare in the AU-model clips
 ʌ	tense	eng-AU		lax	follows the status: undescribed in eng-AU
 x	status	eng-NZ	undescribed	marginal	Bauer et al. 2007: 97: New Zealanders do not have an /x/ phoneme
+e	tense	eng-SC	tense	lax	SSE FACE e (free); GB e is DRESS
+eə	status	eng-SC	undescribed	core	SSE is rhotic: no centring diphthongs
+eə	tense	eng-SC		tense	follows the status
+u	status	eng-SC	undescribed	core	MAUS u unused; the SC model writes GOOSE uː
+u	tense	eng-SC		tense	follows the status
+x	status	eng-SC	core	marginal	SSE /x/ (loch) is a phoneme; GB marginal
+ɑː	tense	eng-SC	lax	tense	MAUS symbol for SSE TRAP = PALM a, a checked vowel
+ɔː	tense	eng-SC	lax	tense	MAUS symbol for SSE LOT = THOUGHT ɔ, a short checked vowel
+ɛə	status	eng-SC	undescribed	core	SSE is rhotic: no centring diphthongs
+ɛə	tense	eng-SC		tense	follows the status
+ɜː	status	eng-SC	undescribed	core	SSE is rhotic: fern, fir, fur kept apart, no NURSE vowel
+ɜː	tense	eng-SC		tense	follows the status
+ɪə	status	eng-SC	undescribed	core	SSE is rhotic: no centring diphthongs
+ɪə	tense	eng-SC		tense	follows the status
+ʊ	tense	eng-SC	tense	lax	MAUS symbol for SSE FOOT = GOOSE ʉ, a free vowel (no /ʊ/)
+ʊə	status	eng-SC	undescribed	core	SSE is rhotic: no centring diphthongs
+ʊə	tense	eng-SC		tense	follows the status
+ʔ	status	eng-SC	undescribed	core	not in the available SSE description (to check); GB core (Roach 2004)

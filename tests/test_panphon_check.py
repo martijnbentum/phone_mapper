@@ -31,7 +31,8 @@ NAMES = {'syl': 'syllabic', 'son': 'sonorant', 'cons': 'consonantal',
     'cor': 'coronal', 'distr': 'distributed', 'lab': 'labial', 'hi': 'high',
     'lo': 'low', 'back': 'back', 'round': 'round', 'long': 'long'}
 SIGN = {1: '+', -1: '-', 0: '0'}
-LANGUAGES = ('nld', 'deu', 'eng-GB', 'eng-US', 'eng-AU', 'eng-NZ')
+LANGUAGES = ('nld', 'deu', 'eng-GB', 'eng-US', 'eng-AU', 'eng-NZ',
+    'eng-SC')
 
 # {ipa: {feature: (ours, panphon)}}, reviewed (German additions
 #, English)
@@ -87,6 +88,7 @@ KNOWN = {
     'ɨ': {'back': ('-', '+')}, 'ʉ': {'back': ('-', '+')},
     # long forms (Australian and New Zealand English): as ɐ and ʉ
     'ɐː': {'low': ('+', '-')}, 'ʉː': {'back': ('-', '+')},
+    'ə̃': {'back': ('-', '+')},  # nasal schwa (MAUS eng-SC), as ə
 }
 
 
