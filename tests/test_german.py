@@ -78,3 +78,9 @@ def test_german_examples():
         if p.status in ('core', 'marginal') and not DEU.examples(ipa)}
     assert missing == set()
     assert repr(DEU.example('ʀ')) == "Example('Ratte', '[ʀ] a t ə')"
+
+
+def test_german_r_adaptation():
+    # ʁ sonorant + (Wiese 2010: 72): same features as ʀ, free variants
+    assert DEU.phones['ʁ'].features['sonorant'] == '+'
+    assert DEU.phones['ʁ'].features == DEU.phones['ʀ'].features
