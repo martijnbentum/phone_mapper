@@ -24,3 +24,11 @@ def test_french_status_and_tense():
     tense = {ipa: x.refinements.get('tense', '') for ipa, x in p.items()}
     assert tense['e'] == 'tense' and tense['ɛ'] == 'lax'
     assert tense['i'] == tense['a'] == tense['ɛ̃'] == ''
+
+
+def test_french_examples():
+    missing = {ipa for ipa, p in FRA.phones.items()
+        if p.status in ('core', 'marginal') and not FRA.examples(ipa)}
+    assert missing == set()
+    assert FRA.example('œ̃').word == 'brun'
+    assert FRA.example('ɑ').in_alphabet('webmaus_sampa') == 'p A t'

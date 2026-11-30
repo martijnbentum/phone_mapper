@@ -32,7 +32,7 @@ NAMES = {'syl': 'syllabic', 'son': 'sonorant', 'cons': 'consonantal',
     'lo': 'low', 'back': 'back', 'round': 'round', 'long': 'long'}
 SIGN = {1: '+', -1: '-', 0: '0'}
 LANGUAGES = ('nld', 'deu', 'eng-GB', 'eng-US', 'eng-AU', 'eng-NZ',
-    'eng-SC')
+    'eng-SC', 'fra')
 
 # {ipa: {feature: (ours, panphon)}}, reviewed (German additions
 #, English)
