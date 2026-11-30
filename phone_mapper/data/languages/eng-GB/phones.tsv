@@ -1,0 +1,66 @@
+ipa	status	tense	unspecified	note
+(.)				
+(..)				
+(...)				
+p	core			Roach 2004: 240 (pea)
+b	core			Roach 2004: 240 (bee)
+t	core			Roach 2004: 240 (toe)
+d	core			Roach 2004: 240 (doe)
+k	core			Roach 2004: 240 (cap)
+ɡ	core			Roach 2004: 240 (gap)
+f	core			Roach 2004: 240 (fat)
+v	core			Roach 2004: 240 (vat)
+θ	core			Roach 2004: 240 (thing)
+ð	core			Roach 2004: 240 (this)
+s	core			Roach 2004: 240 (sip)
+z	core			Roach 2004: 240 (zip)
+ʃ	core			Roach 2004: 240 (ship)
+ʒ	core			Roach 2004: 240 (measure)
+h	core			Roach 2004: 240 (hat)
+t͡ʃ	core			Roach 2004: 240 (chin)
+d͡ʒ	core			Roach 2004: 240 (gin)
+m	core			Roach 2004: 240 (map)
+n	core			Roach 2004: 240 (nap)
+ŋ	core			Roach 2004: 240 (hang)
+l	core			Roach 2004: 240 (led)
+j	core			Roach 2004: 240 (yet)
+w	core			Roach 2004: 240 (wet)
+ɹ	core			Roach 2004: 240 (red); usually a post-alveolar approximant (p. 241); CELEX r and MAUS r map here
+l̩	core			Roach 2004: 241: the sonorants m n ŋ l r may be syllabic in place of a weak syllable (bottle, button)
+m̩	core			Roach 2004: 241: the sonorants m n ŋ l r may be syllabic in place of a weak syllable (bottle, button)
+n̩	core			Roach 2004: 241: the sonorants m n ŋ l r may be syllabic in place of a weak syllable (bottle, button)
+ŋ̩	core			Roach 2004: 241: the sonorants m n ŋ l r may be syllabic in place of a weak syllable (bottle, button)
+ʳ	core			possible linking r (CELEX R, r*): a marker, its meaning is a relation (ɹ before a vowel-initial word, nothing elsewhere; design_0.2.md item 8); r-sandhi in RP: Mompean 2020
+ɪ	core	lax		Roach 2004: 243 short vowel (pit); McMahon 2020: 91-92: short, centralised = lax
+ʊ	core	lax		Roach 2004: 243 short vowel (put); McMahon 2020: 91-92: short, centralised = lax
+æ	core	lax		Roach 2004: 243 short vowel (pat); McMahon 2020: 91-92: short, centralised = lax
+ʌ	core	lax		Roach 2004: 243 short vowel (cut); McMahon 2020: 91-92: short, centralised = lax
+ɒ	core	lax		Roach 2004: 243 short vowel (pot); McMahon 2020: 91-92: short, centralised = lax
+e	core	lax		Roach 2004: 243 short vowel e (pet); MAUS e; McMahon 2020: 91-92 lax
+ɛ	core	lax		CELEX symbol for Roach 2004's /e/ (pet); both symbols kept, as the sources write them (relation, item 8); McMahon 2020: 91-92 lax
+ə	core			Roach 2004: 243 (about, India), the most frequent vowel; tense empty
+iː	core	tense		Roach 2004: 243 long vowel (key); McMahon 2020: 92: long, peripheral = tense
+uː	core	tense		Roach 2004: 243 long vowel (coo); McMahon 2020: 92: long, peripheral = tense
+ɑː	core	tense		Roach 2004: 243 long vowel (half); McMahon 2020: 92: long, peripheral = tense
+ɔː	core	tense		Roach 2004: 243 long vowel (paw); McMahon 2020: 92: long, peripheral = tense
+ɜː	core			Roach 2004: 243 long vowel (cur); McMahon 2020: 92 names /i u ɑ ɔ/ as tense, not ɜː (long but central): tense left empty
+eɪ	core			Roach 2004: 243 closing diphthong (bay)
+aɪ	core			Roach 2004: 243 closing diphthong (buy)
+ɔɪ	core			Roach 2004: 243 closing diphthong (boy)
+əʊ	core			Roach 2004: 243 closing diphthong (go)
+aʊ	core			Roach 2004: 243 closing diphthong (cow)
+ɪə	core			Roach 2004: 243 centring diphthong (peer)
+eə	core			Roach 2004: 243 centring diphthong (pear)
+ʊə	core			Roach 2004: 243 centring diphthong (poor)
+ɛə	core			CELEX symbol for Roach 2004's /eə/ (pear); both symbols kept (relation, item 8)
+i	core	tense		Roach 2004: 243 weak close vowel (happy): not a true phoneme, long/short contrast neutralised; quality closer to iː than ɪ (tense)
+u	core	tense		Roach 2004: 243 weak close vowel (throughout): as i
+ʔ				Roach 2004: 240-241: glottal stop precedes or replaces syllable-final /p t k tʃ/ (button); MAUS ?
+x				CELEX and MAUS (loch); not in Roach 2004
+æ̃				CELEX nasal vowel (French loans); not in Roach 2004
+æ̃ː				CELEX nasal vowel (French loans); not in Roach 2004
+ɑ̃ː				CELEX nasal vowel (French loans); not in Roach 2004
+ɒ̃ː				CELEX nasal vowel (French loans); not in Roach 2004
+ã				MAUS gb nasal vowel; not in Roach 2004
+õ				MAUS gb nasal vowel; not in Roach 2004
+ɛ̃				MAUS gb nasal vowel; not in Roach 2004
