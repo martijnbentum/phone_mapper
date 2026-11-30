@@ -132,3 +132,11 @@ def test_au_every_phone_is_mapped_and_reviewed():
     status = {ipa: p.status for ipa, p in AU.phones.items()}
     assert status['ɑe'] == 'core' and status['ɒɪ'] == 'undescribed'
     assert status['ʊə'] == 'marginal'
+
+
+def test_au_examples():
+    missing = {ipa for ipa, p in AU.phones.items()
+        if p.status in ('core', 'marginal') and not AU.examples(ipa)}
+    assert missing == set()
+    assert repr(AU.example('ɑe')) == "Example('nice', 'n [ɑe] s')"
+    assert AU.example('ɾ').in_alphabet('webmaus_sampa') == 'b 6 4 @'
