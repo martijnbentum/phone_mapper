@@ -1,11 +1,11 @@
 disc	ipa	arpabet	reason
-Q	ɒ	AA	pot: /pɒt/, CMUdict P AA1 T (American bot vowel)
-7	ɪə	IH	peer: /pɪə/, CMUdict P IH1 R
-8	ɛə	EH	pair: /pɛə/, CMUdict P EH1 R
-9	ʊə	UW	poor: /pʊə/, CMUdict P UW1 R
-C	ŋ̩	EN	bacon: /ˈbeɪkŋ̩/, CMUdict B EY1 K AH0 N; and: CMUdict AH0 N D (syllabic nasal; ARPAbet has no syllabic ŋ)
-R	ʳ	R	car: /kɑːʳ/, CMUdict K AA1 R; father: CMUdict F AA1 DH ER0 (ə + linking r as ER0)
-c	æ̃	AE	timbre: /ˈtæ̃mbrə/, CMUdict T IH1 M B ER0 (anglicised); nearest oral vowel æ
-q	ɑ̃ː	AA	genre: /ˈʒɑ̃ːŋrə/, CMUdict ZH AA1 N R AH0
-0	æ̃ː	AA	lingerie: /ˈlæ̃ːnʒəriː/, CMUdict L AA1 N ZH ER0 EY2
-~	ɒ̃ː	AA	restaurant: /ˈrɛstərɒ̃ːŋ/, CMUdict R EH1 S T ER0 AA2 N T
+Q	ɒ	AA	pot: British /pɒt/ (Roach 2004: 243), CMUdict P AA1 T (American bot vowel)
+7	ɪə	IH	peer: British /pɪə/ (Roach 2004: 243), CMUdict P IH1 R
+8	ɛə	EH	pair: British /peə/ (Roach 2004: 243, pear), CMUdict P EH1 R
+9	ʊə	UW	poor: British /pʊə/ (Roach 2004: 243), CMUdict P UW1 R
+C	ŋ̩	EN	bacon: British /ˈbeɪkŋ̩/ with syllabic ŋ (CELEX guide example word), CMUdict B EY1 K AH0 N (syllabic nasal; ARPAbet has no syllabic ŋ)
+R	ʳ	R	car: British /kɑː/ + linking r, CMUdict K AA1 R; father: CMUdict F AA1 DH ER0 (ə + linking r as ER0)
+c	æ̃	AE	timbre: RP /tɛ̃bɹ(ə)/ (dated) or /ˈtæmbɹə/ (English Wiktionary), CMUdict T IH1 M B ER0 (anglicised); nearest oral vowel æ
+q	ɑ̃ː	AA	genre: UK /ˈ(d)ʒɒnɹə/ (English Wiktionary; French nasal vowel in RP, Cambridge dictionary ɑ̃ː), CMUdict ZH AA1 N R AH0
+0	æ̃ː	AA	lingerie: RP /ˈlɒ̃ʒəɹi/ (English Wiktionary), CMUdict L AA1 N ZH ER0 EY2
+~	ɒ̃ː	AA	restaurant: UK /ˈɹɛs.t(ə.)ɹɒ̃/ (English Wiktionary), CMUdict R EH1 S T ER0 AA2 N T
