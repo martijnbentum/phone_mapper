@@ -147,7 +147,9 @@ CORONAL_PLACES = ('dental', 'alveolar', 'postalveolar', 'retroflex',
     'alveolo-palatal')
 DORSAL_PLACES = ('velar', 'uvular', 'palatal', 'labial-velar',
     'labial-palatal', 'alveolo-palatal')
-CONTINUANT = {'plosive': '-', 'nasal': '-', 'affricate': '-', 'tap': '-',
+# tap continuant + (as Hayes's chart and PanPhon; see
+# working notes, tap)
+CONTINUANT = {'plosive': '-', 'nasal': '-', 'affricate': '-', 'tap': '+',
     'trill': '+', 'fricative': '+', 'approximant': '+',
     'lateral-approximant': '+'}
 
