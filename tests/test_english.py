@@ -81,3 +81,12 @@ def test_us_every_phone_is_mapped_and_reviewed():
     assert used == set(US.phones)
     assert [ipa for ipa, p in US.phones.items()
         if p.category != 'non-speech' and not p.status] == []
+
+
+def test_us_examples():
+    missing = {ipa for ipa, p in US.phones.items()
+        if p.status in ('core', 'marginal') and not US.examples(ipa)}
+    assert missing == set()
+    assert repr(US.example('ɾ')) == "Example('muddy', 'm ʌ [ɾ] i')"
+    assert US.example('ɑ').in_alphabet('arpabet') == 'G AA T'
+    assert US.example('ɒ').in_alphabet('webmaus_sampa') == 'g Q t'
