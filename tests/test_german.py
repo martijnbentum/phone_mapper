@@ -58,6 +58,7 @@ def test_german_status_and_tense():
     assert phones['æ'].status == 'undescribed'
     assert phones['ɑ̃ː'].status == 'marginal'  # CELEX nasal set kept
     assert phones['ãː'].status == 'marginal'  # MAUS nasal set kept
+    assert phones['õː'].status == 'undescribed'  # no German description
     tense = {ipa: p.refinements.get('tense', '') for ipa, p in
         phones.items()}
     assert tense['iː'] == 'tense' and tense['ɪ'] == 'lax'
@@ -76,4 +77,4 @@ def test_german_examples():
     # data gives a transcription; working notes)
     missing = {ipa for ipa, p in DEU.phones.items()
         if p.status in ('core', 'marginal') and not DEU.examples(ipa)}
-    assert missing == {'ʀ', 'õː', 'ẽ'}
+    assert missing == {'ʀ'}
