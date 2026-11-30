@@ -20,6 +20,7 @@ import unicodedata
 import pytest
 
 from phone_mapper.language import language
+from phone_mapper.library import COMPOSED
 
 panphon = pytest.importorskip('panphon')
 
@@ -30,10 +31,10 @@ NAMES = {'syl': 'syllabic', 'son': 'sonorant', 'cons': 'consonantal',
     'cor': 'coronal', 'distr': 'distributed', 'lab': 'labial', 'hi': 'high',
     'lo': 'low', 'back': 'back', 'round': 'round', 'long': 'long'}
 SIGN = {1: '+', -1: '-', 0: '0'}
-LANGUAGES = ('nld', 'deu')
+LANGUAGES = ('nld', 'deu', 'eng-GB', 'eng-US')
 
 # {ipa: {feature: (ours, panphon)}}, reviewed (German additions
-#)
+#, English)
 KNOWN = {
     # IPA a is open front; PanPhon makes it back
     'a': {'back': ('-', '+')},
@@ -70,6 +71,20 @@ KNOWN = {
     # palatal lateral: our palatals are dorsal only; PanPhon also coronal
     # (laminal); open (library_review.md)
     'ʎ': {'coronal': ('-', '+'), 'distributed': ('0', '+')},
+    # English additions (library_review.md)
+    # ɹ: PanPhon's high + round + describe English bunched, lip-rounded r,
+    # not the symbol (an English adaptation if a source calls for it)
+    'ɹ': {'high': ('0', '+'), 'round': ('-', '+')},
+    'm̩': {'anterior': ('0', '+')},  # labials, as m
+    # rhotic vowels: the hook changes no feature in our set; PanPhon gives
+    # ə˞ ɜ˞ English r-colour values (high + back + round +)
+    'ɚ': {'high': ('-', '+'), 'back': ('-', '+'), 'round': ('-', '+')},
+    'ɝ': {'high': ('-', '+'), 'back': ('-', '+'), 'round': ('-', '+')},
+    # ʍ: Hayes's chart (glide with friction): sonorant -, spread glottis +;
+    # PanPhon a voiceless glide (sonorant +)
+    'ʍ': {'sonorant': ('-', '+'), 'spread_glottis': ('+', '-')},
+    # close central vowels: central (front -, back -), as ə; PanPhon back +
+    'ɨ': {'back': ('-', '+')}, 'ʉ': {'back': ('-', '+')},
 }
 
 
@@ -79,10 +94,18 @@ def table():
 
 
 def speech_phones():
-    '''Yield the library phones the languages use.'''
+    '''Yield the library phones the languages use; library exceptions
+    (ʳ, not built from parts) are not IPA segments and are skipped.'''
     for id in LANGUAGES:
         for phone in language(id).phones.values():
-            if phone.category != 'non-speech': yield phone.base
+            if phone.category == 'non-speech': continue
+            if phone.base.descriptors.get('optional') == 'yes': continue
+            yield phone.base
+
+
+def parts_text(text):
+    '''Text as PanPhon reads it: ɚ ɝ as ə˞ ɜ˞ (no Unicode decomposition).'''
+    return ''.join(COMPOSED.get(c, c) for c in text)
 
 
 def nfc(text):
@@ -94,13 +117,14 @@ def test_every_part_is_a_panphon_segment(table):
     for phone in speech_phones():
         parts = phone.descriptors.get('components', phone.ipa).split()
         for part in parts:
+            part = nfc(parts_text(part))
             if [nfc(s) for s in table.ipa_segs(part)] != [part]:
                 unknown.append((phone.ipa, part))
     assert unknown == []
 
 
 def differences(phone, table):
-    vector = table.fts(unicodedata.normalize('NFD', phone.ipa))
+    vector = table.fts(unicodedata.normalize('NFD', parts_text(phone.ipa)))
     result = {}
     for short, name in NAMES.items():
         ours, theirs = phone.features[name], SIGN[vector[short]]
