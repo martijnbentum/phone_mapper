@@ -1,0 +1,72 @@
+ipa	status	tense	unspecified	note
+(.)				
+(..)				
+(...)				
+p	core			Hillenbrand 2003: 122 (pie); consonants as Ladefoged 1999 (via PHOIBLE inventory 2175)
+b	core			Hillenbrand 2003: 122 (buy); consonants as Ladefoged 1999 (via PHOIBLE inventory 2175)
+t	core			Hillenbrand 2003: 122 (tie); consonants as Ladefoged 1999 (via PHOIBLE inventory 2175)
+d	core			Hillenbrand 2003: 122 (die); consonants as Ladefoged 1999 (via PHOIBLE inventory 2175)
+k	core			Hillenbrand 2003: 122 (kite); consonants as Ladefoged 1999 (via PHOIBLE inventory 2175)
+ɡ	core			Hillenbrand 2003: 122 (guy); consonants as Ladefoged 1999 (via PHOIBLE inventory 2175)
+m	core			Hillenbrand 2003: 122 (my); consonants as Ladefoged 1999 (via PHOIBLE inventory 2175)
+n	core			Hillenbrand 2003: 122 (nigh); consonants as Ladefoged 1999 (via PHOIBLE inventory 2175)
+ŋ	core			Hillenbrand 2003: 122 (hang); consonants as Ladefoged 1999 (via PHOIBLE inventory 2175)
+f	core			Hillenbrand 2003: 122 (fie); consonants as Ladefoged 1999 (via PHOIBLE inventory 2175)
+v	core			Hillenbrand 2003: 122 (vie); consonants as Ladefoged 1999 (via PHOIBLE inventory 2175)
+θ	core			Hillenbrand 2003: 122 (thigh); consonants as Ladefoged 1999 (via PHOIBLE inventory 2175)
+ð	core			Hillenbrand 2003: 122 (thy); consonants as Ladefoged 1999 (via PHOIBLE inventory 2175)
+s	core			Hillenbrand 2003: 122 (sigh); consonants as Ladefoged 1999 (via PHOIBLE inventory 2175)
+z	core			Hillenbrand 2003: 122 (zoo); consonants as Ladefoged 1999 (via PHOIBLE inventory 2175)
+ʃ	core			Hillenbrand 2003: 122 (shy); consonants as Ladefoged 1999 (via PHOIBLE inventory 2175)
+ʒ	core			Hillenbrand 2003: 122 (azure); consonants as Ladefoged 1999 (via PHOIBLE inventory 2175)
+h	core			Hillenbrand 2003: 122 (high); consonants as Ladefoged 1999 (via PHOIBLE inventory 2175)
+t͡ʃ	core			Hillenbrand 2003: 122 (chin); consonants as Ladefoged 1999 (via PHOIBLE inventory 2175)
+d͡ʒ	core			Hillenbrand 2003: 122 (gin); consonants as Ladefoged 1999 (via PHOIBLE inventory 2175)
+w	core			Hillenbrand 2003: 122 (why); consonants as Ladefoged 1999 (via PHOIBLE inventory 2175)
+ɹ	core			Hillenbrand 2003: 122 (rye); consonants as Ladefoged 1999 (via PHOIBLE inventory 2175)
+l	core			Hillenbrand 2003: 122 (lie); consonants as Ladefoged 1999 (via PHOIBLE inventory 2175)
+j	core			Hillenbrand 2003: 122 (you); consonants as Ladefoged 1999 (via PHOIBLE inventory 2175)
+ɾ	core			alveolar tap, allophone of /t d/ (and /n/) between vowels (Ladefoged 1999 (via PHOIBLE inventory 2175); Hillenbrand 2003: narrow transcription, disputing); ARPAbet DX, MAUS 4
+l̩	core			syllabic consonant in an unstressed syllable (Wikipedia, English phonology: m n l and r can be a syllable nucleus); ARPAbet EL EM EN, MAUS
+m̩	core			syllabic consonant in an unstressed syllable (Wikipedia, English phonology: m n l and r can be a syllable nucleus); ARPAbet EL EM EN, MAUS
+n̩	core			syllabic consonant in an unstressed syllable (Wikipedia, English phonology: m n l and r can be a syllable nucleus); ARPAbet EL EM EN, MAUS
+ŋ̩	core			syllabic consonant in an unstressed syllable (Wikipedia, English phonology: m n l and r can be a syllable nucleus); ARPAbet EL EM EN, MAUS
+ɪ	core	lax		Hillenbrand 2003: 123 (bid); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+ɛ	core	lax		Hillenbrand 2003: 123 (bet); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+æ	core	lax		Hillenbrand 2003: 123 (bat); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+ʊ	core	lax		Hillenbrand 2003: 123 (book); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+ʌ	core	lax		Hillenbrand 2003: 123 (but); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+i	core	tense		Hillenbrand 2003 (beat); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+u	core	tense		Hillenbrand 2003 (boot); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+ɑ	core	tense		Hillenbrand 2003 (cot); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+ɔ	core	tense		Hillenbrand 2003 (caught); kept distinct from ɑ in southern Michigan, merged in many other regions (cot–caught; Ladefoged 1999) Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+eɪ	core	tense		Hillenbrand 2003 (bait); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+oʊ	core	tense		Hillenbrand 2003 (boat); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+e	core	tense		Hillenbrand 2003 (bait); Hillenbrand writes /e/, Ladefoged /eɪ/ (same vowel; MAUS e) Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+aɪ	core	tense		Hillenbrand 2003 (bite); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+aʊ	core	tense		Hillenbrand 2003 (bout); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+ɔɪ	core	tense		Hillenbrand 2003 (boy); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+ɝ	core	tense		Hillenbrand 2003 (bird); stressed r-coloured vowel (ARPAbet ER, MAUS 3`) Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+ə	core			Hillenbrand 2003: transcriptions (about); tense empty
+ɚ	core			Hillenbrand 2003: transcriptions (traveler, stronger); unstressed r-coloured schwa (ARPAbet AXR; MAUS @` from the Common Voice stress fix); tense empty
+iː	core	tense		MAUS eng-US symbol for GA /i/; MAUS eng-US writes this GA vowel with an RP-style symbol; both kept, as the sources write them (relation, item 8); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+uː	core	tense		MAUS eng-US symbol for GA /u/; MAUS eng-US writes this GA vowel with an RP-style symbol; both kept, as the sources write them (relation, item 8); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+ɒ	core	tense		MAUS eng-US symbol for GA /ɑ/; MAUS eng-US writes this GA vowel with an RP-style symbol; both kept, as the sources write them (relation, item 8); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+ɔː	core	tense		MAUS eng-US symbol for GA /ɔ/; MAUS eng-US writes this GA vowel with an RP-style symbol; both kept, as the sources write them (relation, item 8); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+əʊ	core	tense		MAUS eng-US symbol for GA /oʊ/; MAUS eng-US writes this GA vowel with an RP-style symbol; both kept, as the sources write them (relation, item 8); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+ʔ				MAUS ? (10,092 tokens in the US-model sample); ARPAbet: not in CMUdict
+ɦ				MAUS h\ (2,821 tokens in the US-model sample)
+ɐ				MAUS 6 (2,318 tokens in the US-model sample)
+ʍ				ARPAbet WH (which vs witch)
+ɾ̃				ARPAbet NX, nasal flap (winner, winter)
+ɨ				ARPAbet IX (TIMIT reduced vowel, roses)
+ʉ				ARPAbet UX (TIMIT fronted u, dude)
+x				MAUS / ARPAbet (loch)
+ɪə				MAUS eng-US label (RP-style); GA has no such vowel
+eə				MAUS eng-US label (RP-style); GA has no such vowel
+ʊə				MAUS eng-US label (RP-style); GA has no such vowel
+ɜː				MAUS eng-US label (RP-style); GA has no such vowel
+ɑː				MAUS eng-US label (RP-style); GA has no such vowel
+ã				MAUS eng-US nasal vowel label
+õ				MAUS eng-US nasal vowel label
+ẽ				MAUS eng-US nasal vowel label
