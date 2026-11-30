@@ -19,8 +19,8 @@ deserves a look, at three levels:
     r.warnings              # findings to act on
     print(r)                # readable overview
 
-Thresholds for "many differences" are not set yet (decide when a second
-language is in; working notes, parking item 13).
+No threshold for "many differences": counts are information only
+(decided with Dutch and German in; working notes, parking item 13).
 '''
 from collections import Counter
 from dataclasses import dataclass
