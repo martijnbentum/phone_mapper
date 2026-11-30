@@ -1,0 +1,13 @@
+from	to	kind	condition	exceptions	source	reason
+ɛ	e	symbol			Roach 2004: 243 (pet)	CELEX DRESS ɛ, MAUS e
+ɛə	eə	symbol			Roach 2004: 243 (pear)	CELEX SQUARE ɛə, MAUS eə
+l̩	ə l	sequence			examples.tsv (bottle): MAUS KAN-MAU writes ə l	MAUS canonical tier has no syllabic l
+m̩	ə m	sequence			examples.tsv (rhythm)	idem, syllabic m
+n̩	ə n	sequence			examples.tsv (button)	idem, syllabic n
+ŋ̩	ə n	sequence			examples.tsv (bacon): MAUS b eɪ k ə n	idem; CELEX's syllabic ŋ after k
+ʳ		sequence			design_0.2.md item 8 (linking r)	possible linking r: nothing for an isolated word or before a consonant (citation form, car k ɑː)
+ʳ	ɹ	sequence	before a vowel-initial word		design_0.2.md item 8; Mompean 2020 (r-sandhi in RP)	linking r is pronounced before a vowel (car is)
+æ̃	ã	nearest			eng-GB phones.tsv (Wells 2008 / Cambridge dictionary via Wikipedia)	French nasal vowels: MAUS gb has ã õ ɛ̃ only
+æ̃ː	ã	nearest			idem	idem
+ɑ̃ː	ã	nearest			idem	idem
+ɒ̃ː	õ	nearest			idem	idem

@@ -1,0 +1,24 @@
+from	to	kind	condition	exceptions	source	reason
+ʁ	r	merge			design_0.2.md item 8; Wiese 2010: 45, 55	CELEX writes one cover r for every German r (place unspecified)
+ʀ	r	merge			Wiese 2010: 32, 45; Duden 2023	uvular trill, a free variant of /r/; CELEX r
+ɐ̯	r	merge			Wiese 2010: 108	vocalised r after a vowel (der, wir); CELEX writes r
+ɐ	ə r	sequence			Wiese 2010: 55, 107-108	syllabic vocalised r (-er: Filter, aber); CELEX writes @r
+ç	x	merge			design_0.2.md item 8; Wiese 2010: 54	ç and x are allophones of one phoneme; CELEX x covers both
+i	iː	merge			design_0.2.md item 8; Duden 2023; Wiese 2010: 83-84	unstressed short tense vowel; CELEX writes the long phoneme (Idee)
+e	eː	merge			design_0.2.md item 8	unstressed short tense vowel; CELEX long (Poesie)
+o	oː	merge			design_0.2.md item 8	unstressed short tense vowel; CELEX long (Poesie)
+u	uː	merge			design_0.2.md item 8	unstressed short tense vowel; CELEX long
+y	yː	merge			design_0.2.md item 8	unstressed short tense vowel; CELEX long (Zylinder)
+ø	øː	merge			design_0.2.md item 8	unstressed short tense vowel; CELEX long
+ʔ		sequence			Wiese 2010: 56, 83-85	glottal stop, predictable; CELEX does not write it
+ɛɪ	eɪ	symbol			Wiese 2010: 53; CELEX guide (Native)	loan diphthong (ok, hey); MAUS EI, CELEX English-loan eɪ
+ã	ɑ̃ː	symbol			design_0.2.md item 8 (German nasal vowels): arrangieren (MAUS a~, CELEX ɑ̃ː)	nasal a in French loans; CELEX writes it long
+ãː	ɑ̃ː	symbol			design_0.2.md item 8 (Duden ɑ̃ː = CELEX ɑ̃ː)	long nasal a
+ɛ̃	æ̃	symbol			design_0.2.md item 8 (CELEX æ̃ = Duden ɛ̃: Lingerie, Interieur)	short nasal front vowel
+ɛ̃ː	æ̃ː	symbol			design_0.2.md item 8 (CELEX æ̃ː = Duden ɛ̃ː: Teint, Bassin)	long nasal front vowel
+ɔ̃	ɒ̃ː	symbol			design_0.2.md item 8 (CELEX ɒ̃ː = Duden ɔ̃ː; Feuilleton)	nasal back vowel; CELEX writes it long
+õ	ɒ̃ː	nearest			Wiese 2010: 53 (Balkon [balˈkõ]); CELEX ɒ̃ː	nasal o; CELEX has only ɒ̃ː
+õː	ɒ̃ː	nearest			BAS o:~; CELEX ɒ̃ː	long nasal o; CELEX has only ɒ̃ː
+p f	p͡f	sequence	within a syllable		design_0.2.md item 8 (affricates)	MAUS writes pf as two labels; CELEX one phone
+t s	t͡s	sequence	within a syllable		design_0.2.md item 8 (affricates)	MAUS writes tz as t s; CELEX one phone
+t ʃ	t͡ʃ	sequence	within a syllable		design_0.2.md item 8 (affricates)	MAUS writes tsch as t S; CELEX one phone

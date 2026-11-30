@@ -1,0 +1,9 @@
+from	to	kind	condition	exceptions	source	reason
+iː	i	symbol			eng-US phones.tsv; examples (beat)	MAUS eng-US writes GA /i/ with RP-style iː; ARPAbet IY
+uː	u	symbol			examples (boot)	GA /u/; ARPAbet UW
+ɒ	ɑ	symbol			examples (got)	GA /ɑ/ (LOT); ARPAbet AA
+ɔː	ɔ	symbol			examples (thought)	GA /ɔ/; ARPAbet AO
+əʊ	oʊ	symbol			examples (boat)	GA /oʊ/; ARPAbet OW
+ɚ	ɝ	nearest			CMUdict writes ER0 for unstressed ɚ (butter); the ARPAbet table has no AXR	r-coloured schwa
+ɦ	h	merge			eng-US phones.tsv (MAUS h\, realised tier)	voiced h; ARPAbet HH
+ŋ̩	ə ŋ	sequence			TIMIT phone codes (eng: Washington)	ARPAbet has no syllabic ŋ in the 0.1 table

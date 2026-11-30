@@ -1,0 +1,13 @@
+from	to	kind	condition	exceptions	source	reason
+i	iː	symbol			arpabet.tsv (IY: no length in ARPAbet)	FLEECE
+u	uː	symbol			arpabet.tsv (UW)	GOOSE
+ɑ	ɑː	nearest			arpabet.tsv (AA: balm; also American bot, which CELEX writes ɒ)	PALM; LOT words map to ɒ in CELEX
+ɔ	ɔː	symbol			arpabet.tsv (AO)	THOUGHT
+oʊ	əʊ	symbol			arpabet.tsv (OW: American oʊ, CELEX əʊ, no)	GOAT
+ɝ	ɜː	symbol			arpabet.tsv (ER: CELEX ɜː, burn)	NURSE
+ɨ	ɪ	nearest			nearest_arpabet_to_eng_disc.tsv (roses)	reduced vowel ɨ written ɪ
+ʉ	uː	nearest			nearest_arpabet_to_eng_disc.tsv (dude)	fronted American u
+ɾ	t	nearest			nearest_arpabet_to_eng_disc.tsv (butter)	American flap of t (a flapped d would be d)
+ɾ̃	n	nearest			nearest_arpabet_to_eng_disc.tsv (winner)	nasal flap of n
+ʔ	t	nearest			nearest_arpabet_to_eng_disc.tsv (button)	English glottal stop mostly stands for t
+ʍ	w	nearest			nearest_arpabet_to_eng_disc.tsv (which)	ʍ merged with w in most accents

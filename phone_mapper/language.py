@@ -38,6 +38,7 @@ from pathlib import Path
 from .library import ipa_library
 from .mapping import Alphabet, Mapping
 from .phone import Adaptation
+from .relation import normalise as _normalise, read_relations
 
 DIRECTORY = Path(__file__).parent / 'data' / 'languages'
 
@@ -124,6 +125,7 @@ class Language:
         self.id = id
         self.phones = dict(phones)
         self.alphabets = {}
+        self.relations = {}
         self._examples = []
         for phone in self.phones.values():
             if phone.language != id:
@@ -132,8 +134,9 @@ class Language:
             self._add(alphabet)
 
     @classmethod
-    def load(cls, id, library=None, directory=DIRECTORY):
-        '''Return the language read from its directory.'''
+    def load(cls, id, library=None, directory=DIRECTORY, relations=True):
+        '''Return the language read from its directory (relations=False
+        skips the relation files: used to check cross-variety targets).'''
         library = library or ipa_library()
         if not (Path(directory) / id / 'phones.tsv').exists():
             known = sorted(p.name for p in Path(directory).iterdir()
@@ -166,11 +169,62 @@ class Language:
                 for row in _read(path)]
             alphabets.append(Alphabet(path.stem, id, mappings))
         language = cls(id, phones, alphabets)
+        if relations:
+            language.relations = read_relations(directory,
+                language._check_phones)
         path = directory / 'examples.tsv'
         for row in _read(path) if path.exists() else []:
             language.add_example(row['word'], row['ipa'], row['phones'],
                 row['source'], row.get('note') or '')
         return language
+
+    # sources and relations (working notes)
+
+    def source_phones(self, source):
+        '''Return the set of phones the alphabets of one source use
+        (celex: celex_disc and celex_clx); 'eng-GB.celex' names a source
+        of another variety.'''
+        if '.' in source:
+            other, name = source.split('.', 1)
+            return _plain(other).source_phones(name)
+        found = set()
+        for name, alphabet in self.alphabets.items():
+            if name.split('_')[0] != source: continue
+            for m in alphabet.mappings.values():
+                found |= {p.ipa for p in m.phones}
+        if not found: raise ValueError(f'{self.id} has no source {source!r}')
+        return found
+
+    def _check_phones(self, source, phones, where):
+        known = self.source_phones(source)
+        for ipa in phones:
+            if ipa not in known:
+                raise ValueError(f'{where}: {ipa!r} is not a phone of '
+                    f'{self.id} {source}')
+
+    def normalise(self, phones, source, target):
+        '''Rewrite phones of one source into the phone set of another with
+        the unconditional relations (stage 1); returns a Normalised with
+        .phones, .unmapped and .applied.'''
+        rows = self.relations.get((source, target), [])
+        non_speech = {ipa for ipa, p in self.phones.items()
+            if p.category == 'non-speech'}
+        return _normalise(phones, rows, self.source_phones(target), non_speech)
+
+    def role(self, ipa):
+        '''Derived role of a phone: cover (features left unspecified),
+        marker (library exception with optional yes), allophone (output of
+        a split relation), phoneme otherwise (parking item 18; may need
+        revision).'''
+        phone = self.phones[unicodedata.normalize('NFC', ipa)]
+        if phone.category == 'non-speech': return 'non-speech'
+        if phone.refinements.get('unspecified'): return 'cover'
+        if phone.base.descriptors.get('optional') == 'yes': return 'marker'
+        for rows in self.relations.values():
+            for r in rows:
+                if r.kind == 'split' and phone.ipa in r.to_phones:
+                    return 'allophone'
+        return 'phoneme'
 
     def add_example(self, word, ipa, illustrates, source, note=''):
         '''Add an example word; ipa and illustrates are IPA labels
@@ -256,6 +310,12 @@ def _read(path):
 def _split(text):
     return tuple(part.strip() for part in (text or '').split(',')
         if part.strip())
+
+
+@lru_cache(maxsize=None)
+def _plain(id):
+    '''A language without its relations (phone sets of another variety).'''
+    return Language.load(id, relations=False)
 
 
 @lru_cache(maxsize=None)

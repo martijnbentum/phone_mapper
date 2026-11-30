@@ -1,0 +1,6 @@
+from	to	kind	condition	exceptions	source	reason
+e	ɛ	symbol			Roach 2004: 243 (pet); eng-GB phones.tsv	MAUS and Roach write DRESS e, CELEX ɛ
+eə	ɛə	symbol			Roach 2004: 243 (pear)	MAUS and Roach write SQUARE eə, CELEX ɛə
+i	ɪ	nearest			Roach 2004: 243 (weak i, happy); Common Voice and CELEX agree on happy with ɪ	weak close vowel; CELEX writes it ɪ
+u	uː	nearest			Roach 2004: 243 (weak u, throughout); CELEX writes uː	weak close vowel
+ʔ	t	nearest			Roach 2004: 240-241 (button [bʌʔn̩])	the English glottal stop mostly stands for t; CELEX does not write it

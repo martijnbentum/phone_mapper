@@ -1,0 +1,17 @@
+from	to	kind	condition	exceptions	source	reason
+iː	i	symbol			arpabet.tsv	FLEECE (ARPAbet IY, no length)
+uː	u	symbol			arpabet.tsv	GOOSE (UW)
+ɑː	ɑ	symbol			arpabet.tsv	PALM, START (AA)
+ɒ	ɑ	nearest			nearest_eng_disc_to_arpabet.tsv (pot)	American bot vowel (AA)
+ɔː	ɔ	symbol			arpabet.tsv	THOUGHT (AO)
+əʊ	oʊ	symbol			arpabet.tsv	GOAT (OW)
+ɜː	ɝ	symbol			arpabet.tsv	NURSE (ER)
+ɪə	ɪ ɹ	nearest			nearest_eng_disc_to_arpabet.tsv (peer: CMUdict P IH1 R)	NEAR: GA is rhotic
+ɛə	ɛ ɹ	nearest			nearest_eng_disc_to_arpabet.tsv (pair: CMUdict P EH1 R)	SQUARE
+ʊə	u ɹ	nearest			nearest_eng_disc_to_arpabet.tsv (poor: CMUdict P UW1 R)	CURE
+ŋ̩	n̩	nearest			nearest_eng_disc_to_arpabet.tsv (bacon: CMUdict ... AH0 N)	ARPAbet has no syllabic ŋ (EN)
+ʳ	ɹ	nearest			nearest_eng_disc_to_arpabet.tsv (car: CMUdict K AA1 R)	GA is rhotic: the possible r is pronounced
+æ̃	æ	nearest			nearest_eng_disc_to_arpabet.tsv (timbre)	nearest oral vowel
+ɑ̃ː	ɑ	nearest			nearest_eng_disc_to_arpabet.tsv (genre: CMUdict ZH AA1 N R AH0)	nasal vowel; CMUdict writes vowel + N
+æ̃ː	ɑ	nearest			nearest_eng_disc_to_arpabet.tsv (lingerie)	idem
+ɒ̃ː	ɑ	nearest			nearest_eng_disc_to_arpabet.tsv (restaurant)	idem
