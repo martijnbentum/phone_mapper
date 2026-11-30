@@ -57,16 +57,16 @@ uː	core	tense		MAUS eng-US symbol for GA /u/; MAUS eng-US writes this GA vowel 
 ʔ	core			glottal stop: GA t-glottalisation, /t/ as [ʔ] after a vowel or liquid and before a syllabic n̩ or a consonant (button [ˈbʌʔn̩], what [wʌʔ]; Wikipedia, General American English); MAUS ? (realised tier only, 10,092 tokens in the US-model sample)
 ɦ	undescribed			MAUS h\ (eng-US; realised tier only, 2,821 tokens in the US-model sample); no General American description found (Roach 2004 describes voiced [ɦ] for RP only); print lookup: Ladefoged 1999
 ɐ	undescribed			MAUS 6 (BAS: central neutral vowel; realised tier only, 2,318 tokens in the US-model sample); no General American description found (Gimson 2008: 132, via Wikipedia, describes /ə/ as [ɐ] in open syllables for British English only); print lookup: Ladefoged 1999
-ʍ				ARPAbet WH (which vs witch)
-ɾ̃				ARPAbet NX, nasal flap (winner, winter)
-ɨ				ARPAbet IX (TIMIT reduced vowel, roses)
-ʉ				ARPAbet UX (TIMIT fronted u, dude)
-x				MAUS / ARPAbet (loch)
-ɪə				MAUS eng-US label (RP-style); GA has no such vowel
-eə				MAUS eng-US label (RP-style); GA has no such vowel
-ʊə				MAUS eng-US label (RP-style); GA has no such vowel
-ɜː				MAUS eng-US label (RP-style); GA has no such vowel
-ɑː				MAUS eng-US label (RP-style); GA has no such vowel
-ã				MAUS eng-US nasal vowel label
-õ				MAUS eng-US nasal vowel label
-ẽ				MAUS eng-US nasal vowel label
+ʍ	marginal			voiceless w: wine = whine for most GA speakers; [ʍ] kept in some conservative accents (southern US, New England) (Wikipedia, General American English; English phonology citing Gimson 2008: 230, McMahon 2002: 31, Giegerich 1992: 36); ARPAbet WH
+ɾ̃	core			nasal flap: intervocalic /nt/ and /n/ commonly realised as [ɾ̃], winter = winner (Wikipedia, General American English; Wells 1982: 252 via English phonology); ARPAbet NX (TIMIT winner)
+ɨ	core			unstressed vowel of roses [ˈɹoʊzɨz] vs Rosa's [ˈɹoʊzəz] (Wikipedia, General American English); identified with /ɪ/ (English phonology); ARPAbet IX (TIMIT debit); tense empty as ə
+ʉ	core			fronted /u/: [u ~ ʉ] (Wells 1982: 476, 487 via Wikipedia, General American English); ARPAbet UX (TIMIT toot)
+x	marginal			loch; limited distribution (English phonology); ARPAbet / MAUS
+ɪə	undescribed			MAUS eng-US label (RP-style); General American is rhotic and has no such vowel (66 tokens of ɪə in the US-model sample)
+eə	undescribed			MAUS eng-US label (RP-style); General American is rhotic and has no such vowel, never in Common Voice US-model clips
+ʊə	undescribed			MAUS eng-US label (RP-style); General American is rhotic and has no such vowel, never in Common Voice US-model clips
+ɜː	undescribed			MAUS eng-US label (RP-style); General American is rhotic and has no such vowel, never in Common Voice US-model clips
+ɑː	undescribed			MAUS eng-US label (RP-style); General American is rhotic and has no such vowel, never in Common Voice US-model clips
+ã	undescribed			MAUS eng-US nasal vowel label (BAS: fra); not written by any English description; never in Common Voice US-model clips
+õ	undescribed			MAUS eng-US nasal vowel label (BAS: fra); not written by any English description; never in Common Voice US-model clips
+ẽ	undescribed			MAUS eng-US nasal vowel label (BAS: fra); not written by any English description; never in Common Voice US-model clips
