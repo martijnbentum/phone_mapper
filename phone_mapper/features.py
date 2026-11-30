@@ -159,6 +159,12 @@ def consonant_features(place, manner, voiced):
     f = {name: '-' for name in FEATURE_ORDER}
     f['tense'] = '0'
     glide = manner == 'approximant' and place in GLIDE_PLACES
+    # a fricative at a double glide place is a voiceless glide with
+    # friction (ʍ): consonantal -, spread glottis + (Hayes's chart,
+    #)
+    glide_fricative = manner == 'fricative' and place in ('labial-velar',
+        'labial-palatal')
+    glide = glide or glide_fricative
     laryngeal = place == 'glottal'
     f['consonantal'] = '-' if glide or laryngeal else '+'
     obstruent = manner in ('plosive', 'fricative', 'affricate')
@@ -169,7 +175,8 @@ def consonant_features(place, manner, voiced):
     if manner in ('approximant', 'lateral-approximant'): f['approximant'] = '+'
     if manner == 'nasal': f['nasal'] = '+'
     if voiced: f['voice'] = '+'
-    if laryngeal and manner == 'fricative': f['spread_glottis'] = '+'
+    if (laryngeal and manner == 'fricative') or glide_fricative:
+        f['spread_glottis'] = '+'
     if laryngeal and manner == 'plosive': f['constricted_glottis'] = '+'
     labial = place in LABIAL_PLACES
     if labial: f['labial'] = '+'
