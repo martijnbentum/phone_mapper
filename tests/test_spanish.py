@@ -31,3 +31,10 @@ def test_spanish_examples():
     assert missing == set()
     assert SPA.example('θ').word == 'zona'
     assert SPA.example('r').in_alphabet('webmaus_sampa') == 'p e rr o'
+
+
+def test_spanish_approximants():
+    for ipa in ('β', 'ð', 'ɣ'):
+        f = dict(SPA.phones[ipa].features.items())
+        assert f['sonorant'] == f['approximant'] == f['continuant'] == '+'
+        assert f['consonantal'] == '+'
