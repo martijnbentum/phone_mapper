@@ -4,9 +4,11 @@ from pathlib import Path
 from phone_mapper.celex_disc import (celex_to_ipa, disc_to_ipa, ipa_to_celex,
     ipa_to_disc)
 from phone_mapper.language import language
+from phone_mapper.arpabet import arpabet_to_ipa, ipa_to_arpabet
 from phone_mapper.maus import maus_sampa_to_ipa
 
 GB = language('eng-GB')
+US = language('eng-US')
 MAPS = Path(__file__).resolve().parents[1] / 'data_sources' / 'maus'
 
 
@@ -56,3 +58,26 @@ def test_gb_examples():
     assert repr(GB.example('ʳ')) == "Example('father', 'f ɑː ð ə [ʳ]')"
     assert GB.example('n̩').in_alphabet('celex_disc') == 'b V t H'
     assert [e.word for e in GB.examples('ʔ')] == ['button']
+
+
+def test_us_arpabet_matches_01():
+    assert US.arpabet.table() == arpabet_to_ipa
+    assert US.arpabet.inverse() == ipa_to_arpabet
+    assert US.arpabet.to_ipa('DX') == 'ɾ' and US.arpabet.to_ipa('ER') == 'ɝ'
+
+
+def test_us_webmaus_sampa_is_the_us_part_of_01():
+    labels = set(bas_labels('us')) | {'@`'}  # @` added by the CV stress fix
+    assert set(US.webmaus_sampa.table()) == labels
+    assert US.webmaus_sampa.table() == {label: maus_sampa_to_ipa['eng'][label]
+        for label in labels}
+    assert US.webmaus_sampa.from_ipa('ɹ') == 'R'  # what the US model writes
+    assert US.webmaus_ipa.to_ipa('ʀ') == 'ɹ'
+
+
+def test_us_every_phone_is_mapped_and_reviewed():
+    used = {p.ipa for a in US.alphabets.values()
+        for m in a.mappings.values() for p in m.phones}
+    assert used == set(US.phones)
+    assert [ipa for ipa, p in US.phones.items()
+        if p.category != 'non-speech' and not p.status] == []

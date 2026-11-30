@@ -1,0 +1,67 @@
+label	ipa	kind	variant_of	source_ipa	reason
+<usb>	(..)	exact			
+<nib>	(.)	exact			
+<p:>	(...)	exact			optional pause
+<p>	(...)	variant	<p:>		pause
+U@	ʊə	exact			
+@U	əʊ	exact			
+u:	uː	exact			
+tS	t͡ʃ	exact		tʃ	affricates carry a tie bar
+OI	ɔɪ	exact			
+O:	ɔː	exact			
+o~	õ	exact			
+N=	ŋ̩	exact			
+n=	n̩	exact			
+m=	m̩	exact			
+l=	l̩	exact			
+I@	ɪə	exact			
+i:	iː	exact			
+h\	ɦ	exact			
+eI	eɪ	exact			
+e@	eə	exact			
+e~	ẽ	exact			
+dZ	d͡ʒ	exact		dʒ	affricates carry a tie bar
+aU	aʊ	exact			
+aI	aɪ	exact			
+A:	ɑː	exact			
+a~	ã	exact			
+3:	ɜː	exact			
+3`	ɝ	exact			
+Z	ʒ	exact			
+z	z	exact			
+w	w	exact			
+V	ʌ	exact			
+v	v	exact			
+U	ʊ	exact			
+u	u	exact			
+T	θ	exact			
+t	t	exact			
+S	ʃ	exact			
+s	s	exact			
+R	ɹ	exact		ʀ	English /r/; BAS generic uvular trill. us/au variants: for, are, there
+r	ɹ	variant	R	r	English /r/; BAS generic alveolar trill. gb/sc/nz variants: from, right, really
+Q	ɒ	exact			
+p	p	exact			
+N	ŋ	exact			
+n	n	exact			
+m	m	exact			
+l	l	exact			
+k	k	exact			
+j	j	exact			
+I	ɪ	exact			
+h	h	exact			
+g	ɡ	exact			
+f	f	exact			
+E	ɛ	exact			
+e	e	exact			
+D	ð	exact			
+d	d	exact			
+b	b	exact			
+6	ɐ	exact			
+4	ɾ	exact			
+@	ə	exact			
+{	æ	exact			
+?	ʔ	exact			
+>	(...)	variant	<p:>		trailing silence
+<	(...)	variant	<p:>		initial silence
+@`	ɚ	exact			added (not in BAS): unstressed r-coloured schwa; written by the CV TextGrid stress fix for eng-US clips, where MAUS uses 3` for both stressed and unstressed (CMUdict ER0): over, never, other
