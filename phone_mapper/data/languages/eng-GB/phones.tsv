@@ -56,11 +56,11 @@ eə	core			Roach 2004: 243 centring diphthong (pear)
 i	core	tense		Roach 2004: 243 weak close vowel (happy): not a true phoneme, long/short contrast neutralised; quality closer to iː than ɪ (tense)
 u	core	tense		Roach 2004: 243 weak close vowel (throughout): as i
 ʔ	core			Roach 2004: 240-241: glottal stop precedes or replaces syllable-final /p t k tʃ/ (button [bʌʔn̩]); not a phoneme, part of RP pronunciation; MAUS ?
-x				CELEX and MAUS (loch); not in Roach 2004
-æ̃				CELEX nasal vowel (French loans); not in Roach 2004
-æ̃ː				CELEX nasal vowel (French loans); not in Roach 2004
-ɑ̃ː				CELEX nasal vowel (French loans); not in Roach 2004
-ɒ̃ː				CELEX nasal vowel (French loans); not in Roach 2004
-ã				MAUS gb nasal vowel; not in Roach 2004
-õ				MAUS gb nasal vowel; not in Roach 2004
-ɛ̃				MAUS gb nasal vowel; not in Roach 2004
+x	marginal			CELEX and MAUS (loch); marginal segment, often replaced by k or h (Help:IPA/English; English phonology, citing Wells 1982: 389, 619); never in Common Voice GB-model clips
+æ̃	marginal			CELEX nasal vowel (French loans, vingt); Wells 2008 counts ɒ̃ æ̃ ɜ̃ː as marginal RP vowels, the Cambridge dictionary also ɑ̃ː (four in all); second-hand via Wikipedia (Received Pronunciation; Help:IPA/English), citing Wells 2008: xxix and the Cambridge English Pronouncing Dictionary (Roach et al. 2011)
+æ̃ː	marginal			CELEX nasal vowel, the long counterpart of æ̃ in CELEX; the descriptions write æ̃ (Wells 2008, Cambridge dictionary); second-hand via Wikipedia (Received Pronunciation; Help:IPA/English), citing Wells 2008: xxix and the Cambridge English Pronouncing Dictionary (Roach et al. 2011)
+ɑ̃ː	marginal			CELEX nasal vowel (banc); the Cambridge dictionary distinguishes ɑ̃ː from ɔ̃ː, Wells 2008 does not; second-hand via Wikipedia (Received Pronunciation; Help:IPA/English), citing Wells 2008: xxix and the Cambridge English Pronouncing Dictionary (Roach et al. 2011)
+ɒ̃ː	marginal			CELEX nasal vowel (bon); = Wells 2008 ɒ̃ = Cambridge dictionary ɔ̃ː; second-hand via Wikipedia (Received Pronunciation; Help:IPA/English), citing Wells 2008: xxix and the Cambridge English Pronouncing Dictionary (Roach et al. 2011)
+ã	undescribed			MAUS gb label a~ (BAS: fra); not written by any English description (Wells 2008 and the Cambridge dictionary use ɒ̃ æ̃ ɜ̃ː ɑ̃ː ɔ̃ː); never in Common Voice GB-model clips
+õ	undescribed			MAUS gb label o~ (BAS: fra); not written by any English description; never in Common Voice GB-model clips
+ɛ̃	undescribed			MAUS gb label E~ (BAS: deu); not written by any English description; never in Common Voice GB-model clips
