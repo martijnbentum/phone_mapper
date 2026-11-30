@@ -137,9 +137,11 @@ class Features:
         return Features(values)
 
 
-# approximants at these places are glides (consonantal -): j w ɥ, and ʋ
-# (as PanPhon)
-GLIDE_PLACES = ('palatal', 'labial-velar', 'labial-palatal', 'labiodental')
+# approximants at these places are glides (consonantal -): j w ɥ, ʋ
+# (as PanPhon) and ɹ (no radical
+# obstruction, SPE p. 302; Hayes's chart and PanPhon agree)
+GLIDE_PLACES = ('palatal', 'labial-velar', 'labial-palatal', 'labiodental',
+    'alveolar')
 LABIAL_PLACES = ('bilabial', 'labiodental', 'labial-velar', 'labial-palatal')
 CORONAL_PLACES = ('dental', 'alveolar', 'postalveolar', 'retroflex',
     'alveolo-palatal')
