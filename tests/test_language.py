@@ -174,6 +174,16 @@ def test_dutch_r_is_a_cover():
     assert {m.label for m in NLD.celex_disc.overrides()} >= {'r'}
 
 
+def test_dutch_dorsal_fricatives_are_covers():
+    for ipa in ('x', 'ɣ'):
+        phone = NLD.phones[ipa]
+        assert phone.features['dorsal'] == '+'
+        assert all(phone.features[n] == '0' for n in ('high', 'front', 'back'))
+        assert phone.base.features['high'] == '+'  # the library x ɣ are velar
+        assert phone.descriptors['place'] == 'velar'
+    assert NLD.celex_disc.to_ipa('x') == 'x'
+
+
 def test_dutch_native_vowels_tense_and_status():
     lax, tense = set('ɪ ɛ ɑ ɔ ʏ'.split()), set('i y u eː øː aː oː ɛi œy ɑu'.split())
     for ipa in lax | tense | {'ə'}:

@@ -23,7 +23,7 @@ s	core
 t	core			
 u	core	tense		
 v	core			
-x	core			
+x	core		high,front,back	cover for the Dutch dorsal fricative: postpalatal (south, Belgium) to postvelar, uvular in the west (Booij 1995: 7; Gussenhoven 1992 writes χ); every Dutch source writes x; revisit with the unspecified/not-applicable question
 y	core	tense		
 yː	marginal	tense		loan vowel; tense because long (Booij: long = two timing units, as the native tense vowels); Gussenhoven lists loans as a separate marginal set (may need review)
 z	core			
@@ -50,7 +50,7 @@ z	core
 ɛ̃	marginal			loan vowel
 ɛ̃ː	undescribed			BAS MAUS label (BAS marks it deu, no example word); long nasal vowel described by no Dutch source and with no example in CGN or CELEX; BAS adds French, German and English phonemes for foreign words (maus_dutch_phoneme_map.txt); undescribed
 ɡ	marginal			Gussenhoven: marginal [g] in a few loans; WebMAUS also writes it for voiced k (ik ben)
-ɣ	core			
+ɣ	core		high,front,back	cover: postpalatal (south, Belgium) to postvelar (Booij 1995: 7); no uvular variant described (the west devoices it); every Dutch source writes ɣ (G in SAMPA); revisit with the unspecified/not-applicable question
 ɪ	core	lax		
 ɲ	marginal			/n/ before /j/ (oranje; Booij 1995: 7; Gussenhoven 1992); CELEX writes n j
 ʃ	marginal			/s/ before /j/, and loans (chef) (Booij 1995: 7; Gussenhoven 1992)
