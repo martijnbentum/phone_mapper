@@ -1,0 +1,77 @@
+label	ipa	kind	variant_of	source_ipa	reason
+(..)	(..)	exact			
+(.)	(.)	exact			
+(...)	(...)	exact			optional pause
+tːʃ	t͡ʃː	exact			affricates carry a tie bar
+tːs	t͡sː	exact			affricates carry a tie bar
+dːʒ	d͡ʒː	exact			affricates carry a tie bar
+dːz	d͡zː	exact			affricates carry a tie bar
+yː	yː	exact			
+wɔ	ɔ	variant	ɔ		provisional: BAS glide + vowel label (not used in Common Voice Italian); representation pending (Italian 1, Krämer 2009 ch. 5)
+wi	i	variant	i		provisional: BAS glide + vowel label (not used in Common Voice Italian); representation pending (Italian 1, Krämer 2009 ch. 5)
+we	e	variant	e		provisional: BAS glide + vowel label (not used in Common Voice Italian); representation pending (Italian 1, Krämer 2009 ch. 5)
+wa	a	variant	a		provisional: BAS glide + vowel label (not used in Common Voice Italian); representation pending (Italian 1, Krämer 2009 ch. 5)
+vː	vː	exact			
+ue	ue	exact			
+tː	tː	exact			
+tʃ	t͡ʃ	exact			affricates carry a tie bar
+ts	t͡s	exact			affricates carry a tie bar
+ʃː	ʃː	exact			
+sː	sː	exact			
+rː	rː	exact			
+pː	pː	exact			
+ɔi	ɔi	exact			
+oi	oi	exact			
+oɛ	oɛ	exact			
+nː	nː	exact			
+mː	mː	exact			
+ʎː	ʎː	exact			
+lː	lː	exact			
+kː	kː	exact			
+ju	u	variant	u		provisional: BAS glide + vowel label (not used in Common Voice Italian); representation pending (Italian 1, Krämer 2009 ch. 5)
+jo	o	variant	o		provisional: BAS glide + vowel label (not used in Common Voice Italian); representation pending (Italian 1, Krämer 2009 ch. 5)
+ɲː	ɲː	exact			
+ja	a	variant	a		provisional: BAS glide + vowel label (not used in Common Voice Italian); representation pending (Italian 1, Krämer 2009 ch. 5)
+io	io	exact			
+ɡː	ɡː	exact			
+fː	fː	exact			
+ɛi	ɛi	exact			
+ei	ei	exact			
+dʒ	d͡ʒ	exact			affricates carry a tie bar
+dz	d͡z	exact			affricates carry a tie bar
+dː	dː	exact			
+bː	bː	exact			
+ai	ai	exact			
+øː	øː	exact			
+ʒ	ʒ	exact			
+z	z	exact			
+w	w	exact			
+v	v	exact			
+u	u	exact			
+θ	θ	exact			
+t	t	exact			
+ʃ	ʃ	exact			
+s	s	exact			
+r	r	exact			
+p	p	exact			
+ɔ	ɔ	exact			
+o	o	exact			
+ŋ	ŋ	exact			
+n	n	exact			
+m	m	exact			
+ʎ	ʎ	exact			
+l	l	exact			
+k	k	exact			
+ɲ	ɲ	exact			
+j	j	exact			
+i	i	exact			
+ɡ	ɡ	exact			
+f	f	exact			
+ɛ	ɛ	exact			
+e	e	exact			
+ð	ð	exact			
+d	d	exact			
+b	b	exact			
+a	a	exact			
+ə	ə	exact			
+ʔ	ʔ	exact			

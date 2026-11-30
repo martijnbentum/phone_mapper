@@ -1,0 +1,30 @@
+label	ipa	kind	variant_of	source_ipa	reason
+a	a	exact			
+i	i	exact			
+o	o	exact			
+e	e	exact			
+u	u	exact			
+E	ɛ	exact			
+O	ɔ	exact			
+t	t	exact			
+r	r	exact			
+n	n	exact			
+s	s	exact			one phoneme /s/, [s] and [z] not distinguished: allophones (scarpa vs sgravio) or regional (Goslin et al. 2014: 876)
+l	l	exact			
+k	k	exact			
+m	m	exact			
+p	p	exact			
+d	d	exact			
+v	v	exact			
+j	j	exact			
+b	b	exact			
+f	f	exact			
+c	t͡ʃ	exact			PhonItalia c (tʃ)
+z	t͡s	exact			PhonItalia z (ts)
+g	d͡ʒ	exact			PhonItalia g (ʤ)
+G	ɡ	exact			PhonItalia G (g)
+w	w	exact			
+L	ʎ	exact			
+Z	d͡z	exact			PhonItalia Z (dz)
+S	ʃ	exact			
+N	ɲ	exact			

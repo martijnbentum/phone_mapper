@@ -1,0 +1,115 @@
+label	ipa	kind	variant_of	source_ipa	reason
+ttS_rl	t͡ʃː	variant	ttS	tːʃ_rl	release phase of ttS (BAS segment label; not used in Common Voice Italian)
+tts_rl	t͡sː	variant	tts	tːs_rl	release phase of tts (BAS segment label; not used in Common Voice Italian)
+ttS_cl	t͡ʃː	variant	ttS	tːʃ_cl	closure phase of ttS (BAS segment label; not used in Common Voice Italian)
+tts_cl	t͡sː	variant	tts	tːs_cl	closure phase of tts (BAS segment label; not used in Common Voice Italian)
+ddz_rl	d͡zː	variant	ddz	dːz_rl	release phase of ddz (BAS segment label; not used in Common Voice Italian)
+ddz_cl	d͡zː	variant	ddz	dːz_cl	closure phase of ddz (BAS segment label; not used in Common Voice Italian)
+<usb>	(..)	exact			
+tt_rl	tː	variant	tt	tː_rl	release phase of tt (BAS segment label; not used in Common Voice Italian)
+tt_cl	tː	variant	tt	tː_cl	closure phase of tt (BAS segment label; not used in Common Voice Italian)
+tS_rl	t͡ʃ	variant	tS	tʃ_rl	release phase of tS (BAS segment label; not used in Common Voice Italian)
+ts_rl	t͡s	variant	ts	ts_rl	release phase of ts (BAS segment label; not used in Common Voice Italian)
+tS_cl	t͡ʃ	variant	tS	tʃ_cl	closure phase of tS (BAS segment label; not used in Common Voice Italian)
+ts_cl	t͡s	variant	ts	ts_cl	closure phase of ts (BAS segment label; not used in Common Voice Italian)
+pp_rl	pː	variant	pp	pː_rl	release phase of pp (BAS segment label; not used in Common Voice Italian)
+pp_cl	pː	variant	pp	pː_cl	closure phase of pp (BAS segment label; not used in Common Voice Italian)
+<nib>	(.)	exact			
+kk_rl	kː	variant	kk	kː_rl	release phase of kk (BAS segment label; not used in Common Voice Italian)
+kk_cl	kː	variant	kk	kː_cl	closure phase of kk (BAS segment label; not used in Common Voice Italian)
+gg_rl	ɡː	variant	gg	ɡː_rl	release phase of gg (BAS segment label; not used in Common Voice Italian)
+gg_cl	ɡː	variant	gg	ɡː_cl	closure phase of gg (BAS segment label; not used in Common Voice Italian)
+dZ_rl	d͡ʒ	variant	dZ	dʒ_rl	release phase of dZ (BAS segment label; not used in Common Voice Italian)
+dz_rl	d͡z	variant	dz	dz_rl	release phase of dz (BAS segment label; not used in Common Voice Italian)
+dZ_cl	d͡ʒ	variant	dZ	dʒ_cl	closure phase of dZ (BAS segment label; not used in Common Voice Italian)
+dz_cl	d͡z	variant	dz	dz_cl	closure phase of dz (BAS segment label; not used in Common Voice Italian)
+dd_rl	dː	variant	dd	dː_rl	release phase of dd (BAS segment label; not used in Common Voice Italian)
+dd_cl	dː	variant	dd	dː_cl	closure phase of dd (BAS segment label; not used in Common Voice Italian)
+t_rl	t	variant	t	t_rl	release phase of t (BAS segment label; not used in Common Voice Italian)
+t_cl	t	variant	t	t_cl	closure phase of t (BAS segment label; not used in Common Voice Italian)
+p_rl	p	variant	p	p_rl	release phase of p (BAS segment label; not used in Common Voice Italian)
+p_cl	p	variant	p	p_cl	closure phase of p (BAS segment label; not used in Common Voice Italian)
+<p:>	(...)	exact			optional pause
+k_rl	k	variant	k	k_rl	release phase of k (BAS segment label; not used in Common Voice Italian)
+k_cl	k	variant	k	k_cl	closure phase of k (BAS segment label; not used in Common Voice Italian)
+g_rl	ɡ	variant	g	ɡ_rl	release phase of g (BAS segment label; not used in Common Voice Italian)
+g_cl	ɡ	variant	g	ɡ_cl	closure phase of g (BAS segment label; not used in Common Voice Italian)
+d_rl	d	variant	d	d_rl	release phase of d (BAS segment label; not used in Common Voice Italian)
+d_cl	d	variant	d	d_cl	closure phase of d (BAS segment label; not used in Common Voice Italian)
+ttS	t͡ʃː	exact		tːʃ	affricates carry a tie bar
+tts	t͡sː	exact		tːs	affricates carry a tie bar
+<p>	(...)	variant	<p:>		pause
+ddZ	d͡ʒː	exact		dːʒ	affricates carry a tie bar
+ddz	d͡zː	exact		dːz	affricates carry a tie bar
+y:	yː	exact			
+wO	ɔ	variant	O	wɔ	provisional: BAS glide + vowel label (not used in Common Voice Italian); representation pending (Italian 1, Krämer 2009 ch. 5)
+wi	i	variant	i	wi	provisional: BAS glide + vowel label (not used in Common Voice Italian); representation pending (Italian 1, Krämer 2009 ch. 5)
+we	e	variant	e	we	provisional: BAS glide + vowel label (not used in Common Voice Italian); representation pending (Italian 1, Krämer 2009 ch. 5)
+wa	a	variant	a	wa	provisional: BAS glide + vowel label (not used in Common Voice Italian); representation pending (Italian 1, Krämer 2009 ch. 5)
+vv	vː	exact			
+ue	ue	exact			
+tt	tː	exact			
+tS	t͡ʃ	exact		tʃ	affricates carry a tie bar
+ts	t͡s	exact		ts	affricates carry a tie bar
+SS	ʃː	exact			
+ss	sː	exact			
+rr	rː	exact			
+pp	pː	exact			
+Oi	ɔi	exact			
+oi	oi	exact			
+oE	oɛ	exact			
+nn	nː	exact			
+mm	mː	exact			
+LL	ʎː	exact			
+ll	lː	exact			
+kk	kː	exact			
+ju	u	variant	u	ju	provisional: BAS glide + vowel label (not used in Common Voice Italian); representation pending (Italian 1, Krämer 2009 ch. 5)
+jo	o	variant	o	jo	provisional: BAS glide + vowel label (not used in Common Voice Italian); representation pending (Italian 1, Krämer 2009 ch. 5)
+JJ	ɲː	exact			
+ja	a	variant	a	ja	provisional: BAS glide + vowel label (not used in Common Voice Italian); representation pending (Italian 1, Krämer 2009 ch. 5)
+io	io	exact			
+gg	ɡː	exact			
+ff	fː	exact			
+Ei	ɛi	exact			
+ei	ei	exact			
+dZ	d͡ʒ	exact		dʒ	affricates carry a tie bar
+dz	d͡z	exact		dz	affricates carry a tie bar
+dd	dː	exact			
+bb	bː	exact			
+ai	ai	exact			
+2:	øː	exact			
+Z	ʒ	exact			
+z	z	exact			
+w	w	exact			
+v	v	exact			
+u	u	exact			
+T	θ	exact			
+t	t	exact			
+S	ʃ	exact			
+s	s	exact			
+r	r	exact			
+p	p	exact			
+O	ɔ	exact			
+o	o	exact			
+N	ŋ	exact			
+n	n	exact			
+m	m	exact			
+L	ʎ	exact			
+l	l	exact			
+k	k	exact			
+J	ɲ	exact			
+j	j	exact			
+i	i	exact			
+g	ɡ	exact			
+f	f	exact			
+E	ɛ	exact			
+e	e	exact			
+D	ð	exact			
+d	d	exact			
+b	b	exact			
+a	a	exact			
+#	(...)	variant	<p:>		inter-word silence
+@	ə	exact			
+?	ʔ	exact			
+>	(...)	variant	<p:>		trailing silence
+<	(...)	variant	<p:>		initial silence
