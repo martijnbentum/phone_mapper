@@ -1,13 +1,43 @@
-ipa	field	eng-GB	eng-US	reason
-e	tense	lax	tense	different vowels behind one symbol: GB e is Roach's DRESS vowel (pet, short, checked); US e is Hillenbrand's bait (FACE) and MAUS eng-US's bear (free)
-ɒ	tense	lax	tense	GB ɒ is the LOT vowel (pot, short, checked); in US it is MAUS eng-US's symbol for GA /ɑ/ (got, free)
-ɑː	status	core	undescribed	RP long vowel (half); General American has no such vowel (MAUS eng-US label never in Common Voice)
-ɑː	tense	tense		follows the status: undescribed in US
-ɜː	status	core	undescribed	RP long vowel (cur); General American has ɝ (rhotic) instead
-ɜː	tense	tense		follows the status: undescribed in US
-ɪə	status	core	undescribed	RP centring diphthong (peer); General American is rhotic and has no centring diphthongs
-ɪə	tense	tense		follows the status: undescribed in US
-eə	status	core	undescribed	RP centring diphthong (pear); as ɪə
-eə	tense	tense		follows the status: undescribed in US
-ʊə	status	core	undescribed	RP centring diphthong (poor); as ɪə
-ʊə	tense	tense		follows the status: undescribed in US
+ipa	field	variety	value	eng-GB	reason
+e	tense	eng-US	tense	lax	different vowels behind one symbol: GB e is Roach's DRESS vowel (pet, short, checked); US e is Hillenbrand's bait (FACE) and MAUS eng-US's bear (free)
+ɒ	tense	eng-US	tense	lax	GB ɒ is the LOT vowel (pot, short, checked); in US it is MAUS eng-US's symbol for GA /ɑ/ (got, free)
+ɑː	status	eng-US	undescribed	core	RP long vowel (half); General American has no such vowel (MAUS eng-US label never in Common Voice)
+ɑː	tense	eng-US		tense	follows the status: undescribed in US
+ɜː	status	eng-US	undescribed	core	RP long vowel (cur); General American has ɝ (rhotic) instead
+ɜː	tense	eng-US		tense	follows the status: undescribed in US
+ɪə	status	eng-US	undescribed	core	RP centring diphthong (peer); General American is rhotic and has no centring diphthongs
+ɪə	tense	eng-US		tense	follows the status: undescribed in US
+eə	status	eng-US	undescribed	core	RP centring diphthong (pear); as ɪə
+eə	tense	eng-US		tense	follows the status: undescribed in US
+ʊə	status	eng-US	undescribed	core	RP centring diphthong (poor); as ɪə
+ʊə	tense	eng-US		tense	follows the status: undescribed in US
+aɪ	status	eng-AU	undescribed	core	British-style symbol; Cox & Palethorpe 2007 write this AusE vowel with a Harrington et al. 1997 symbol (see eng-AU phones.tsv); unused or rare in the AU-model clips
+aɪ	tense	eng-AU		tense	follows the status: undescribed in eng-AU
+aʊ	status	eng-AU	undescribed	core	British-style symbol; Cox & Palethorpe 2007 write this AusE vowel with a Harrington et al. 1997 symbol (see eng-AU phones.tsv); unused or rare in the AU-model clips
+aʊ	tense	eng-AU		tense	follows the status: undescribed in eng-AU
+eə	status	eng-AU	undescribed	core	British-style symbol; Cox & Palethorpe 2007 write this AusE vowel with a Harrington et al. 1997 symbol (see eng-AU phones.tsv); unused or rare in the AU-model clips
+eə	tense	eng-AU		tense	follows the status: undescribed in eng-AU
+eɪ	status	eng-AU	undescribed	core	British-style symbol; Cox & Palethorpe 2007 write this AusE vowel with a Harrington et al. 1997 symbol (see eng-AU phones.tsv); unused or rare in the AU-model clips
+eɪ	tense	eng-AU		tense	follows the status: undescribed in eng-AU
+i	status	eng-AU	undescribed	core	British-style symbol; Cox & Palethorpe 2007 write this AusE vowel with a Harrington et al. 1997 symbol (see eng-AU phones.tsv); unused or rare in the AU-model clips
+i	tense	eng-AU		tense	follows the status: undescribed in eng-AU
+u	status	eng-AU	undescribed	core	British-style symbol; Cox & Palethorpe 2007 write this AusE vowel with a Harrington et al. 1997 symbol (see eng-AU phones.tsv); unused or rare in the AU-model clips
+u	tense	eng-AU		tense	follows the status: undescribed in eng-AU
+uː	status	eng-AU	undescribed	core	British-style symbol; Cox & Palethorpe 2007 write this AusE vowel with a Harrington et al. 1997 symbol (see eng-AU phones.tsv); unused or rare in the AU-model clips
+uː	tense	eng-AU		tense	follows the status: undescribed in eng-AU
+x	status	eng-AU	undescribed	marginal	no Australian source mentions it (Cox & Palethorpe 2007); GB marginal from general English sources
+ɑː	status	eng-AU	undescribed	core	British-style symbol; Cox & Palethorpe 2007 write this AusE vowel with a Harrington et al. 1997 symbol (see eng-AU phones.tsv); unused or rare in the AU-model clips
+ɑː	tense	eng-AU		tense	follows the status: undescribed in eng-AU
+ɒ	status	eng-AU	undescribed	core	British-style symbol; Cox & Palethorpe 2007 write this AusE vowel with a Harrington et al. 1997 symbol (see eng-AU phones.tsv); unused or rare in the AU-model clips
+ɒ	tense	eng-AU		lax	follows the status: undescribed in eng-AU
+ɔɪ	status	eng-AU	undescribed	core	British-style symbol; Cox & Palethorpe 2007 write this AusE vowel with a Harrington et al. 1997 symbol (see eng-AU phones.tsv); unused or rare in the AU-model clips
+ɔɪ	tense	eng-AU		tense	follows the status: undescribed in eng-AU
+ɔː	status	eng-AU	undescribed	core	British-style symbol; Cox & Palethorpe 2007 write this AusE vowel with a Harrington et al. 1997 symbol (see eng-AU phones.tsv); unused or rare in the AU-model clips
+ɔː	tense	eng-AU		tense	follows the status: undescribed in eng-AU
+əʊ	status	eng-AU	undescribed	core	British-style symbol; Cox & Palethorpe 2007 write this AusE vowel with a Harrington et al. 1997 symbol (see eng-AU phones.tsv); unused or rare in the AU-model clips
+əʊ	tense	eng-AU		tense	follows the status: undescribed in eng-AU
+ɛ	status	eng-AU	undescribed	core	British-style symbol; Cox & Palethorpe 2007 write this AusE vowel with a Harrington et al. 1997 symbol (see eng-AU phones.tsv); unused or rare in the AU-model clips
+ɛ	tense	eng-AU		lax	follows the status: undescribed in eng-AU
+ʊə	status	eng-AU	marginal	core	Cox & Palethorpe 2007: 344: not an AusE phoneme for young speakers, still used by some older speakers
+ʌ	status	eng-AU	undescribed	core	British-style symbol; Cox & Palethorpe 2007 write this AusE vowel with a Harrington et al. 1997 symbol (see eng-AU phones.tsv); unused or rare in the AU-model clips
+ʌ	tense	eng-AU		lax	follows the status: undescribed in eng-AU

@@ -92,19 +92,43 @@ def test_us_examples():
     assert US.example('ɒ').in_alphabet('webmaus_sampa') == 'g Q t'
 
 
-def test_gb_us_differences_are_declared():
-    # varieties are written out in full; every difference between the phones
-    # they share is declared (data_sources/varieties/eng.tsv) and nothing else
+def test_variety_differences_are_declared():
+    # varieties are written out in full; every difference with eng-GB on the
+    # phones they share is declared (data_sources/varieties/eng.tsv), and
+    # nothing else
     import csv
     path = MAPS.parent / 'varieties' / 'eng.tsv'
-    declared = {(r['ipa'], r['field']): (r['eng-GB'], r['eng-US'])
+    declared = {(r['variety'], r['ipa'], r['field']): (r['eng-GB'], r['value'])
         for r in csv.DictReader(path.open(encoding='utf-8'), delimiter='\t')}
     found = {}
-    for ipa in set(GB.phones) & set(US.phones):
-        a, b = GB.phones[ipa], US.phones[ipa]
-        if a.status != b.status: found[(ipa, 'status')] = (a.status, b.status)
-        ta, tb = (p.refinements.get('tense', '') for p in (a, b))
-        if ta != tb: found[(ipa, 'tense')] = (ta, tb)
-        if not found.get((ipa, 'tense')):
-            assert a.features == b.features, ipa  # only tense changes features
+    for other in (language('eng-US'), language('eng-AU')):
+        for ipa in set(GB.phones) & set(other.phones):
+            a, b = GB.phones[ipa], other.phones[ipa]
+            key = (other.id, ipa)
+            if a.status != b.status: found[key + ('status',)] = (a.status, b.status)
+            ta, tb = (p.refinements.get('tense', '') for p in (a, b))
+            if ta != tb: found[key + ('tense',)] = (ta, tb)
+            else: assert a.features == b.features, key  # only tense changes features
     assert found == declared
+
+
+AU = language('eng-AU')
+
+
+def test_au_webmaus_sampa_is_the_au_part_of_01():
+    labels = set(bas_labels('au'))
+    assert set(AU.webmaus_sampa.table()) == labels
+    assert AU.webmaus_sampa.table() == {label: maus_sampa_to_ipa['eng'][label]
+        for label in labels}
+    assert AU.webmaus_sampa.from_ipa('ɹ') == 'r\\'  # what the AU model writes
+
+
+def test_au_every_phone_is_mapped_and_reviewed():
+    used = {p.ipa for a in AU.alphabets.values()
+        for m in a.mappings.values() for p in m.phones}
+    assert used == set(AU.phones)
+    assert [ipa for ipa, p in AU.phones.items()
+        if p.category != 'non-speech' and not p.status] == []
+    status = {ipa: p.status for ipa, p in AU.phones.items()}
+    assert status['ɑe'] == 'core' and status['ɒɪ'] == 'undescribed'
+    assert status['ʊə'] == 'marginal'
