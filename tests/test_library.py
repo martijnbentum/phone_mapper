@@ -108,7 +108,8 @@ def test_precomposed_base_keeps_its_mark():
 
 def test_labels_that_do_not_follow_are_rejected():
     assert 'g' not in LIBRARY  # keyboard g U+0067 is not a base sound
-    assert 'ʋ̃' not in LIBRARY  # nasal mark does not go on consonants
+    assert 'a\u0329' not in LIBRARY  # syllabic mark goes on consonants only
+    assert 'ɾ̃' in LIBRARY  # nasal mark on any segment
     assert 'nt' not in LIBRARY  # consonant sequence
     assert 'aʲ' not in LIBRARY  # unknown diacritic
     with pytest.raises(ValueError):

@@ -1,5 +1,5 @@
 mark	name	applies_to	descriptor	value	note
 ː	long	any	length	long	
-̃	nasalized	vowel	nasality	nasal	combining tilde U+0303
+̃	nasalized	any	nasality	nasal	combining tilde U+0303; on consonants (nasal tap ɾ̃)
 ̯	non-syllabic	vowel	syllabic	no	combining inverted breve below U+032F
 ̩	syllabic	consonant	syllabic	yes	combining vertical line below U+0329

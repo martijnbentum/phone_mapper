@@ -62,6 +62,7 @@ def derive_features(category, d):
         if d.get('length') == 'long': changes['long'] = '+'
         if d.get('palatalized') == 'yes': changes.update(PALATAL)
         if d.get('syllabic') == 'yes': changes['syllabic'] = '+'
+        if d.get('nasality') == 'nasal': changes['nasal'] = '+'
         return features.override(changes) if changes else features
     features = vowel_features(d['height'], d['backness'],
         d['rounding'] == 'rounded', d.get('length') == 'long',
