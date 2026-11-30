@@ -1,0 +1,44 @@
+label	ipa	kind	variant_of	source_ipa	reason
+(..)	(..)	exact			
+(.)	(.)	exact			
+(...)	(...)	exact			optional pause
+õ	ɔ̃	exact			nasal on: on, son, donc
+ẽ	ɛ̃	exact			nasal in/ain: bien, cinq, vingt
+ã	ɑ̃	exact			nasal an/en: dans, en, temps
+ɶ̃	œ̃	exact			nasal un: un, aucun, chacun; MAUS G2P also uses 9~ for some -in words (chemin, matin, vin), not fixable by mapping
+ʒ	ʒ	exact			
+z	z	exact			
+y	y	exact			
+w	w	exact			
+v	v	exact			
+u	u	exact			
+θ	θ	exact			
+t	t	exact			
+ʃ	ʃ	exact			
+s	s	exact			
+ʀ	ʁ	exact			French /r/: rue, pour, numéro
+p	p	exact			
+ɔ	ɔ	exact			
+o	o	exact			
+ŋ	ŋ	exact			
+n	n	exact			
+m	m	exact			
+l	l	exact			
+k	k	exact			
+ɲ	ɲ	exact			
+j	j	exact			
+i	i	exact			
+ɥ	ɥ	exact			
+ɡ	ɡ	exact			
+f	f	exact			
+ɛ	ɛ	exact			
+e	e	exact			
+ð	ð	exact			
+d	d	exact			
+b	b	exact			
+ɑ	ɑ	exact			
+a	a	exact			
+œ	œ	exact			
+ø	ø	exact			
+ə	ə	exact			
+ʔ	ʔ	exact			
