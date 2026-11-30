@@ -46,6 +46,7 @@ ALLOWED = {
     'syllabic': ('yes', 'no'),
     'rhotic': ('yes', 'no'),
     'optional': ('yes', 'no'),
+    'aspirated': ('yes', 'no'),
 }
 APPLIES_TO = ('consonant', 'vowel', 'any')
 TIE_BAR = '͡'
@@ -66,6 +67,7 @@ def derive_features(category, d):
         if d.get('palatalized') == 'yes': changes.update(PALATAL)
         if d.get('syllabic') == 'yes': changes['syllabic'] = '+'
         if d.get('nasality') == 'nasal': changes['nasal'] = '+'
+        if d.get('aspirated') == 'yes': changes['spread_glottis'] = '+'
         return features.override(changes) if changes else features
     features = vowel_features(d['height'], d['backness'],
         d['rounding'] == 'rounded', d.get('length') == 'long',
