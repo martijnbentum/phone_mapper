@@ -49,6 +49,9 @@ ALLOWED = {
 }
 APPLIES_TO = ('consonant', 'vowel', 'any')
 TIE_BAR = '͡'
+# letters that are a base plus a mark but have no Unicode decomposition:
+# read as their parts (design_0.2.md: ɚ is ə + rhotacized ˞)
+COMPOSED = {'ɚ': 'ə˞', 'ɝ': 'ɜ˞'}
 PALATAL = {'dorsal': '+', 'high': '+', 'low': '-', 'front': '+', 'back': '-'}
 
 
@@ -140,6 +143,7 @@ class IPALibrary:
     def segments(self, label):
         '''Return [(base, marks)] for a label; marks in NFD order.'''
         text = unicodedata.normalize('NFD', label)
+        text = ''.join(COMPOSED.get(c, c) for c in text)
         result, i = [], 0
         while i < len(text):
             base = text[i]

@@ -198,3 +198,13 @@ def test_exception_linking_r():
     assert r.descriptors['optional'] == 'yes'
     assert r.descriptors['base'] == 'ɹ'
     assert r.features == library.phone('ɹ').features
+
+
+def test_rhotic_vowels_read_as_base_plus_hook():
+    # ɚ ɝ have no Unicode decomposition; read as ə˞ ɜ˞
+    for letter, base in (('ɚ', 'ə'), ('ɝ', 'ɜ')):
+        phone = LIBRARY.phone(letter)
+        assert phone.ipa == letter
+        assert phone.descriptors['base'] == base
+        assert phone.descriptors['rhotic'] == 'yes'
+        assert phone.features == LIBRARY.phone(base).features
