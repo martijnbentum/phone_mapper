@@ -76,4 +76,4 @@ def test_german_examples():
     # data gives a transcription; working notes)
     missing = {ipa for ipa, p in DEU.phones.items()
         if p.status in ('core', 'marginal') and not DEU.examples(ipa)}
-    assert missing == {'ʀ', 'õː', 'ɛ̃', 'ẽ', 'æ̃'}
+    assert missing == {'ʀ', 'õː', 'ẽ'}
