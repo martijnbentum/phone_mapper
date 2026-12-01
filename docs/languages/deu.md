@@ -234,10 +234,14 @@ The aligned MAU tier (derived: Common Voice German).
   alone 4,945 times, mostly word-initially (Pferd) and after `m`
   (Kampf). After vowels `p f` stays (Kopf).
 
-Consequence (convention 1).
+Consequence: each source keeps its own cut.
 
-- Each source keeps its own cut. Relations connect the two (see
-  Relations); they do not decide unit or sequence.
+- phone_mapper writes what each source writes (see
+  [conventions](../conventions.md#phones)): one phone (`p͡f`) for CELEX
+  and the one-label WebMAUS forms, two phones (`p f`) for the two-label
+  forms.
+- Relations connect the two (see Relations); they do not decide unit or
+  sequence. That question stays open in the literature.
 
 ## Nasal vowels
 
@@ -420,11 +424,7 @@ From German Wiktionary.
 
 ### Conventions (no support in the literature yet)
 
-1. Affricates: each source keeps its own cut.\
-   CELEX and the one-label WebMAUS forms give one phone (`p͡f`), the
-   two-label forms two phones (`p f`). The literature leaves unit or
-   sequence open (see Affricates); a decisive analysis would settle it.
-2. The CELEX English-loan diphthongs `aI aU` (DISC `2 6`) are variants
+1. The CELEX English-loan diphthongs `aI aU` (DISC `2 6`) are variants
    of the native `aɪ aʊ`.\
    They rest on the shared IPA once the native diphthongs are written
    as Wiese and WebMAUS write them. A description that equates the loan
@@ -472,7 +472,7 @@ Symbols written differently from the guide.
 Loan symbols.
 
 - The loan diphthongs `aI aU` (DISC `2 6`) are variants of the native
-  ones (convention 2).
+  ones (convention 1).
 - About 50 word forms carry the English-loan vowels æ ɑ ɑː ɔː ɜː ʌ eɪ
   ɔɪ.
 - The nasal vowels keep the guide's IPA (Détente, Affront, Bassin,
