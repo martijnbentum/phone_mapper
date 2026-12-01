@@ -4,62 +4,7 @@ Standard Italian as described in the JIPA illustration, with regional
 variants where a source writes them.\
 *Rogers & d'Arcangeli 2004*
 
-## Sources
-
-Full references: [references](../references.md#italian).
-
-Descriptions.
-
-- Main source for inventory, statuses and example words: Rogers &
-  d'Arcangeli 2004.
-- Further: Bertinetto & Loporcaro 2005; Ledgeway 2016; Sampson 2016;
-  Schmid 2016.
-
-Alphabets and corpus.
-
-- WebMAUS Italian (BAS phoneme map).
-- PhonItalia 1.10 (Goslin et al. 2014).
-- Common Voice Italian, aligned with WebMAUS: examples and label counts.
-
-Checked or consulted, not used as an alphabet.
-
-- Montreal Forced Aligner `italian_cv`: its phone set lacks d͡z and mixes
-  `g` and `ɡ`.
-- Wikipedia: *Italian phonology*, *Help:IPA/Italian*, *Regional Italian*.
-
-## Alphabets
-
-### `webmaus_sampa`, `webmaus_ipa`
-
-Labels of the BAS Italian map.
-
-- Every label is listed.
-- Closure and release labels (`t_cl`, `t_rl` …) are variants of their
-  phone. Common Voice Italian never uses them.
-
-Glide + vowel labels (`ja jo ju wa we wi wO`).
-
-- They are variants of their vowel for now (convention 2).
-- Common Voice Italian never uses them.
-
-### `phonitalia`
-
-Spelling of phones.
-
-- One character per phone.
-- Long consonants are written double, affricates included (`cc` =
-  t͡ʃ t͡ʃ).
-- `s` covers /s/ and /z/: no voicing contrast is written.\
-  *Goslin et al. 2014: 876*
-
-Origin of the transcriptions.
-
-- Letter-to-sound rules, corrected by two linguists with a Roman accent.\
-  *Goslin et al. 2014: 876*
-- The accent may colour the choice between /e/-/ɛ/ and /o/-/ɔ/.\
-  *Goslin et al. 2014: 876*
-
-## Statuses
+## Phones
 
 ### Core (literature)
 
@@ -283,7 +228,7 @@ Long consonants.
 ### Conventions (no support in the literature yet)
 
 1. Long consonants as one phone.\
-   Matches WebMAUS; the usual analysis has two phonemes (see Statuses).
+   Matches WebMAUS; the usual analysis has two phonemes (see Phones).
    A source arguing for a one-segment analysis would make this a
    literature decision.
 2. Glide + vowel labels (`ja`, `wO` …) as variants of their vowel,
@@ -302,3 +247,58 @@ Long consonants.
    *Bertinetto & Loporcaro 2005: 139*
 2. A repair of the WebMAUS `?` labels (see WebMAUS ʔ).
 3. The conditional relations (PhonItalia `s`, raddoppiamento).
+
+## Alphabets
+
+### `webmaus_sampa`, `webmaus_ipa`
+
+Labels of the BAS Italian map.
+
+- Every label is listed.
+- Closure and release labels (`t_cl`, `t_rl` …) are variants of their
+  phone. Common Voice Italian never uses them.
+
+Glide + vowel labels (`ja jo ju wa we wi wO`).
+
+- They are variants of their vowel for now (convention 2).
+- Common Voice Italian never uses them.
+
+### `phonitalia`
+
+Spelling of phones.
+
+- One character per phone.
+- Long consonants are written double, affricates included (`cc` =
+  t͡ʃ t͡ʃ).
+- `s` covers /s/ and /z/: no voicing contrast is written.\
+  *Goslin et al. 2014: 876*
+
+Origin of the transcriptions.
+
+- Letter-to-sound rules, corrected by two linguists with a Roman accent.\
+  *Goslin et al. 2014: 876*
+- The accent may colour the choice between /e/-/ɛ/ and /o/-/ɔ/.\
+  *Goslin et al. 2014: 876*
+
+## Sources
+
+Full references: [references](../references.md#italian).
+
+Descriptions.
+
+- Main source for inventory, statuses and example words: Rogers &
+  d'Arcangeli 2004.
+- Further: Bertinetto & Loporcaro 2005; Ledgeway 2016; Sampson 2016;
+  Schmid 2016.
+
+Alphabets and corpus.
+
+- WebMAUS Italian (BAS phoneme map).
+- PhonItalia 1.10 (Goslin et al. 2014).
+- Common Voice Italian, aligned with WebMAUS: examples and label counts.
+
+Checked or consulted, not used as an alphabet.
+
+- Montreal Forced Aligner `italian_cv`: its phone set lacks d͡z and mixes
+  `g` and `ɡ`.
+- Wikipedia: *Italian phonology*, *Help:IPA/Italian*, *Regional Italian*.
