@@ -6,6 +6,7 @@ relates the phone sets of different sources to each other.
 
 - [Conventions](conventions.md): statuses, the basis of a decision,
   examples.
+- [References](references.md): full references; second-hand ones marked.
 - Languages:
   - [Italian](languages/ita.md)
 
