@@ -20,9 +20,7 @@ eə	tense	eng-AU		tense	follows the status: undescribed in eng-AU
 eɪ	status	eng-AU	undescribed	core	British-style symbol; Cox & Palethorpe 2007 write this AusE vowel with a Harrington et al. 1997 symbol (see eng-AU phones.tsv); unused or rare in the AU-model clips
 eɪ	tense	eng-AU		tense	follows the status: undescribed in eng-AU
 i	status	eng-AU	undescribed	core	British-style symbol; Cox & Palethorpe 2007 write this AusE vowel with a Harrington et al. 1997 symbol (see eng-AU phones.tsv); unused or rare in the AU-model clips
-i	tense	eng-AU		tense	follows the status: undescribed in eng-AU
 u	status	eng-AU	undescribed	core	British-style symbol; Cox & Palethorpe 2007 write this AusE vowel with a Harrington et al. 1997 symbol (see eng-AU phones.tsv); unused or rare in the AU-model clips
-u	tense	eng-AU		tense	follows the status: undescribed in eng-AU
 uː	status	eng-AU	undescribed	core	British-style symbol; Cox & Palethorpe 2007 write this AusE vowel with a Harrington et al. 1997 symbol (see eng-AU phones.tsv); unused or rare in the AU-model clips
 uː	tense	eng-AU		tense	follows the status: undescribed in eng-AU
 x	status	eng-AU	undescribed	marginal	no Australian source mentions it (Cox & Palethorpe 2007); GB marginal from general English sources
@@ -46,7 +44,6 @@ e	tense	eng-SC	tense	lax	SSE FACE e (free); GB e is DRESS
 eə	status	eng-SC	undescribed	core	SSE is rhotic: no centring diphthongs
 eə	tense	eng-SC		tense	follows the status
 u	status	eng-SC	undescribed	core	MAUS u unused; the SC model writes GOOSE uː
-u	tense	eng-SC		tense	follows the status
 æ	tense	eng-SC	tense	lax	SSE: only KIT, DRESS, STRUT lax (McMahon 2020: 92); MAUS symbol for SSE TRAP a
 ɒ	tense	eng-SC	tense	lax	SSE: only KIT, DRESS, STRUT lax (McMahon 2020: 92); MAUS symbol for SSE LOT ɔ
 x	status	eng-SC	core	marginal	SSE /x/ (loch) is a phoneme; GB marginal
@@ -60,3 +57,7 @@ x	status	eng-SC	core	marginal	SSE /x/ (loch) is a phoneme; GB marginal
 ʊə	status	eng-SC	undescribed	core	SSE is rhotic: no centring diphthongs
 ʊə	tense	eng-SC		tense	follows the status
 ʔ	status	eng-SC	marginal	core	SSE: a colloquial allophone of /t/ after a vowel (Wikipedia, Scottish English); GB core (Roach 2004)
+i	tense	eng-US	tense		GB i is the weak happY vowel (Roach 2004: 241, 243: tense/lax contrast neutralised); US i is FLEECE (Hillenbrand 2003: beat), tense as McMahon 2020: 92 names it for GA
+u	tense	eng-US	tense		GB u is the weak vowel of throughout (Roach 2004: 241, 243); US u is GOOSE (Hillenbrand 2003: boot), tense as McMahon 2020: 92 names it for GA
+i	tense	eng-SC	tense		GB i is the weak happY vowel; SC i is FLEECE, tense as in SSE every vowel but KIT, DRESS and STRUT (McMahon 2020: 92)
+i	tense	eng-NZ	tense		GB i is the weak happY vowel, contrast neutralised in RP (Roach 2004: 241, 243); NZE has tense /i/ in happy (McMahon 2020: 108)

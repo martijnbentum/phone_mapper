@@ -369,6 +369,11 @@ Tense = free.
 
 - Long vowels and diphthongs are tense; short checked vowels are lax;
   ə, ɚ, ɨ and ʉ are left empty.
+- RP weak i and u (happY) are left empty: they stand where the tense/lax
+  contrast is neutralised.\
+  *Roach 2004: 241, 243*
+- Where i is a full vowel (FLEECE in eng-US and eng-SC, happY in eng-NZ)
+  it is tense; these are declared differences with eng-GB.
 - Tenseness is the language's classification of the vowel, not the
   symbol's.
 
@@ -420,7 +425,7 @@ Three-part vowel labels (convention 4).
    support the symbol; the relation itself rests on the descriptions.\
    *Mompean 2022: 246; McMahon 2020: 108*
 3. Tense = free: long vowels and diphthongs tense, short checked vowels
-   lax; ə, ɚ, ɨ and ʉ empty.\
+   lax; ə, ɚ, ɨ, ʉ and the weak vowels i u empty.\
    McMahon names /i u ɑ ɔ/ tense for SSBE and GA; the extension to ɜː
    and the diphthongs rests on Wikipedia's free/checked division. For
    SSE McMahon gives a different division (see eng-SC, Tense). A
