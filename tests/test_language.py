@@ -185,15 +185,19 @@ def test_dutch_dorsal_fricatives_are_covers():
 
 
 def test_dutch_native_vowels_tense_and_status():
-    lax, tense = set('ɪ ɛ ɑ ɔ ʏ'.split()), set('i y u eː øː aː oː ɛi œy ɑu'.split())
-    for ipa in lax | tense | {'ə'}:
+    lax, tense = set('ɪ ɛ ɑ ɔ ʏ'.split()), set('i y u eː øː aː oː'.split())
+    diphthongs = set('ɛi œy ɑu'.split())
+    for ipa in lax | tense | diphthongs | {'ə'}:
         assert NLD.phones[ipa].status == 'core'
     assert {i for i in lax if NLD.phones[i].features['tense'] == '-'} == lax
     assert {i for i in tense if NLD.phones[i].features['tense'] == '+'} == tense
+    # no source classifies these as tense or lax: left unspecified
     assert NLD.phones['ə'].features['tense'] == '0'  # reduced: neither set
-    for ipa in 'iː yː ɛː œː ɔː'.split():  # loans: tense because long
+    for ipa in diphthongs:
+        assert NLD.phones[ipa].features['tense'] == '0'
+    for ipa in 'iː yː ɛː œː ɔː'.split():  # loans, a separate set
         assert NLD.phones[ipa].status == 'marginal'
-        assert NLD.phones[ipa].features['tense'] == '+'
+        assert NLD.phones[ipa].features['tense'] == '0'
 
 
 def test_every_dutch_speech_phone_has_a_status():

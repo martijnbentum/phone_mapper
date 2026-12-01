@@ -8,7 +8,13 @@ relates the phone sets of different sources to each other.
   examples.
 - [References](references.md): full references; second-hand ones marked.
 - Languages:
+  - [Dutch](languages/nld.md)
+  - [English](languages/eng.md): five varieties (British, American,
+    Australian, New Zealand, Scottish)
+  - [French](languages/fra.md)
+  - [German](languages/deu.md)
   - [Italian](languages/ita.md)
+  - [Spanish](languages/spa.md)
 
 ## How decisions are documented
 

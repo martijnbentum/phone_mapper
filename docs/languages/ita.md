@@ -282,7 +282,7 @@ Origin of the transcriptions.
 
 ## Sources
 
-Full references: [references](../references.md#italian).
+Full references: [references](../references.md).
 
 Descriptions.
 
