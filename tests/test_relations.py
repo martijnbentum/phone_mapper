@@ -21,7 +21,9 @@ def test_german_maus_to_celex():
     r = DEU.normalise('t e ʔ aː t ɐ'.split(), 'webmaus', 'celex')
     assert r.phones == 't eː aː t ə r'.split() and r.unmapped == []
     assert DEU.normalise(['ʔ', 'ɪ', 'ç'], 'webmaus', 'celex').phones == \
-        ['ɪ', 'x']
+        ['ɪ', 'ç']
+    assert DEU.normalise(['b', 'aː', 'x'], 'webmaus', 'celex').phones == \
+        ['b', 'aː', 'ç']
     # affricate joins need a syllable: conditional, not applied in stage 1
     assert DEU.normalise(['p', 'f'], 'webmaus', 'celex').phones == ['p', 'f']
 
@@ -31,7 +33,7 @@ def test_conditional_relations_are_stored_not_applied():
         if r.kind == 'split']
     assert all(r.conditional for r in splits)
     assert any('Kuhchen' in r.exceptions for r in splits)
-    assert DEU.normalise(['x'], 'celex', 'webmaus').phones == ['x']
+    assert DEU.normalise(['ç'], 'celex', 'webmaus').phones == ['ç']
 
 
 def test_english_linking_r_default_and_symbols():

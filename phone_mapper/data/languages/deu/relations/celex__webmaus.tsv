@@ -2,8 +2,8 @@ from	to	kind	condition	exceptions	source	reason
 r	ʁ	split	in the onset		Wiese 2010: 55	the r phoneme as [ʁ] before a vowel (rasch, Ware)
 r	ɐ̯	split	after a vowel in the same syllable (rhyme)		Wiese 2010: 55, 108	vocalised, non-syllabic (der, wir, mehr)
 ə r	ɐ	split	in an unstressed -er syllable		Wiese 2010: 55, 107-108	syllabic vocalised r (Filter, aber)
-x	x	split	after a back vowel u ʊ o ɔ a (aː)	morpheme boundaries: Kuhchen has ç after u	Wiese 2010: 54	velar after non-front vowels (Buch, Bach)
-x	ç	split	elsewhere: after front vowels and consonants, word-initially in loans	morpheme boundaries (Kuhchen)	Wiese 2010: 54; Bale & Reiss 2018: §25.2 (elsewhere)	palatal (ich, durch, China)
+ç	x	split	after a non-front vowel u ʊ o ɔ a aː	morpheme boundaries: Kuhchen has ç after u	Wiese 2010: 54	the allophone [x] after non-front vowels (Buch, Bach)
+ç	ç	split	elsewhere: after front vowels and consonants, word-initially in loans	morpheme boundaries (Kuhchen)	Wiese 2010: 54	palatal (ich, durch, China)
 iː	i	split	in an unstressed syllable		design_0.2.md item 8	MAUS writes the unstressed tense vowel short (Idee)
 eː	e	split	in an unstressed syllable		design_0.2.md item 8	idem
 oː	o	split	in an unstressed syllable		design_0.2.md item 8	idem

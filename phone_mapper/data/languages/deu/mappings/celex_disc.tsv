@@ -17,7 +17,7 @@ z	z	exact
 S	ʃ	exact			
 Z	ʒ	exact			
 j	j	exact			
-x	x	exact		x, ç	CELEX writes x for ach and ich sounds (guide: x, ç); mapped to velar x (no cover); ç is not recoverable from the label alone (Kuchen – Kuhchen)
+x	ç	exact		x, ç	CELEX writes x for the ach and ich sounds (guide: x, ç); mapped to ç, the phoneme of which [x] is the allophone after non-front vowels (Wiese 2010: 54-55, 63); [x] comes back by relation, which fails at morpheme boundaries (Kuchen – Kuhchen)
 h	h	exact			
 w	w	exact			
 +	p͡f	exact		pf	affricates carry a tie bar (Pferd)

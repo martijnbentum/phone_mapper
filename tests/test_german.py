@@ -13,11 +13,18 @@ def test_german_phones_are_the_01_inventory():
     assert set(DEU.phones) == set(ipa_inventory['deu'])
 
 
-def test_german_celex_tables_match_01():
-    assert DEU.celex_disc.table() == disc_to_ipa['deu']
-    assert DEU.celex_disc.inverse() == ipa_to_disc['deu']
-    assert DEU.celex_clx.table() == celex_to_ipa['deu']
-    assert DEU.celex_clx.inverse() == ipa_to_celex['deu']
+def changed(ipa):
+    '''0.2 change: CELEX x is the phoneme /ç/ (Wiese 2010: 63).'''
+    return 'ç' if ipa == 'x' else ipa
+
+
+def test_german_celex_tables_match_01_apart_from_x():
+    for alphabet, table, inverse in (
+            (DEU.celex_disc, disc_to_ipa['deu'], ipa_to_disc['deu']),
+            (DEU.celex_clx, celex_to_ipa['deu'], ipa_to_celex['deu'])):
+        assert alphabet.table() == {k: changed(v) for k, v in table.items()}
+        assert alphabet.inverse() == {changed(k): v
+            for k, v in inverse.items()}
     # loan diphthongs are variants; the inverse gives the native label
     assert DEU.celex_disc.to_ipa('2') == 'aɪ'
     assert DEU.celex_disc.from_ipa('aɪ') == 'W'
@@ -40,14 +47,15 @@ def test_german_webmaus_ipa_reads_bas_ipa_output():
     assert 'ɐ̯' not in ipa.inverse()  # BAS output has no non-syllabic r
 
 
-def test_german_r_is_a_cover_and_x_is_velar():
+def test_german_r_is_a_cover_and_celex_x_is_c():
     r, x, c = DEU.phones['r'], DEU.phones['x'], DEU.phones['ç']
     for name in ('coronal', 'dorsal', 'back'):
         assert r.features[name] == '0'
     assert r.features.matches(DEU.phones['ʀ'].features)
     assert (x.features['back'], c.features['front']) == ('+', '+')
     assert not x.features.matches(c.features)
-    assert DEU.celex_disc.to_ipa('x') == 'x'
+    assert DEU.celex_disc.to_ipa('x') == 'ç'
+    assert DEU.celex_disc.from_ipa('ç') == 'x'
     assert DEU.webmaus_sampa.to_ipa('C') == 'ç'
 
 

@@ -62,8 +62,11 @@ has the features of ʀ.
   trill, approximant) are sonorants; the fricative is one variant.\
   *Duden 2023: 13, 24; Wiese 2010: 45*
 
-ç and x: allophones of one phoneme.
+ç and x: allophones of one phoneme, /ç/.
 Both are core phones, each with its own features (no cover).
+
+- [ç] and [x] are variants of one phoneme, written /ç/.\
+  *Wiese 2010: 54-55, 63*
 
 - [x] occurs only after non-front vowels (u ʊ o ɔ a): Buch [buːx].\
   *Wiese 2010: 54*
@@ -87,9 +90,9 @@ Short tense vowels: [i e y ø u o] in unstressed syllables.
 - Wiese transcribes unstressed vowels short, with tense quality (Idee
   [ʔiˈdeː], Zoologe [tsooˈloːɡə]).\
   *Wiese 2010: 83-84*
-- The pronouncing dictionary codifies them short and tense (Theater
-  [teˈʔaːtɐ]).\
-  *Duden 2023*
+- The pronouncing dictionary lists them short and tense in its symbol
+  table (Methan, vital).\
+  *Duden 2023: 13*
 - Tense vowels shorten when unstressed; lax vowels reduce in quality
   without shortening.\
   *Mooshammer & Geng 2008*
@@ -99,9 +102,10 @@ Short tense vowels: [i e y ø u o] in unstressed syllables.
 - ɛː is a long version of the same vowel as ɛ; some speakers merge it
   with eː.\
   *Wiese 2010: 48*
-- ɛː merges with eː in the north and east and stays distinct in the west
-  and south.\
-  *Duden 2023*
+- ɛː merges with eː generally in northern and eastern Germany and in
+  eastern Austria, and partly in Hesse, the Rhine-Main area, southern
+  Germany and western Austria (Käse, Dänen = dehnen).\
+  *Duden 2023: 67*
 
 ### Marginal (literature)
 
@@ -152,7 +156,7 @@ English-loan vowels that German replaces (literature).
   *Wiese 2010: 110*
 - ʌ is almost always Germanised to [a] (Truck); ɜː is replaced by [œ] or
   [œː] (surfen); ɑː by [aː] (Task Force).\
-  *Duden 2023: 80-81*
+  *Duden 2023: 79-81*
 - əʊ (a BAS label) is written as an o-type diphthong or the monophthong
   [oː] (Show).\
   *Duden 2023: 80-81*
@@ -169,7 +173,7 @@ Labels of the generic BAS set.
 - œː ɒ ʎ: no German description lists them.
 - ẽ õː: no German description lists them, and Common Voice German never
   has them. The pronouncing dictionary's nasal set is ɑ̃ ɛ̃ ɔ̃ œ̃.\
-  *Duden 2023; Wiese 2010: 53*
+  *Duden 2023: 13; Wiese 2010: 53*
 
 ### Tense
 
@@ -189,7 +193,7 @@ German uses a tense/lax distinction; the `tense` column follows Wiese.
 - a and aː: no value. They differ only in duration.\
   *Kroos et al. 1997: 18; Wiese 2010: 37-38*
 - ɛː: no value; the sources point both ways (open 1).
-- ə ɐ ɐ̯: no value (convention 2).
+- ə ɐ ɐ̯: no value; no description classifies the reduced vowels.
 - Loan and nasal vowels: no value; no description classifies them.
 
 ## Affricates
@@ -201,7 +205,7 @@ How the literature treats them.
   *Wiese 2010: 51-52; Prinz & Wiese 1991 (second-hand)*
 - Affricates form no class of their own: a stop and a fricative at about
   the same place, in the same syllable.\
-  *Duden 2023: 30*
+  *Duden 2023: 29*
 - Corpus-based studies of German since the 1950s use a two-segment
   definition.\
   *Lameli 2022*
@@ -220,9 +224,9 @@ Counts (derived: Common Voice German, 277,568 clips, KAN-MAU tier).
 - `t S` for words spelled with tsch (Deutschland): 5,093 tokens.
 - `tS` only word-initially (Tschechien): 56 tokens.
 - Words spelled with pf: always `p f` (9,026 tokens); `pf` never occurs.
-- No description treats the z and tz words as different sounds; the
-  pronouncing dictionary writes [ts] for both (Katze, jetzt).\
-  *Duden 2023: 30*
+- No description treats the z and tz words as different sounds.
+- The pronouncing dictionary writes the affricate as [ts].\
+  *Duden 2023: 29*
 
 The aligned MAU tier (derived: Common Voice German).
 
@@ -230,7 +234,7 @@ The aligned MAU tier (derived: Common Voice German).
   alone 4,945 times, mostly word-initially (Pferd) and after `m`
   (Kampf). After vowels `p f` stays (Kopf).
 
-Consequence (convention 3).
+Consequence (convention 1).
 
 - Each source keeps its own cut. Relations connect the two (see
   Relations); they do not decide unit or sequence.
@@ -244,7 +248,7 @@ Symbols differ by source.
   *CELEX German guide: 28*
 - Pronouncing dictionary and German Wiktionary: ɑ̃ ɛ̃ ɔ̃ œ̃, with and
   without length.\
-  *Duden 2023*
+  *Duden 2023: 13*
 
 Correspondences (derived: compared word by word).
 
@@ -262,7 +266,7 @@ The adapted forms are standard (literature).
 - Vowel + [ŋ] in central and northern Germany (Ballon), vowel + [n] for
   words in -on in Austria and the south (Beton), the vowel without
   nasality in the south for words such as Chance.\
-  *Duden 2023*
+  *Duden 2023: 68*
 - All variants are standard German; [bɔŋ] for Bon is the inconspicuous
   choice.\
   *Hiller 2012*
@@ -288,14 +292,15 @@ r (literature).
 
 ç (literature).
 
-- `ç` -> `x`: allophones of one phoneme; the CELEX x covers both.\
-  *Wiese 2010: 54; CELEX German guide: 27*
+- `x` -> `ç`: [x] is the allophone of /ç/ after non-front vowels; CELEX
+  writes one label for both and it maps to `ç`.\
+  *Wiese 2010: 54-55, 63; CELEX German guide: 27*
 
 Short unstressed tense vowels (derived).
 
 - `i e o u y ø` -> `iː eː oː uː yː øː`: CELEX writes the phoneme,
   WebMAUS the unstressed pronunciation (Idee, Poesie, Zylinder).\
-  *Wiese 2010: 83-84; Duden 2023; Mooshammer & Geng 2008*
+  *Wiese 2010: 83-84; Duden 2023: 13; Mooshammer & Geng 2008*
 
 ʔ (literature).
 
@@ -323,7 +328,7 @@ Affricates.
 - `p f`, `t s`, `t ʃ` -> `p͡f`, `t͡s`, `t͡ʃ` within a syllable. Across a
   word or morpheme boundary (hat sie) `t s` is no affricate, so the
   relation needs syllable information.\
-  *Duden 2023: 30*
+  *Duden 2023: 29*
 
 ### CELEX to WebMAUS (unconditional)
 
@@ -343,7 +348,7 @@ conditioned case is stated, the other is the elsewhere case.\
   *Wiese 2010: 55, 108*
 - `ə r` -> `ɐ` in an unstressed -er syllable.\
   *Wiese 2010: 55, 107-108*
-- `x` -> `x` after the non-front vowels; `x` -> `ç` elsewhere.\
+- `ç` -> `x` after the non-front vowels; `ç` -> `ç` elsewhere.\
   *Wiese 2010: 54*
 - The x rule fails at morpheme boundaries: Kuchen [kuːxən] – Kuhchen
   [kuːçən]. Kuhchen is listed as an exception.
@@ -415,22 +420,11 @@ From German Wiktionary.
 
 ### Conventions (no support in the literature yet)
 
-1. CELEX `x` maps to the velar `x`, not to a cover.\
-   CELEX x stands for x and ç (guide); WebMAUS writes the two apart and
-   keeps its own `x`. A cover would blur the WebMAUS `x`. The palatal
-   cannot be recovered from the CELEX label alone (Kuchen – Kuhchen).
-   A description that writes the phoneme as /x/ would make this a
-   literature decision.\
-   *CELEX German guide: 27; Wiese 2010: 54*
-2. ə ɐ ɐ̯ have no tense value.\
-   They are reduced vowels, treated as schwa in the other languages. No
-   German source assigns them a tense value; a source that classifies
-   the reduced vowels would decide it.
-3. Affricates: each source keeps its own cut.\
+1. Affricates: each source keeps its own cut.\
    CELEX and the one-label WebMAUS forms give one phone (`p͡f`), the
    two-label forms two phones (`p f`). The literature leaves unit or
    sequence open (see Affricates); a decisive analysis would settle it.
-4. The CELEX English-loan diphthongs `aI aU` (DISC `2 6`) are variants
+2. The CELEX English-loan diphthongs `aI aU` (DISC `2 6`) are variants
    of the native `aɪ aʊ`.\
    They rest on the shared IPA once the native diphthongs are written
    as Wiese and WebMAUS write them. A description that equates the loan
@@ -442,7 +436,7 @@ From German Wiktionary.
 1. Tense of ɛː.\
    Wiese describes it as a long ɛ (lax); the regional merger with eː
    points to tense.\
-   *Wiese 2010: 48; Duden 2023*
+   *Wiese 2010: 48; Duden 2023: 67*
 2. The conditional relations: the r, x/ç and tense-vowel splits, and the
    affricate joins within a syllable.
 3. Status of the CELEX loan vowels ɔɪ and ɑ: undescribed until a German
@@ -469,13 +463,16 @@ Symbols written differently from the guide.
 - The native diphthongs (guide: ai au ɔy) are written `aɪ aʊ ɔʏ`, as
   Wiese and WebMAUS write them (literature).\
   *Wiese 2010: 39, 48, 110*
-- `r` (guide: ʀ, r) is the cover `r`; `x` (guide: x, ç) is `x`
-  (convention 1).
+- `r` (guide: ʀ, r) is the cover `r`.
+- `x` (guide: x, ç) is `ç`, the phoneme (literature). A cover is not
+  used: it would blur WebMAUS's own `x`, which WebMAUS writes apart from
+  `ç`.\
+  *Wiese 2010: 63; CELEX German guide: 27*
 
 Loan symbols.
 
 - The loan diphthongs `aI aU` (DISC `2 6`) are variants of the native
-  ones (convention 4).
+  ones (convention 2).
 - About 50 word forms carry the English-loan vowels æ ɑ ɑː ɔː ɜː ʌ eɪ
   ɔɪ.
 - The nasal vowels keep the guide's IPA (Détente, Affront, Bassin,

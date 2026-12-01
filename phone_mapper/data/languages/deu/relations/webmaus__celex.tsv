@@ -3,7 +3,7 @@ from	to	kind	condition	exceptions	source	reason
 ʀ	r	merge			Wiese 2010: 32, 45; Duden 2023	uvular trill, a free variant of /r/; CELEX r
 ɐ̯	r	merge			Wiese 2010: 108	vocalised r after a vowel (der, wir); CELEX writes r
 ɐ	ə r	sequence			Wiese 2010: 55, 107-108	syllabic vocalised r (-er: Filter, aber); CELEX writes @r
-ç	x	merge			design_0.2.md item 8; Wiese 2010: 54	ç and x are allophones of one phoneme; CELEX x covers both
+x	ç	merge			Wiese 2010: 54-55, 63	[x] is the allophone of /ç/ after non-front vowels; CELEX writes one label for both, mapped to ç
 i	iː	merge			design_0.2.md item 8; Duden 2023; Wiese 2010: 83-84	unstressed short tense vowel; CELEX writes the long phoneme (Idee)
 e	eː	merge			design_0.2.md item 8	unstressed short tense vowel; CELEX long (Poesie)
 o	oː	merge			design_0.2.md item 8	unstressed short tense vowel; CELEX long (Poesie)
