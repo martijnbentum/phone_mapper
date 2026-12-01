@@ -344,8 +344,9 @@ Affricates.
 ### CELEX to WebMAUS (conditional, open 1)
 
 Splits: one CELEX phone, several WebMAUS phones by context.
-Stored with the condition written out; not applied yet. Only the
-conditioned case is stated, the other is the elsewhere case.\
+Stored with the condition written out; not applied yet. The
+elsewhere case is either left implicit or stated as its own row
+(`ç` -> `ç` elsewhere).\
 *Bale & Reiss 2018: 201-204*
 
 - `r` -> `ʁ` in the onset; `r` -> `ɐ̯` after a vowel in the same
@@ -372,6 +373,8 @@ Not mapped (reported).
 
 - The English-loan vowels æ ɑ ɑː ɔː ɜː ʌ ɔɪ.
 - The CELEX nasal vowels æ̃ æ̃ː ɑ̃ː ɒ̃ː œ̃ː.
+- CELEX `r`: it has only conditional splits, so stage 1 leaves it
+  unmapped.
 
 ## Examples
 

@@ -256,7 +256,6 @@ Each source's symbol is a phone of its own (convention 1).
   `symbol`.
 - DRESS: CELEX ɛ, Roach and WebMAUS e (eng-GB).
 - FLEECE: WebMAUS iː, GA i (eng-US).
-- TRAP: WebMAUS æ, Bauer et al. ɛ (eng-NZ).
 
 A WebMAUS model's symbols for a variety's vowels (the WebMAUS symbol
 rule).
@@ -364,7 +363,7 @@ The final vowel of happy.
 - New Zealanders perceive happY and FLEECE as one phoneme.\
   *Bauer et al. 2007: 101*
 
-### Tense (the WebMAUS symbol rule)
+### Tense (convention 3)
 
 Tense = free.
 
@@ -670,7 +669,7 @@ x: limited distribution.
 
 - Outside SSE and Scots, /x/ is absent.\
   *McMahon 2020: 102*
-- ARPAbet `X` and WebMAUS `x` write it.
+- ARPAbet `X` writes it; the WebMAUS us map has no label for it.
 
 ### Phones: undescribed
 
@@ -762,7 +761,8 @@ From documented sources.
 
 ### Conventions and open points
 
-Conventions: shared conventions 1 and 3 apply; the WebMAUS symbol rule applies.
+Conventions: shared conventions 1 and 3 apply.
+The WebMAUS symbol rule applies (see All varieties: vowels).
 
 Open.
 
@@ -870,13 +870,16 @@ Other labels.
   *Cox & Palethorpe 2007: 342-345*
 - Transcriptions: Common Voice AU-model canonical tier. No Australian
   pronouncing dictionary was available to check them.
-- ɾ ʔ l̩ m̩ ʊə: Cox & Palethorpe's own transcriptions (butter, bottle,
-  bottom, button; pure, sure).\
-  *Cox & Palethorpe 2007: 343, 345*
+- ɾ ʔ l̩ m̩: Cox & Palethorpe's own transcriptions (butter, bottle,
+  bottom, button).\
+  *Cox & Palethorpe 2007: 343*
+- ʊə: poor, the vowel as in Cox & Palethorpe's pure and sure.\
+  *Cox & Palethorpe 2007: 345*
 
 ### Conventions and open points
 
-Conventions: shared conventions 1, 3 and 4 apply; the WebMAUS symbol rule applies.
+Conventions: shared conventions 1, 3 and 4 apply.
+The WebMAUS symbol rule applies (see All varieties: vowels).
 
 Open.
 
@@ -987,7 +990,8 @@ Allophones.
 
 ### Conventions and open points
 
-Conventions: shared conventions 1, 3 and 4 apply; the WebMAUS symbol rule applies.
+Conventions: shared conventions 1, 3 and 4 apply.
+The WebMAUS symbol rule applies (see All varieties: vowels).
 
 Open.
 
@@ -1052,9 +1056,13 @@ Scottish Vowel Length Rule.
 
 WebMAUS's RP-style symbols for SSE vowels (the WebMAUS symbol rule).
 
-- æ ɑː ɒ ɔː ʊ uː eɪ aɪ əʊ aʊ ɔɪ: the canonical tier writes SSE vowels with
+- e æ ɑː ɒ ɔː ʊ uː eɪ aɪ əʊ aʊ ɔɪ: the canonical tier writes SSE vowels with
   RP-style symbols; core, the SSE counterpart in the note.
 - The Scottish labels `a o O E i` occur in the realised tier only
+  (derived).
+- One symbol, two vowels: `e` is the description's symbol for FACE and
+  the model's RP-style symbol for DRESS (treasure). The phone is FACE:
+  core and tense; DRESS words written `e` carry the DRESS vowel ɛ
   (derived).
 
 ### Phones: marginal
@@ -1085,7 +1093,7 @@ Other labels.
 Lax and tense (literature).
 
 - Only KIT, DRESS and STRUT (ɪ ɛ ʌ) are lax: the three vowels that never
-  lengthen. All other vowels are tense: the Scottish Vowel Length Rule
+  lengthen. All other full vowels are tense: the Scottish Vowel Length Rule
   lengthens them.\
   *McMahon 2020: 92*
 - Declared differences with eng-GB: e tense (FACE), ʊ tense (FOOT =
@@ -1112,7 +1120,9 @@ Conventions (no support in the literature yet).
    a literature decision.\
    *McMahon 2020: 88-89, 103*
 
-Shared conventions 1 and 3 apply; the WebMAUS symbol rule applies.
+Shared convention 1 applies. Tense follows McMahon (see Tense), not
+convention 3. The WebMAUS symbol rule applies (see All varieties:
+vowels).
 
 Open.
 

@@ -38,8 +38,8 @@ Vowel /aː/: open front-central.
   *Gussenhoven 1992: 47*
 - Booij's feature chart specifies /a/ as back.\
   *Booij 1995: 20*
-- phone_mapper keeps the library's open front-central `aː`, after the
-  pronunciation described above (literature); every source writes it
+- phone_mapper keeps the library's open front `aː` (literature: open,
+  not back, as described above); every source writes it
   with a (U+0061), not ɑ (U+0251). No feature is adapted.
 
 Vowel /ʏ/: front, rounded.
@@ -168,8 +168,8 @@ d͡ʒ: loans only.
   (beamen); bracketed in the chart because it is predictable.\
   *Gussenhoven 1992: 46*
 - Booij lists no glottal stop.
-- No Dutch alphabet writes `ʔ` in the corpora checked (CELEX, CGN,
-  Common Voice).
+- WebMAUS has a label for it (`?`), but it never occurs in the Dutch
+  corpora checked (CELEX, CGN, Common Voice) (derived).
 
 ### Undescribed
 

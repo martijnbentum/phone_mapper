@@ -28,7 +28,7 @@ features, not from the status.
 
 Every decision states its basis: literature, derived or convention
 ([overview](README.md#how-decisions-are-documented)). Each language page
-ends with its conventions and open points.
+has a section with its conventions and open points.
 
 ## Examples
 

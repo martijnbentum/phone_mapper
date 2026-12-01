@@ -7,6 +7,7 @@ The library is built from parts (see `phone_mapper/library.py`):
 | `consonants.tsv` | ipa, place, manner, voicing, note |
 | `vowels.tsv` | ipa, height, backness, rounding, note |
 | `diacritics.tsv` | mark, name, applies_to, descriptor, value, note |
+| `exceptions.tsv` | ipa, base, descriptor, value, note (symbols not built from parts, e.g. linking r `ʳ`) |
 | `non_speech.tsv` | ipa, note |
 
 Long, nasal and other modified phones and diphthongs are not listed: they

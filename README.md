@@ -16,6 +16,28 @@ Requires Python 3.12+. No runtime dependencies.
 
 ## Usage
 
+Version 0.2 organises everything per language: phones with statuses,
+one alphabet per source, example words, and relations between sources.
+The design and every language are documented in [`docs/`](docs/README.md).
+
+```python
+from phone_mapper import language, report
+
+nld = language('nld')                        # nld deu eng-GB eng-US eng-AU
+                                             # eng-NZ eng-SC fra ita spa
+nld.celex_disc.to_ipa('K')                   # 'ɛi'
+nld.example('ɦ')                             # Example('had', '[ɦ] ɑ t')
+nld.example('ɦ').in_alphabet('webmaus_sampa')  # 'h A t'
+
+deu = language('deu')
+deu.normalise(['ʁ', 'aː', 't'], 'webmaus', 'celex').phones  # ['r', 'aː', 't']
+report('nld')                                # statuses, examples, mappings
+```
+
+### Compatibility layer (0.1)
+
+The 0.1 module-level tables are kept unchanged for existing callers.
+
 ```python
 from phone_mapper import Mapper
 
@@ -41,9 +63,9 @@ from phone_mapper import arpabet, baldey, cgn, coolest, diphone
 arpabet.arpabet_to_disc['AA']   # '#' (English CELEX DISC)
 arpabet.disc_to_arpabet_nearest['7']  # 'IH' (peer, CMUdict P IH1 R)
 arpabet.arpabet_to_example_words['IY']  # 'b(ea)t'
-cgn.cgn_to_ipa['A~']            # 'ɑ̃ː'
+cgn.cgn_to_ipa['A~']            # 'ɑ̃ː' (0.1; 0.2 cgn_sampa: 'ɑ̃')
 baldey.baldey_to_disc['A+']     # 'M'
-coolest.coolest_to_ipa['i']     # 'iː'
+coolest.coolest_to_ipa['i']     # 'i'
 diphone.to_ipa['sh']            # 'ʃ'
 ```
 
@@ -97,7 +119,7 @@ Per-language CELEX tables and phone inventories, keyed by ISO 639-3 code
 from phone_mapper import celex_disc, inventory
 
 celex_disc.disc_to_ipa['nld']['w']     # 'ʋ'
-celex_disc.celex_to_ipa['nld']['Q:']   # 'ɔː' (zone)
+celex_disc.celex_to_ipa['nld']['O:']   # 'ɔː' (zone)
 celex_disc.disc_to_ipa['nld']['}']     # 'ʏ' (put)
 inventory.ipa_inventory['nld']['œy']   # 'diphthong'
 inventory.ipa_sources['nld']['œy']     # tables that produce the label
@@ -146,8 +168,10 @@ encodes every phoneme as a single character. DISC is shared by the
 Dutch, English, and German CELEX lexicons, so it lives at the top
 level, not in a language folder.
 
-All mappings live in JSON files under `phone_mapper/data/`, one mapping
-per file. A bidirectional file named `x_to_y.json` stores exactly two
+The 0.2 data is TSV, per language under `phone_mapper/data/languages/`
+and for the phone library under `phone_mapper/data/library/` (see
+[`docs/design.md`](docs/design.md)). The 0.1 mappings below live in JSON
+files under `phone_mapper/data/`, one mapping per file. A bidirectional file named `x_to_y.json` stores exactly two
 dicts under the keys `x_to_y` and `y_to_x` (for example `disc_to_ipa.json`
 holds `disc_to_ipa` and `ipa_to_disc`); the loader derives the key names
 from the filename.
@@ -156,7 +180,7 @@ Files directly in `data/` are the general mappings loaded by the
 `Mapper`. `data/example_words/<iso>.json` holds the example words of one
 language (ISO 639-3 code: `nld`, `eng`, `deu`, `fra`); the `Mapper` loads them
 as `ipa_to_example_words[iso]`, and adding a language means adding a file
-and its code to `mapper.example_word_languages`. Each remaining subfolder
+and its code to `phone_mapper.mapper.example_word_languages`. Each remaining subfolder
 (`data/arpabet/`, `data/cgn/`, `data/baldey/`, `data/coolest/`,
 `data/maus/`, `data/celex/` for `celex_disc`, `data/lexique/`,
 `data/inventory/`) belongs to

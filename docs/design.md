@@ -178,7 +178,7 @@ Laryngeals `h ɦ ʔ`: consonantal -, sonorant -.
   *Chomsky & Halle 1968: 302*
 - `h ɦ` have spread glottis +, `ʔ` constricted glottis +.
 
-Palatal consonants `ɲ ç ʎ c j`: dorsal, not coronal.
+Palatal consonants `ɲ ç ʎ j`: dorsal, not coronal.
 
 - Consonants made with the body of the tongue are noncoronal.\
   *Chomsky & Halle 1968: 304-305*
@@ -422,8 +422,8 @@ A condition is the context in which a relation applies.
 - An empty condition: the relation always applies.
 - A condition is written out as text; exceptions are listed in their
   own column (German Kuchen – Kuhchen for `x`/`ç`).
-- Only the conditioned case is stated; the other variant is the
-  elsewhere case.\
+- The elsewhere case is left implicit or stated as its own row (German
+  `ç` -> `ç` elsewhere).\
   *Bale & Reiss 2018: 201-204*
 - Conditions need not be natural classes, and a relation may need
   exceptions: the formal model is a guide, the data are messy.

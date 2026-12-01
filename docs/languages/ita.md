@@ -182,6 +182,7 @@ Phones PhonItalia does not write.
 Not mapped (reported).
 
 - ə ʒ ð θ øː yː.
+- The labels without a status yet: ai ei ɛi oi ɔi io ue oɛ (open 1).
 
 ### Conditional (open 3)
 
@@ -234,9 +235,9 @@ Long consonants.
 2. Glide + vowel labels (`ja`, `wO` …) as variants of their vowel,
    provisional.\
    Rogers & d'Arcangeli transcribe uomo /ˈwɔmo/ with a separate /w/,
-   which supports a sequence of two phones (j + a). A sequence needs a
-   mapping from one label to two phones; the library does not have one
-   yet.\
+   which supports a sequence of two phones (j + a). The mapping kind
+   `sequence` (one label, two phones; used for Dutch vowel + glide labels)
+   would implement it; the choice is open with open 1.\
    *Rogers & d'Arcangeli 2004: 118*
 
 ### Open

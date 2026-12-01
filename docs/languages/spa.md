@@ -280,8 +280,9 @@ h ã ẽ õ ɛ: from the literature.
 2. Tap ɾ and trill r have the same features: the library has no
    tap/trill feature yet.
 3. Status of the BAS diphthong labels (aɪ aʊ eɪ eʊ ɔɪ): undescribed as
-   single phones; Spanish falling diphthongs are vowel + glide, which
-   needs a mapping from one label to two phones.\
+   single phones; Spanish falling diphthongs are vowel + glide. The
+   mapping kind `sequence` (one label, two phones) could map them; the
+   status decision is open.\
    *Martínez-Celdrán et al. 2003: 256*
 4. WebMAUS `T` and `L` for seseo and yeísmo speakers: no repair yet.
 5. Relations between ESPADA and WebMAUS: not built (for example seseo
