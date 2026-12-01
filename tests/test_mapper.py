@@ -172,7 +172,7 @@ def test_maus_normalised_notation():
 
 
 def test_maus_dutch_matches_bas_except_reviewed_corrections():
-    # Dutch follows the Dutch legacy notation (2026-11 review)
+    # Dutch follows the Dutch legacy notation
     corrected = {'w': 'ʋ', 'ui': 'œy', 'EI': 'ɛi'}
     bas = maus.bas_maus_sampa_to_ipa['nld']
     for symbol, ipa in maus.maus_sampa_to_ipa['nld'].items():

@@ -20,7 +20,7 @@ deserves a look, at three levels:
     print(r)                # readable overview
 
 No threshold for "many differences": counts are information only
-(decided with Dutch and German in; working notes, parking item 13).
+(docs/design.md, Report).
 '''
 from collections import Counter
 from dataclasses import dataclass

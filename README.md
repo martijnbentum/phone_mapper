@@ -91,7 +91,7 @@ reviewed corrections (`w` -> `ʋ`, `ui` -> `œy`, `EI` -> `ɛi`); the CGN
 WebMAUS store still has `w`, which `inventory.ipa_aliases['nld']` maps.
 
 Per-language CELEX tables and phone inventories, keyed by ISO 639-3 code
-(Dutch so far; English and German follow):
+(see `docs/` for the languages):
 
 ```python
 from phone_mapper import celex_disc, inventory
@@ -124,7 +124,7 @@ languages have snapshot tests (`tests/snapshots/<iso>.json`); a deliberate
 change updates the snapshot in the same commit. The shared `disc_to_ipa`,
 `celex_to_ipa` and `sampa_to_ipa` tables are kept unchanged for now and
 will be replaced by the per-language tables
-(working notes).
+(`docs/design.md`, Compatibility layer).
 
 Module-level helpers:
 

@@ -51,7 +51,7 @@ ALLOWED = {
 APPLIES_TO = ('consonant', 'vowel', 'any')
 TIE_BAR = '͡'
 # letters that are a base plus a mark but have no Unicode decomposition:
-# read as their parts (design_0.2.md: ɚ is ə + rhotacized ˞)
+# read as their parts (ɚ is ə + rhotacized ˞)
 COMPOSED = {'ɚ': 'ə˞', 'ɝ': 'ɜ˞'}
 PALATAL = {'dorsal': '+', 'high': '+', 'low': '-', 'front': '+', 'back': '-'}
 
@@ -103,7 +103,7 @@ class IPALibrary:
 
     @classmethod
     def load(cls, directory=DIRECTORY):
-        '''Return the library read from its four TSV files.'''
+        '''Return the library read from its five TSV files.'''
         directory = Path(directory)
         consonants = _rows_by(directory / 'consonants.tsv', 'ipa',
             CONSONANT_DESCRIPTORS)

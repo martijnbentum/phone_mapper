@@ -1,8 +1,8 @@
 '''Phoneme set of the Baldey dataset's textgrids.
 
 Idiosyncratic to that dataset (a restricted CGN-based set), not a
-general transcription standard. See working notes
-for the alias entries.
+general transcription standard. Some IPA symbols have two dataset
+symbols (aliases); the inverse table keeps one of them.
 '''
 from .mapper import _load_mapping_pair
 

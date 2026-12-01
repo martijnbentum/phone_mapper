@@ -42,10 +42,10 @@ tts	t͡sː	exact		tːs	affricates carry a tie bar
 ddZ	d͡ʒː	exact		dːʒ	affricates carry a tie bar
 ddz	d͡zː	exact		dːz	affricates carry a tie bar
 y:	yː	exact			
-wO	ɔ	variant	O	wɔ	provisional: BAS glide + vowel label (not used in Common Voice Italian); representation pending (Italian 1, Krämer 2009 ch. 5)
-wi	i	variant	i	wi	provisional: BAS glide + vowel label (not used in Common Voice Italian); representation pending (Italian 1, Krämer 2009 ch. 5)
-we	e	variant	e	we	provisional: BAS glide + vowel label (not used in Common Voice Italian); representation pending (Italian 1, Krämer 2009 ch. 5)
-wa	a	variant	a	wa	provisional: BAS glide + vowel label (not used in Common Voice Italian); representation pending (Italian 1, Krämer 2009 ch. 5)
+wO	ɔ	variant	O	wɔ	provisional: BAS glide + vowel label (not used in Common Voice Italian); provisional (convention 2 in docs/languages/ita.md)
+wi	i	variant	i	wi	provisional: BAS glide + vowel label (not used in Common Voice Italian); provisional (convention 2 in docs/languages/ita.md)
+we	e	variant	e	we	provisional: BAS glide + vowel label (not used in Common Voice Italian); provisional (convention 2 in docs/languages/ita.md)
+wa	a	variant	a	wa	provisional: BAS glide + vowel label (not used in Common Voice Italian); provisional (convention 2 in docs/languages/ita.md)
 vv	vː	exact			
 ue	ue	exact			
 tt	tː	exact			
@@ -63,10 +63,10 @@ mm	mː	exact
 LL	ʎː	exact			
 ll	lː	exact			
 kk	kː	exact			
-ju	u	variant	u	ju	provisional: BAS glide + vowel label (not used in Common Voice Italian); representation pending (Italian 1, Krämer 2009 ch. 5)
-jo	o	variant	o	jo	provisional: BAS glide + vowel label (not used in Common Voice Italian); representation pending (Italian 1, Krämer 2009 ch. 5)
+ju	u	variant	u	ju	provisional: BAS glide + vowel label (not used in Common Voice Italian); provisional (convention 2 in docs/languages/ita.md)
+jo	o	variant	o	jo	provisional: BAS glide + vowel label (not used in Common Voice Italian); provisional (convention 2 in docs/languages/ita.md)
 JJ	ɲː	exact			
-ja	a	variant	a	ja	provisional: BAS glide + vowel label (not used in Common Voice Italian); representation pending (Italian 1, Krämer 2009 ch. 5)
+ja	a	variant	a	ja	provisional: BAS glide + vowel label (not used in Common Voice Italian); provisional (convention 2 in docs/languages/ita.md)
 io	io	exact			
 gg	ɡː	exact			
 ff	fː	exact			

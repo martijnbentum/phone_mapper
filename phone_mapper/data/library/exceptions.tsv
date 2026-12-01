@@ -1,2 +1,2 @@
 ipa	base	descriptor	value	note
-ʳ	ɹ	optional	yes	possible linking r (pronounced only before a vowel); modifier letter small r U+02B3, a pronouncing-dictionary convention (Cambridge EPD), not an IPA segment symbol; its meaning is a relation (ɹ before a vowel-initial word, nothing elsewhere; working notes item 8); features as ɹ
+ʳ	ɹ	optional	yes	possible linking r (pronounced only before a vowel); modifier letter small r U+02B3, a pronouncing-dictionary convention (Cambridge EPD), not an IPA segment symbol; its meaning is a relation (ɹ before a vowel-initial word, nothing elsewhere; convention 2 in docs/languages/eng.md); features as ɹ

@@ -64,4 +64,4 @@ b	b	exact
 ?	ʔ	exact			
 >	(...)	variant	<p:>		trailing silence
 <	(...)	variant	<p:>		initial silence
-@`	ɚ	exact			added (not in BAS): unstressed r-coloured schwa; written by the CV TextGrid stress fix for eng-US clips, where MAUS uses 3` for both stressed and unstressed (CMUdict ER0): over, never, other
+@`	ɚ	exact			added (not in BAS): unstressed r-coloured schwa; written by the Common Voice post-processing for eng-US clips, where MAUS uses 3` for both stressed and unstressed (CMUdict ER0): over, never, other

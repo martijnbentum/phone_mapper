@@ -6,4 +6,4 @@ uː	u	symbol			examples (boot)	GA /u/; ARPAbet UW
 əʊ	oʊ	symbol			examples (boat)	GA /oʊ/; ARPAbet OW
 ɚ	ɝ	nearest			CMUdict writes ER0 for unstressed ɚ (butter); the ARPAbet table has no AXR	r-coloured schwa
 ɦ	h	merge			eng-US phones.tsv (MAUS h\, realised tier)	voiced h; ARPAbet HH
-ŋ̩	ə ŋ	sequence			TIMIT phone codes (eng: Washington)	ARPAbet has no syllabic ŋ in the 0.1 table
+ŋ̩	ə ŋ	sequence			TIMIT phone codes (eng: Washington)	the ARPAbet table has no syllabic ŋ

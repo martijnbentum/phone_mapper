@@ -4,13 +4,13 @@ r	ɐ̯	split	after a vowel in the same syllable (rhyme)		Wiese 2010: 55, 108	voc
 ə r	ɐ	split	in an unstressed -er syllable		Wiese 2010: 55, 107-108	syllabic vocalised r (Filter, aber)
 ç	x	split	after a non-front vowel u ʊ o ɔ a aː	morpheme boundaries: Kuhchen has ç after u	Wiese 2010: 54	the allophone [x] after non-front vowels (Buch, Bach)
 ç	ç	split	elsewhere: after front vowels and consonants, word-initially in loans	morpheme boundaries (Kuhchen)	Wiese 2010: 54	palatal (ich, durch, China)
-iː	i	split	in an unstressed syllable		design_0.2.md item 8	MAUS writes the unstressed tense vowel short (Idee)
-eː	e	split	in an unstressed syllable		design_0.2.md item 8	idem
-oː	o	split	in an unstressed syllable		design_0.2.md item 8	idem
-uː	u	split	in an unstressed syllable		design_0.2.md item 8	idem
-yː	y	split	in an unstressed syllable		design_0.2.md item 8	idem
-øː	ø	split	in an unstressed syllable		design_0.2.md item 8	idem
-p͡f	p f	sequence			design_0.2.md item 8 (affricates)	MAUS KAN-MAU writes pf as two labels
-t͡s	t s	sequence	spelled tz		design_0.2.md item 8 (affricates)	MAUS follows spelling: z -> ts, tz -> t s
-t͡ʃ	t ʃ	sequence	spelled tsch, not word-initially		design_0.2.md item 8 (affricates)	MAUS follows spelling: tsch -> t S, initial Tsch -> tS
+iː	i	split	in an unstressed syllable		derived: Common Voice German KAN-MAU vs CELEX GPW; Wiese 2010: 83-84	MAUS writes the unstressed tense vowel short (Idee)
+eː	e	split	in an unstressed syllable		derived: Common Voice German KAN-MAU vs CELEX GPW; Wiese 2010: 83-84	idem
+oː	o	split	in an unstressed syllable		derived: Common Voice German KAN-MAU vs CELEX GPW; Wiese 2010: 83-84	idem
+uː	u	split	in an unstressed syllable		derived: Common Voice German KAN-MAU vs CELEX GPW; Wiese 2010: 83-84	idem
+yː	y	split	in an unstressed syllable		derived: Common Voice German KAN-MAU vs CELEX GPW; Wiese 2010: 83-84	idem
+øː	ø	split	in an unstressed syllable		derived: Common Voice German KAN-MAU vs CELEX GPW; Wiese 2010: 83-84	idem
+p͡f	p f	sequence			derived: Common Voice German KAN-MAU counts	MAUS KAN-MAU writes pf as two labels
+t͡s	t s	sequence	spelled tz		derived: Common Voice German KAN-MAU counts	MAUS follows spelling: z -> ts, tz -> t s
+t͡ʃ	t ʃ	sequence	spelled tsch, not word-initially		derived: Common Voice German KAN-MAU counts	MAUS follows spelling: tsch -> t S, initial Tsch -> tS
 eɪ	ɛɪ	symbol			Wiese 2010: 53	loan diphthong

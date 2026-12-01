@@ -41,7 +41,7 @@ def table_hashes(language):
         sort_keys=True).encode()).hexdigest() for name, table in tables.items()}
 
 
-# ── Dutch review decisions (2026-11) ──────────────────────────────────────
+# ── Dutch review decisions ──────────────────────────────────────
 
 def test_dutch_g_is_ipa_g_everywhere():
     assert celex_disc.disc_to_ipa['nld']['g'] == IPA_G
@@ -79,7 +79,7 @@ def test_dutch_celex_tables_are_exact_inverses():
         assert {ipa: symbol for symbol, ipa in table.items()} == back
 
 
-# ── German review decisions (2026-11): CELEX ──────────────────────────────
+# ── German review decisions: CELEX ──────────────────────────────
 
 @pytest.mark.parametrize('disc,ipa', [
     ('g', IPA_G), ('w', 'w'), ('r', 'r'), ('x', 'x'), ('/', 'œ'),
@@ -142,7 +142,7 @@ def test_german_example_words_cover_the_celex_labels():
     assert words['aɪ'] == 'weit' and words['aʊ'] == 'Haut'
 
 
-# ── English review decisions (2026-11): CELEX ─────────────────────────────
+# ── English review decisions: CELEX ─────────────────────────────
 
 @pytest.mark.parametrize('disc,ipa', [
     ('g', IPA_G), ('w', 'w'), ('r', 'ɹ'), ('R', 'ʳ'), ('J', 't͡ʃ'),
@@ -233,7 +233,7 @@ def test_english_example_words_cover_the_celex_labels():
     assert words['ɹ'] == 'rat' and words['ʳ'] == 'father'
 
 
-# ── French: Lexique 3.83 phon (review) ───────────────────────
+# ── French: Lexique 3.83 phon ───────────────────────
 
 @pytest.mark.parametrize('symbol, ipa', [('N', 'ɲ'), ('G', 'ŋ'),
     ('@', 'ɑ̃'), ('°', 'ə'), ('8', 'ɥ'), ('5', 'ɛ̃'), ('1', 'œ̃'),

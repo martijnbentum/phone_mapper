@@ -1,4 +1,4 @@
-'''Relations, stage 1 (working notes): files load, phones are
+'''Relations, stage 1 (docs/design.md, Relations): files load, phones are
 checked, unconditional relations are applied, conditional ones are not.'''
 import pytest
 

@@ -2,8 +2,8 @@
 
 Source: Wiese, Richard (2010). *Phonetik und Phonologie*. Paderborn:
 Wilhelm Fink (utb 3354). ISBN 9783825233549 (eBook 9783838533544).
-Licensed eBook (EBSCO); the chapter PDFs stay local
-and are not part of this repository.
+Licensed eBook (EBSCO); the chapter PDFs are not part of this
+repository.
 Page numbers below are the book's printed page numbers.
 
 Typed by hand. The PDF text layer uses a legacy IPA font
@@ -40,7 +40,7 @@ Standard German (Standardvariante) throughout, unless noted.
   farbig `[faɐ̯bɪç]` (p. 119), but Meer `[meːɐ]` (p. 55), Paar `[paːɐ]`
   (p. 17).
 - Relevance: CELEX's single `r` matches the phoneme; MAUS `r`/`6`/`6_^`
-  match `[ʁ]`/`[ɐ]`/`[ɐ̯]` (hard case 1; parking items 8 and 14).
+  match `[ʁ]`/`[ɐ]`/`[ɐ̯]` (see `docs/languages/deu.md`).
 
 ## ç and x (pp. 53-55, 62, 101, 121)
 
@@ -53,8 +53,10 @@ Standard German (Standardvariante) throughout, unless noted.
 - Spelled `<ch>` for both (p. 62). Spirantised /g/ follows the same split
   in northern varieties: Tag `[tax]`, Weg `[veːç]` (p. 121).
 - Duden lists initial `[x]` in foreign names (Juan `[xuan]`, p. 53).
-- Relevance: CELEX `x` covers both; MAUS writes them apart (hard case 2).
-  See also Kloster-Jensen (1991).
+- Relevance: CELEX `x` covers both and maps to `ç`; MAUS writes them
+  apart (see `docs/languages/deu.md`). See also Kloster-Jensen, M.
+  (1991), More on German [ç] and [x], *Journal of the International
+  Phonetic Association* (letter), 42-44.
 
 ## Tense and lax, length (pp. 37-38, 49, 76, 115)
 
@@ -71,7 +73,7 @@ Standard German (Standardvariante) throughout, unless noted.
 - Short tense vowels in unstressed syllables are not discussed, but used
   in transcriptions: Idee `[ʔiˈdeː]`, oval `[ʔoˈvaːl]`, ok `[ʔoˈkeː]`,
   Poesie `[poeˈziː]`, Zoologe `[tsooˈloːɡə]`, Realismus `[ʁeaˈlɪsmʊs]`
-  (pp. 83-84). This matches MAUS short `i e o u y` (hard case 4).
+  (pp. 83-84). This matches MAUS short `i e o u y` (see `docs/languages/deu.md`).
 
 ## Diphthongs, glides, non-syllabic mark (pp. 38-39, 50-53, 74)
 
@@ -89,7 +91,7 @@ Standard German (Standardvariante) throughout, unless noted.
   German unless there is a recognisable tendency to replace it.
 - Nasal vowels in French loans (Balkon `[balˈkõ]`, Restaurant
   `[rɛstoˈrã]` in Duden) are usually replaced by vowel + `ŋ`:
-  `[balˈkɔŋ]`, `[rɛstoˈraŋ]` (hard cases 6 and 7).
+  `[balˈkɔŋ]`, `[rɛstoˈraŋ]` (see `docs/languages/deu.md`).
 
 ## Glottal stop (pp. 25, 31, 56, 83-85)
 

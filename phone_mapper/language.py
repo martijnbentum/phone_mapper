@@ -178,7 +178,7 @@ class Language:
                 row['source'], row.get('note') or '')
         return language
 
-    # sources and relations (working notes)
+    # sources and relations (docs/design.md, Relations)
 
     def source_phones(self, source):
         '''Return the set of phones the alphabets of one source use
@@ -214,7 +214,7 @@ class Language:
     def role(self, ipa):
         '''Derived role of a phone: cover (features left unspecified),
         marker (library exception with optional yes), allophone (output of
-        a split relation), phoneme otherwise (parking item 18; may need
+        a split relation), phoneme otherwise (docs/design.md, Roles; may need
         revision).'''
         phone = self.phones[unicodedata.normalize('NFC', ipa)]
         if phone.category == 'non-speech': return 'non-speech'

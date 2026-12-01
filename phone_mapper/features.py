@@ -138,8 +138,8 @@ class Features:
 
 
 # approximants at these places are glides (consonantal -): j w ɥ, ʋ
-# (as PanPhon) and ɹ (no radical
-# obstruction, SPE p. 302; Hayes's chart and PanPhon agree)
+# (as PanPhon) and ɹ (no radical obstruction, Chomsky & Halle 1968: 302;
+# Hayes's chart and PanPhon agree)
 GLIDE_PLACES = ('palatal', 'labial-velar', 'labial-palatal', 'labiodental',
     'alveolar')
 LABIAL_PLACES = ('bilabial', 'labiodental', 'labial-velar', 'labial-palatal')
@@ -148,7 +148,7 @@ CORONAL_PLACES = ('dental', 'alveolar', 'postalveolar', 'retroflex',
 DORSAL_PLACES = ('velar', 'uvular', 'palatal', 'labial-velar',
     'labial-palatal', 'alveolo-palatal')
 # tap continuant + (as Hayes's chart and PanPhon; see
-# working notes, tap)
+# docs/design.md, Conventions and open points: tap)
 CONTINUANT = {'plosive': '-', 'nasal': '-', 'affricate': '-', 'tap': '+',
     'trill': '+', 'fricative': '+', 'approximant': '+',
     'lateral-approximant': '+'}
@@ -160,8 +160,7 @@ def consonant_features(place, manner, voiced):
     f['tense'] = '0'
     glide = manner == 'approximant' and place in GLIDE_PLACES
     # a fricative at a double glide place is a voiceless glide with
-    # friction (ʍ): consonantal -, spread glottis + (Hayes's chart,
-    #)
+    # friction (ʍ): consonantal -, spread glottis + (Hayes's chart)
     glide_fricative = manner == 'fricative' and place in ('labial-velar',
         'labial-palatal')
     glide = glide or glide_fricative

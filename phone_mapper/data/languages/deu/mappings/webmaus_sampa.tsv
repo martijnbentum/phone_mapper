@@ -75,4 +75,4 @@ y	y	exact
 >	(...)	variant	<p:>		trailing silence
 ?	ʔ	exact			
 #	(...)	variant	<p:>		inter-word silence
-6_^	ɐ̯	exact			not a BAS label: written by the Common Voice German TextGrid fix (fix_german_r.py) for 6 directly after a vowel (der, wir, mehr); _^ is the X-SAMPA non-syllabic mark
+6_^	ɐ̯	exact			not a BAS label: added by a correction of the Common Voice German WebMAUS output for 6 directly after a vowel (der, wir, mehr); _^ is the X-SAMPA non-syllabic mark

@@ -46,8 +46,8 @@ def _check_namespace(namespace, disc_to_ipa):
 
     Pair check: every value of x_to_y must be a key of y_to_x when that
     inverse exists. This tolerates aliases (two symbols mapping to the
-    same target), unlike the strict bijection check; see
-    working notes.
+    same target; the inverse keeps one), unlike the strict bijection
+    check.
     Domain check: symbols of a known transcription system must belong
     to that system's inventory.
     '''

@@ -165,11 +165,19 @@ Mid-vowel pairs only.
 
 ## WebMAUS ʔ
 
-Counts (derived: Common Voice French, WebMAUS).
+Counts (derived: Common Voice French, WebMAUS MAU tier).
 
-- WebMAUS writes `?` 9,509 times.
-- It writes `?` before words that block liaison and elision, such as
-  huit (`? H i t`).
+- WebMAUS writes `?` 9,509 times, always at the start of a word.
+- Before huit, alone or in compounds (dix-huit, vingt-huit): 4,705
+  (49%).
+- Before onze: 1,067 (11%).
+- Before other words spelled with h: 3,479 (37%). These include words
+  with h aspiré (haut, hors, honte) and words without it (humeur,
+  hémicycle).
+- Elsewhere: 258 (3%), mostly compounds with these words and the
+  abbreviation h (6h30).
+- Unlike WebMAUS Italian, French WebMAUS writes no `?` before other
+  vowel-initial words: the `?` is lexical, not a general onset rule.
 
 Words that behave as if consonant-initial: the literature.
 
@@ -183,9 +191,12 @@ Words that behave as if consonant-initial: the literature.
 
 Consequence (open 2).
 
-- The WebMAUS `?` agrees with Sampson's optional glottal stop and
-  conflicts with Delais-Roussarie. Whether to keep it or repair it is
-  not decided.
+- Before huit, onze and h-aspiré words, the WebMAUS `?` agrees with
+  Sampson's optional glottal stop and conflicts with Delais-Roussarie.
+- Before words without h aspiré (humeur, hémicycle), no source supports
+  it: these words allow liaison and elision (l'humeur).
+- Whether to keep the `?` before huit, onze and h-aspiré words, and to
+  delete it elsewhere, is not decided.
 
 ## Examples
 

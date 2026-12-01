@@ -6,11 +6,11 @@ IPA column). Columns: label (CGN symbol), example (the document's word),
 ipa (the IPA meant), printed (the glyph as printed, when it differs),
 page (in the rationale).
 
-Sources (CGN release 2, on the server; licensed corpus documentation,
-not copied into this public repo):
+Sources (CGN release 2 documentation; licensed, not copied into this
+repository; paths are relative to the CGN release):
 
 - Rationale: "Fonemische Transcriptie", versie 2 (4 april 2000),
-  `CGN2/doc_Dutch/topics/annot/phonetics/fon_verantw_nl.pdf`,
+  `doc_Dutch/topics/annot/phonetics/fon_verantw_nl.pdf`,
   section 3 "Representatie van segmenten", pp. 10-15: tables with IPA,
   YAPA, CGN, SAMPA, CELEX and DISC per segment. Its IPA column is "based
   on Booij (1995), Collier & Droste (1975), De Schutter (1979), Kager
@@ -20,8 +20,7 @@ not copied into this public repo):
   example words (pp. 1-2); rule B.9 (p. 3): the loan vowel and nasal
   vowel symbols `E: Y: O: E~ A~ O~ Y~` only in loan words.
 
-- Lexicon: CGN lexicon 2.0, `CGN2/data/lexicon/
-  text/cgnlex_2.0.txt` (fields separated by `\`; field 7 Dutch canonical
+- Lexicon: CGN lexicon 2.0, `data/lexicon/text/cgnlex_2.0.txt` (fields separated by `\`; field 7 Dutch canonical
   transcription, field 10 "Uitspraak CELEX": syllables and main stress,
   CGN symbol set, mostly checked by hand, field 11 status V/O). Field
   documentation: `doc_Dutch/topics/lexicon/README_cgnlex_V2.0.htm`, which

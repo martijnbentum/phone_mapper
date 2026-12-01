@@ -1,6 +1,6 @@
 '''phone_mapper: phone labels mapped between transcription alphabets.
 
-0.2 (per language; Dutch so far):
+0.2 (per language; see docs/):
 
     from phone_mapper import language
     nld = language('nld')
@@ -10,7 +10,7 @@
 
 0.1 module tables (celex_disc, maus, cgn, ...) and the names below stay
 unchanged until every language is in 0.2; then they are removed in one
-release (working notes, level 3).
+release (docs/design.md, Compatibility layer).
 '''
 from .mapper import (
     Mapper,

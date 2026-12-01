@@ -34,15 +34,15 @@ SIGN = {1: '+', -1: '-', 0: '0'}
 LANGUAGES = ('nld', 'deu', 'eng-GB', 'eng-US', 'eng-AU', 'eng-NZ',
     'eng-SC', 'fra', 'spa', 'ita')
 
-# {ipa: {feature: (ours, panphon)}}, reviewed (German additions
-#, English, Italian)
+# {ipa: {feature: (ours, panphon)}}: reviewed differences, per language
+# added (Dutch, German, English, Spanish, Italian)
 KNOWN = {
     # IPA a is open front; PanPhon makes it back
     'a': {'back': ('-', '+')},
     'aː': {'back': ('-', '+')},
     'ã': {'back': ('-', '+')},
     'ãː': {'back': ('-', '+')},
-    # schwa and ɜ are central (front -, back -); PanPhon:
+    # schwa and ɜ are central (front -, back -; agreed); PanPhon:
     # back
     'ə': {'back': ('-', '+')},
     'ɜː': {'back': ('-', '+')},
@@ -60,24 +60,24 @@ KNOWN = {
     # laryngeals: our rules (ported from phraser) give h, ɦ, ʔ consonantal
     # -, sonorant -, place features 0, h ɦ spread glottis +; PanPhon
     # differs; library question, to review with general sources
-    # (library_review.md)
+    # (docs/design.md, Cross-check)
     'h': {'sonorant': ('-', '+'), 'consonantal': ('-', '+'),
         'spread_glottis': ('+', '-'), 'back': ('0', '+')},
     'ɦ': {'sonorant': ('-', '+'), 'consonantal': ('-', '+'),
         'spread_glottis': ('+', '-'), 'back': ('0', '+')},
     'ʔ': {'sonorant': ('-', '+'), 'back': ('0', '+')},
     # uvular fricative: strident only for sibilants (Hayes, per secondary
-    # sources); SPE and PanPhon count uvulars strident (library_review.md)
+    # sources); SPE and PanPhon count uvulars strident (docs/design.md, Cross-check)
     'ʁ': {'strident': ('-', '+')},
     # near-open vowels are low + (height rule, as æ); PanPhon gives ɐ low
-    # -; open, provisional (library_review.md)
+    # -; open, provisional (docs/design.md, Cross-check)
     'ɐ': {'low': ('+', '-')},
     'ɐ̯': {'low': ('+', '-')},
     # palatal lateral: our palatals are dorsal only; PanPhon also coronal
-    # (laminal); open (library_review.md)
+    # (laminal); open (docs/design.md, Cross-check)
     'ʎ': {'coronal': ('-', '+'), 'distributed': ('0', '+')},
     'ʎː': {'coronal': ('-', '+'), 'distributed': ('0', '+')},  # Italian
-    # English additions (library_review.md)
+    # English additions (docs/design.md, Cross-check)
     # ɹ: PanPhon's high + round + describe English bunched, lip-rounded r,
     # not the symbol (an English adaptation if a source calls for it)
     'ɹ': {'high': ('0', '+'), 'round': ('-', '+')},

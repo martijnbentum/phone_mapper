@@ -1,5 +1,5 @@
 '''Relations between the phones of two sources (stage 1 of the relations
-design, working notes).
+design, docs/design.md, Relations).
 
 A relation links phones of one source (celex, webmaus, arpabet, cgn, ...;
 a source's alphabets share its phones) to phones of another, where the
@@ -19,7 +19,7 @@ are dropped), kind, condition, exceptions, source, reason.
                 nearest   no equivalent; the closest phone (approximate)
     condition   empty: the relation always applies (the default); text:
                 applies only in that context (stored, not executed in
-                stage 1; working notes, question 1)
+                stage 1; docs/design.md, Stages)
 
 normalise() applies the relations without a condition. Direction is
 never derived: the reverse of a merge is a split, in its own file.

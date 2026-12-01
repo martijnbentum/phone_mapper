@@ -30,37 +30,37 @@ l̩	core			Roach 2004: 241: the sonorants m n ŋ l r may be syllabic in place of
 m̩	core			Roach 2004: 241: the sonorants m n ŋ l r may be syllabic in place of a weak syllable (bottle, button)
 n̩	core			Roach 2004: 241: the sonorants m n ŋ l r may be syllabic in place of a weak syllable (bottle, button)
 ŋ̩	core			Roach 2004: 241: the sonorants m n ŋ l r may be syllabic in place of a weak syllable (bottle, button)
-ʳ	core			possible linking r (CELEX R, r*): a marker, its meaning is a relation (ɹ before a vowel-initial word, nothing elsewhere; design_0.2.md item 8); r-sandhi in RP: Mompean 2020
+ʳ	core			possible linking r (CELEX R, r*): a marker, its meaning is a relation (ɹ before a vowel-initial word, nothing elsewhere; convention 2); r-sandhi in RP: Mompean 2022: 246
 ɪ	core	lax		Roach 2004: 243 short vowel (pit); McMahon 2020: 91-92: short, centralised = lax
 ʊ	core	lax		Roach 2004: 243 short vowel (put); McMahon 2020: 91-92: short, centralised = lax
 æ	core	lax		Roach 2004: 243 short vowel (pat); McMahon 2020: 91-92: short, centralised = lax
 ʌ	core	lax		Roach 2004: 243 short vowel (cut); McMahon 2020: 91-92: short, centralised = lax
 ɒ	core	lax		Roach 2004: 243 short vowel (pot); McMahon 2020: 91-92: short, centralised = lax
 e	core	lax		Roach 2004: 243 short vowel e (pet); MAUS e; McMahon 2020: 91-92 lax
-ɛ	core	lax		CELEX symbol for Roach 2004's /e/ (pet); both symbols kept, as the sources write them (relation, item 8); McMahon 2020: 91-92 lax
+ɛ	core	lax		CELEX symbol for Roach 2004's /e/ (pet); both symbols kept, as the sources write them (convention 1); McMahon 2020: 91-92 lax
 ə	core			Roach 2004: 243 (about, India), the most frequent vowel; tense empty
 iː	core	tense		Roach 2004: 243 long vowel (key); McMahon 2020: 92: long, peripheral = tense
 uː	core	tense		Roach 2004: 243 long vowel (coo); McMahon 2020: 92: long, peripheral = tense
 ɑː	core	tense		Roach 2004: 243 long vowel (half); McMahon 2020: 92: long, peripheral = tense
 ɔː	core	tense		Roach 2004: 243 long vowel (paw); McMahon 2020: 92: long, peripheral = tense
-ɜː	core	tense		Roach 2004: 243 long vowel (cur); McMahon 2020: 92 names /i u ɑ ɔ/ as tense. Tense = free: long vowels and diphthongs are free, the short vowels checked (Wikipedia, English phonology); McMahon 2020: 92: tenseness and length go together (redundancy rule); same reading as Dutch
-eɪ	core	tense		Roach 2004: 243 closing diphthong (bay). Tense = free: long vowels and diphthongs are free, the short vowels checked (Wikipedia, English phonology); McMahon 2020: 92: tenseness and length go together (redundancy rule); same reading as Dutch
-aɪ	core	tense		Roach 2004: 243 closing diphthong (buy). Tense = free: long vowels and diphthongs are free, the short vowels checked (Wikipedia, English phonology); McMahon 2020: 92: tenseness and length go together (redundancy rule); same reading as Dutch
-ɔɪ	core	tense		Roach 2004: 243 closing diphthong (boy). Tense = free: long vowels and diphthongs are free, the short vowels checked (Wikipedia, English phonology); McMahon 2020: 92: tenseness and length go together (redundancy rule); same reading as Dutch
-əʊ	core	tense		Roach 2004: 243 closing diphthong (go). Tense = free: long vowels and diphthongs are free, the short vowels checked (Wikipedia, English phonology); McMahon 2020: 92: tenseness and length go together (redundancy rule); same reading as Dutch
-aʊ	core	tense		Roach 2004: 243 closing diphthong (cow). Tense = free: long vowels and diphthongs are free, the short vowels checked (Wikipedia, English phonology); McMahon 2020: 92: tenseness and length go together (redundancy rule); same reading as Dutch
-ɪə	core	tense		Roach 2004: 243 centring diphthong (peer). Tense = free: long vowels and diphthongs are free, the short vowels checked (Wikipedia, English phonology); McMahon 2020: 92: tenseness and length go together (redundancy rule); same reading as Dutch
-eə	core	tense		Roach 2004: 243 centring diphthong (pear). Tense = free: long vowels and diphthongs are free, the short vowels checked (Wikipedia, English phonology); McMahon 2020: 92: tenseness and length go together (redundancy rule); same reading as Dutch
-ʊə	core	tense		Roach 2004: 243 centring diphthong (poor). Tense = free: long vowels and diphthongs are free, the short vowels checked (Wikipedia, English phonology); McMahon 2020: 92: tenseness and length go together (redundancy rule); same reading as Dutch
-ɛə	core	tense		CELEX symbol for Roach 2004's /eə/ (pear); both symbols kept (relation, item 8). Tense = free: long vowels and diphthongs are free, the short vowels checked (Wikipedia, English phonology); McMahon 2020: 92: tenseness and length go together (redundancy rule); same reading as Dutch
-i	core	tense		Roach 2004: 243 weak close vowel (happy): not a true phoneme, long/short contrast neutralised; quality closer to iː than ɪ (tense)
-u	core	tense		Roach 2004: 243 weak close vowel (throughout): as i
+ɜː	core	tense		Roach 2004: 243 long vowel (cur); McMahon 2020: 92 names /i u ɑ ɔ/ as tense. Tense = free (convention 4): long vowels and diphthongs are free, the short vowels checked (Wikipedia, English phonology); McMahon 2020: 92: tenseness and length go together (redundancy rule); same reading as Dutch
+eɪ	core	tense		Roach 2004: 243 closing diphthong (bay). Tense = free (convention 4): long vowels and diphthongs are free, the short vowels checked (Wikipedia, English phonology); McMahon 2020: 92: tenseness and length go together (redundancy rule); same reading as Dutch
+aɪ	core	tense		Roach 2004: 243 closing diphthong (buy). Tense = free (convention 4): long vowels and diphthongs are free, the short vowels checked (Wikipedia, English phonology); McMahon 2020: 92: tenseness and length go together (redundancy rule); same reading as Dutch
+ɔɪ	core	tense		Roach 2004: 243 closing diphthong (boy). Tense = free (convention 4): long vowels and diphthongs are free, the short vowels checked (Wikipedia, English phonology); McMahon 2020: 92: tenseness and length go together (redundancy rule); same reading as Dutch
+əʊ	core	tense		Roach 2004: 243 closing diphthong (go). Tense = free (convention 4): long vowels and diphthongs are free, the short vowels checked (Wikipedia, English phonology); McMahon 2020: 92: tenseness and length go together (redundancy rule); same reading as Dutch
+aʊ	core	tense		Roach 2004: 243 closing diphthong (cow). Tense = free (convention 4): long vowels and diphthongs are free, the short vowels checked (Wikipedia, English phonology); McMahon 2020: 92: tenseness and length go together (redundancy rule); same reading as Dutch
+ɪə	core	tense		Roach 2004: 243 centring diphthong (peer). Tense = free (convention 4): long vowels and diphthongs are free, the short vowels checked (Wikipedia, English phonology); McMahon 2020: 92: tenseness and length go together (redundancy rule); same reading as Dutch
+eə	core	tense		Roach 2004: 243 centring diphthong (pear). Tense = free (convention 4): long vowels and diphthongs are free, the short vowels checked (Wikipedia, English phonology); McMahon 2020: 92: tenseness and length go together (redundancy rule); same reading as Dutch
+ʊə	core	tense		Roach 2004: 243 centring diphthong (poor). Tense = free (convention 4): long vowels and diphthongs are free, the short vowels checked (Wikipedia, English phonology); McMahon 2020: 92: tenseness and length go together (redundancy rule); same reading as Dutch
+ɛə	core	tense		CELEX symbol for Roach 2004's /eə/ (pear); both symbols kept (convention 1). Tense = free (convention 4): long vowels and diphthongs are free, the short vowels checked (Wikipedia, English phonology); McMahon 2020: 92: tenseness and length go together (redundancy rule); same reading as Dutch
+i	core	tense		Roach 2004: 241, 243 weak close vowel (happy): not a true phoneme, long/short contrast neutralised; quality closer to iː than ɪ (tense)
+u	core	tense		Roach 2004: 241, 243 weak close vowel (throughout): as i
 ʔ	core			Roach 2004: 240-241: glottal stop precedes or replaces syllable-final /p t k tʃ/ (button [bʌʔn̩]); not a phoneme, part of RP pronunciation; MAUS ?
 x	marginal			CELEX and MAUS (loch); marginal segment, often replaced by k or h (Help:IPA/English; English phonology, citing Wells 1982: 389, 619); never in Common Voice GB-model clips
-æ̃	marginal			CELEX nasal vowel (French loans, vingt); Wells 2008 counts ɒ̃ æ̃ ɜ̃ː as marginal RP vowels, the Cambridge dictionary also ɑ̃ː (four in all); second-hand via Wikipedia (Received Pronunciation; Help:IPA/English), citing Wells 2008: xxix and the Cambridge English Pronouncing Dictionary (Roach et al. 2011)
-æ̃ː	marginal			CELEX nasal vowel, the long counterpart of æ̃ in CELEX; the descriptions write æ̃ (Wells 2008, Cambridge dictionary); second-hand via Wikipedia (Received Pronunciation; Help:IPA/English), citing Wells 2008: xxix and the Cambridge English Pronouncing Dictionary (Roach et al. 2011)
-ɑ̃ː	marginal			CELEX nasal vowel (banc); the Cambridge dictionary distinguishes ɑ̃ː from ɔ̃ː, Wells 2008 does not; second-hand via Wikipedia (Received Pronunciation; Help:IPA/English), citing Wells 2008: xxix and the Cambridge English Pronouncing Dictionary (Roach et al. 2011)
-ɒ̃ː	marginal			CELEX nasal vowel (bon); = Wells 2008 ɒ̃ = Cambridge dictionary ɔ̃ː; second-hand via Wikipedia (Received Pronunciation; Help:IPA/English), citing Wells 2008: xxix and the Cambridge English Pronouncing Dictionary (Roach et al. 2011)
+æ̃	marginal			CELEX nasal vowel (French loans, vingt); Wells 2008 counts ɒ̃ æ̃ ɜ̃ː as marginal RP vowels, the Cambridge dictionary also ɑ̃ː (four in all); second-hand via Wikipedia (Received Pronunciation; Help:IPA/English), citing Wells 2008: xxix and the Cambridge English Pronouncing Dictionary (Jones 2011)
+æ̃ː	marginal			CELEX nasal vowel, the long counterpart of æ̃ in CELEX; the descriptions write æ̃ (Wells 2008, Cambridge dictionary); second-hand via Wikipedia (Received Pronunciation; Help:IPA/English), citing Wells 2008: xxix and the Cambridge English Pronouncing Dictionary (Jones 2011)
+ɑ̃ː	marginal			CELEX nasal vowel (banc); the Cambridge dictionary distinguishes ɑ̃ː from ɔ̃ː, Wells 2008 does not; second-hand via Wikipedia (Received Pronunciation; Help:IPA/English), citing Wells 2008: xxix and the Cambridge English Pronouncing Dictionary (Jones 2011)
+ɒ̃ː	marginal			CELEX nasal vowel (bon); = Wells 2008 ɒ̃ = Cambridge dictionary ɔ̃ː; second-hand via Wikipedia (Received Pronunciation; Help:IPA/English), citing Wells 2008: xxix and the Cambridge English Pronouncing Dictionary (Jones 2011)
 ã	undescribed			MAUS gb label a~ (BAS: fra); not written by any English description (Wells 2008 and the Cambridge dictionary use ɒ̃ æ̃ ɜ̃ː ɑ̃ː ɔ̃ː); never in Common Voice GB-model clips
 õ	undescribed			MAUS gb label o~ (BAS: fra); not written by any English description; never in Common Voice GB-model clips
 ɛ̃	undescribed			MAUS gb label E~ (BAS: deu); not written by any English description; never in Common Voice GB-model clips

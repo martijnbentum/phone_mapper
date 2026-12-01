@@ -22,9 +22,9 @@ b	b	exact
 d	d	exact			
 e	eː	exact			
 f	f	exact			
-g	ɡ	exact		g	IPA g U+0261 instead of keyboard g U+0067 (voiced velar plosive: goal; k voiced in "ik ben")
-h	ɦ	exact		h	Dutch h is voiced (Booij 1995: 7, 10, "a voiced glottal fricative"; Gussenhoven 1992 writes /ɦ/); may need further review
-i	i	exact		iː	Dutch tense i is written short, as in the CGN WebMAUS store and MAUS (niet, die); long only before r, unmarked in every source
+g	ɡ	exact		g	IPA g U+0261 instead of keyboard g U+0067 (voiced velar plosive: goal; /k/ before a voiced plosive: zakdoek, Booij 1995: 7)
+h	ɦ	exact		h	Dutch h is voiced (Booij 1995: 8; Booij 1995: 10, "a voiced glottal fricative"; Gussenhoven 1992: 46 writes /ɦ/)
+i	i	exact		iː	Dutch tense i is written short (Booij 1995: 5; Gussenhoven 1992: 46), as in WebMAUS (niet, die); long only before r, unmarked in every source
 j	j	exact			
 k	k	exact			
 l	l	exact			
@@ -35,11 +35,11 @@ p	p	exact
 r	r	exact		ʀ, r	the Dutch CELEX guide gives uvular and alveolar r (Table 2, p. 3-27); the Dutch phone r is a cover (place unspecified)
 s	s	exact			
 t	t	exact			
-u	u	exact		uː	Dutch tense u is written short, as in the CGN WebMAUS store and MAUS (moet, boek)
+u	u	exact		uː	Dutch tense u is written short (Booij 1995: 5; Gussenhoven 1992: 46), as in WebMAUS (moet, boek)
 v	v	exact			
 w	ʋ	exact			
 x	x	exact			
-y	y	exact		yː	Dutch tense y is written short, as in the CGN WebMAUS store and MAUS (nu, buut)
+y	y	exact		yː	Dutch tense y is written short (Booij 1995: 5; Gussenhoven 1992: 46), as in WebMAUS (nu, buut)
 z	z	exact			
 |	øː	exact			
-}	ʏ	exact		ʉ	Dutch short u (put, bus; 24,889 CELEX words) is ʏ, as in the CGN WebMAUS store (215k phones) and MAUS
+}	ʏ	exact		ʉ	Dutch short u (put, bus; 24,889 CELEX words) is ʏ (Booij 1995: 5; Gussenhoven 1992: 46), as in WebMAUS (215k phones in WebMAUS output for CGN; derived)

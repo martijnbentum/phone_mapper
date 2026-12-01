@@ -4,6 +4,8 @@ phone_mapper maps the phone labels of transcription systems (CELEX,
 WebMAUS, PhonItalia, CMUdict and others) onto IPA, per language, and
 relates the phone sets of different sources to each other.
 
+- [Design](design.md): levels, library, languages, alphabets,
+  relations, roles.
 - [Conventions](conventions.md): statuses, the basis of a decision,
   examples.
 - [References](references.md): full references; second-hand ones marked.

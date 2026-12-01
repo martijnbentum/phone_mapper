@@ -45,6 +45,9 @@ Cecelewski, J., Gendrot, C., Adda-Decker, M. & Boula de Mareüil, P.
 1925. *Actes des 35èmes Journées d'Études sur la Parole*
 (JEP-TALN-RECITAL 2024), 71-81. Toulouse.
 
+Chomsky, N. & Halle, M. (1968). *The Sound Pattern of English*. New
+York: Harper & Row.
+
 Côté, M.-H. (2012). Laurentian French (Quebec): extra vowels, missing
 schwas and surprising liaison consonants. In R. Gess, C. Lyche &
 T. Meisenburg (eds.), *Phonological Variation in French: Illustrations
@@ -85,6 +88,14 @@ Gaithersburg, MD: National Institute of Standards and Technology.
 Giannelli, L. (2000). *Toscana* (Profilo dei dialetti italiani 9). Pisa:
 Pacini. First edition 1976.\
 *Second-hand: cited in Sampson 2016: 671.*
+
+Giegerich, H. J. (1992). *English Phonology: An Introduction*.
+Cambridge: Cambridge University Press.\
+*Second-hand: cited in Wikipedia, English phonology.*
+
+Gimson, A. C. (2008). *Gimson's Pronunciation of English*, 7th edition,
+revised by A. Cruttenden. London: Hodder Education.\
+*Second-hand: cited in Wikipedia, English phonology.*
 
 Gonzalez, S. (2022). The development of a comprehensive Spanish
 dictionary for phonetic and lexical tagging in socio-phonetic research
@@ -167,6 +178,10 @@ Martínez-Gil, F. (2012). Main phonological processes. In J. I. Hualde,
 A. Olarrea & E. O'Rourke (eds.), *The Handbook of Hispanic Linguistics*,
 111-131. Malden, MA: Wiley-Blackwell.
 
+McMahon, A. (2002). *An Introduction to English Phonology*. Edinburgh:
+Edinburgh University Press.\
+*Second-hand: cited in Wikipedia, English phonology.*
+
 McMahon, A. (2020). *An Introduction to English Phonology*, 2nd
 edition. Edinburgh: Edinburgh University Press.
 https://www.jstor.org/stable/10.3366/j.ctvxcr9mj
@@ -182,6 +197,11 @@ First published online 2021. doi:10.1017/S0025100320000213
 Monroy, R. & Hernández-Campoy, J. M. (2015). Murcian Spanish. *Journal
 of the International Phonetic Association* 45(2): 229-240.
 doi:10.1017/S0025100314000231
+
+Mortensen, D. R., Littell, P., Bharadwaj, A., Goyal, K., Dyer, C. &
+Levin, L. (2016). PanPhon: a resource for mapping IPA segments to
+articulatory feature vectors. *Proceedings of COLING 2016*, 3475-3484.
+Osaka.
 
 Mooshammer, C. & Geng, C. (2008). Acoustic and articulatory
 manifestations of vowel reduction in German. *Journal of the
@@ -298,6 +318,9 @@ Montreal Forced Aligner pronunciation dictionaries: English v3.1.0 (UK
 and US); Italian `italian_cv` v2.0.0 (phone set from Epitran).
 
 PhonItalia 1.10: see Goslin et al. 2014.
+
+PanPhon (MIT licence): see Mortensen et al. 2016. Used as a cross-check of
+the library's feature values.
 
 PHOIBLE 2.0: see Moran & McCloy 2019. Inventory 2175 (American
 English, Ladefoged 1999).
