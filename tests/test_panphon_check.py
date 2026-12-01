@@ -32,10 +32,10 @@ NAMES = {'syl': 'syllabic', 'son': 'sonorant', 'cons': 'consonantal',
     'lo': 'low', 'back': 'back', 'round': 'round', 'long': 'long'}
 SIGN = {1: '+', -1: '-', 0: '0'}
 LANGUAGES = ('nld', 'deu', 'eng-GB', 'eng-US', 'eng-AU', 'eng-NZ',
-    'eng-SC', 'fra', 'spa')
+    'eng-SC', 'fra', 'spa', 'ita')
 
 # {ipa: {feature: (ours, panphon)}}, reviewed (German additions
-#, English)
+#, English, Italian)
 KNOWN = {
     # IPA a is open front; PanPhon makes it back
     'a': {'back': ('-', '+')},
@@ -55,6 +55,8 @@ KNOWN = {
     'p͡f': {'anterior': ('0', '+')},
     'β': {'anterior': ('0', '+')}, 'ɱ': {'anterior': ('0', '+')},  # Spanish
     'pʰ': {'anterior': ('0', '+')}, 'pː': {'anterior': ('0', '+')},
+    'bː': {'anterior': ('0', '+')}, 'fː': {'anterior': ('0', '+')},  # Italian
+    'mː': {'anterior': ('0', '+')}, 'vː': {'anterior': ('0', '+')},
     # laryngeals: our rules (ported from phraser) give h, ɦ, ʔ consonantal
     # -, sonorant -, place features 0, h ɦ spread glottis +; PanPhon
     # differs; library question, to review with general sources
@@ -74,6 +76,7 @@ KNOWN = {
     # palatal lateral: our palatals are dorsal only; PanPhon also coronal
     # (laminal); open (library_review.md)
     'ʎ': {'coronal': ('-', '+'), 'distributed': ('0', '+')},
+    'ʎː': {'coronal': ('-', '+'), 'distributed': ('0', '+')},  # Italian
     # English additions (library_review.md)
     # ɹ: PanPhon's high + round + describe English bunched, lip-rounded r,
     # not the symbol (an English adaptation if a source calls for it)
