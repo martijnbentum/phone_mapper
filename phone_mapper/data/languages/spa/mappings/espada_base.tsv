@@ -25,7 +25,7 @@ O	o	variant	o		stressed (ESPADA marks stress with a capital); stress is not a ph
 U	u	variant	u		stressed (ESPADA marks stress with a capital); stress is not a phone property
 J	j	variant	j		stressed (ESPADA marks stress with a capital); stress is not a phone property
 W	w	variant	w		stressed (ESPADA marks stress with a capital); stress is not a phone property
-B	β	exact			lenited /b/ (ESPADA marks the approximant); IPA writes the fricative symbol
+B	β	exact			/b/ between vowels, lenited (ESPADA marks lenited b d g with capitals, between vowels only); IPA writes the fricative symbol
 D	ð	exact			lenited /d/
 G	ɣ	exact			lenited /g/
 C	t͡ʃ	exact			palato-alveolar affricate (ESPADA C)
