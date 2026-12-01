@@ -17,9 +17,9 @@ page images where it mattered (table 15, p. 48).
 `wiese_2010_deu.tsv`: the consonant table (14, pp. 46-47), the vowel table
 (15, p. 48), the affricates (17, p. 51) and the marginal or loan sounds
 discussed in 4.3. Columns: ipa, class, wiese_status (phoneme / allophone
-of / questioned / predictable / marginal / loan, replaced), example
-(Wiese's minimal pairs or examples), page, note. The example words and
-their transcriptions are part of the language and may be reused.
+of / questioned / predictable / marginal / loan, replaced), page, note.
+Wiese's minimal pairs and example words are not reproduced: the page
+column points to them in the book.
 
 Standard German (Standardvariante) throughout, unless noted.
 
