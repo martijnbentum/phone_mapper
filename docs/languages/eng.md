@@ -248,7 +248,7 @@ The choice of symbol is free.
   *Cox & Palethorpe 2007: 345, citing Harrington et al. 1997 and
   Mitchell 1946 (second-hand)*
 
-### How phone_mapper handles it (conventions 1 and 3)
+### How phone_mapper handles it (convention 1)
 
 Each source's symbol is a phone of its own (convention 1).
 
@@ -258,8 +258,12 @@ Each source's symbol is a phone of its own (convention 1).
 - FLEECE: WebMAUS iː, GA i (eng-US).
 - TRAP: WebMAUS æ, Bauer et al. ɛ (eng-NZ).
 
-A WebMAUS model's symbols for a variety's vowels (convention 3).
+A WebMAUS model's symbols for a variety's vowels (the WebMAUS symbol
+rule).
 
+- The status of a vowel comes from the description (literature). Which
+  WebMAUS label stands for that vowel is read from what the model writes
+  (derived).
 - The US, NZ and SC models write the variety's vowels with symbols of
   another variety (RP-style or Australian-style). These symbols are core,
   with the description's symbol in the note.
@@ -360,7 +364,7 @@ The final vowel of happy.
 - New Zealanders perceive happY and FLEECE as one phoneme.\
   *Bauer et al. 2007: 101*
 
-### Tense (convention 4)
+### Tense (the WebMAUS symbol rule)
 
 Tense = free.
 
@@ -390,7 +394,7 @@ BAS generic nasal vowels.
 - They are undescribed in every variety. The eng-GB nasal vowels of
   CELEX are a separate matter (see eng-GB, marginal).
 
-Three-part vowel labels (convention 5).
+Three-part vowel labels (convention 4).
 
 - AU `Ii:` (ɪiː) and NZ `i:@` (iːə) have three vowel parts.
 - Both are one phone, built as a diphthong: a label without spaces is
@@ -416,14 +420,7 @@ Three-part vowel labels (convention 5).
    pronouncing dictionary's introduction stating its notation would
    support the symbol; the relation itself rests on the descriptions.\
    *Mompean 2022: 246; McMahon 2020: 108*
-3. A WebMAUS model's symbol for a described vowel of the variety is
-   core; a symbol the model does not use for any described vowel is
-   undescribed.\
-   Rests on the labels the models write (corpus use), not on a
-   description: the same symbol (aɪ, uː …) is core in eng-SC and eng-US
-   and undescribed in eng-AU. A description of the BAS models' symbol
-   sets would make this a literature decision.
-4. Tense = free: long vowels and diphthongs tense, short checked vowels
+3. Tense = free: long vowels and diphthongs tense, short checked vowels
    lax; ə, ɚ, ɨ and ʉ empty.\
    McMahon names /i u ɑ ɔ/ tense for SSBE and GA; the extension to ɜː
    and the diphthongs rests on Wikipedia's free/checked division. For
@@ -431,7 +428,7 @@ Three-part vowel labels (convention 5).
    description classifying every vowel of each variety would make this
    a literature decision.\
    *McMahon 2020: 91-92*
-5. Labels with three vowel parts (`Ii:`, `i:@`) are one phone, a
+4. Labels with three vowel parts (`Ii:`, `i:@`) are one phone, a
    diphthong.\
    Follows the project's label convention (no spaces = one phone); no
    source describes these vowels.
@@ -577,7 +574,7 @@ From the literature.
 
 ### Conventions and open points
 
-Conventions: shared conventions 1, 2 and 4 apply.
+Conventions: shared conventions 1, 2 and 3 apply.
 
 Open.
 
@@ -656,7 +653,7 @@ Allophones.
   *Wikipedia: General American English*
 - l̩ m̩ n̩ ŋ̩: see Syllabic consonants.
 
-WebMAUS's RP-style symbols for GA vowels (convention 3).
+WebMAUS's RP-style symbols for GA vowels (the WebMAUS symbol rule).
 
 - iː uː ɒ ɔː əʊ: the US model's symbols for GA /i u ɑ ɔ oʊ/; core, joined
   to the GA symbols by symbol relations.
@@ -708,7 +705,7 @@ Nasal vowels ã õ ẽ.
 ### Tense
 
 - /i u ɑ ɔ/ tense, as McMahon names them for GA; the other free vowels
-  and diphthongs follow convention 4.\
+  and diphthongs follow convention 3.\
   *McMahon 2020: 92*
 - ɒ (the US model's LOT symbol) is tense in eng-US, lax in eng-GB:
   declared difference.
@@ -765,7 +762,7 @@ From documented sources.
 
 ### Conventions and open points
 
-Conventions: shared conventions 1, 3 and 4 apply.
+Conventions: shared conventions 1 and 3 apply; the WebMAUS symbol rule applies.
 
 Open.
 
@@ -879,7 +876,7 @@ Other labels.
 
 ### Conventions and open points
 
-Conventions: shared conventions 1, 3, 4 and 5 apply.
+Conventions: shared conventions 1, 3 and 4 apply; the WebMAUS symbol rule applies.
 
 Open.
 
@@ -912,7 +909,7 @@ Inventory.
   Australian English).\
   *Bauer et al. 2007: 98*
 
-The WebMAUS NZ symbols (convention 3).
+The WebMAUS NZ symbols (the WebMAUS symbol rule).
 
 - The NZ model writes NZE vowels with Australian-style symbols; these are
   core, Bauer et al.'s symbol in the note.
@@ -960,7 +957,7 @@ Allophones.
 
 - x: New Zealanders do not have an /x/ phoneme.\
   *Bauer et al. 2007: 97*
-- iːə (`i:@`, BAS example memorial): three-part label (convention 5).
+- iːə (`i:@`, BAS example memorial): three-part label (convention 4).
 - o (`o`, BAS example US sore): 2 labels in the clips; no NZE source
   describes it.
 - ʉ (`}`, BAS example Scottish pool): NZE has no short ʉ.
@@ -990,7 +987,7 @@ Allophones.
 
 ### Conventions and open points
 
-Conventions: shared conventions 1, 3, 4 and 5 apply.
+Conventions: shared conventions 1, 3 and 4 apply; the WebMAUS symbol rule applies.
 
 Open.
 
@@ -1053,7 +1050,7 @@ Scottish Vowel Length Rule.
   *McMahon 2020: 92*
 - Phones i and iː are both kept: the WebMAUS sc map writes both (derived).
 
-WebMAUS's RP-style symbols for SSE vowels (convention 3).
+WebMAUS's RP-style symbols for SSE vowels (the WebMAUS symbol rule).
 
 - æ ɑː ɒ ɔː ʊ uː eɪ aɪ əʊ aʊ ɔɪ: the canonical tier writes SSE vowels with
   RP-style symbols; core, the SSE counterpart in the note.
@@ -1109,13 +1106,13 @@ Lax and tense (literature).
 
 Conventions (no support in the literature yet).
 
-6. SSE vowel symbols follow Wikipedia (LOT = THOUGHT ɔ, FOOT = GOOSE ʉ).\
+5. SSE vowel symbols follow Wikipedia (LOT = THOUGHT ɔ, FOOT = GOOSE ʉ).\
    McMahon writes ɒ and u for the same vowels. The WebMAUS sc map has
    labels for both choices. A first-hand SSE description would make this
    a literature decision.\
    *McMahon 2020: 88-89, 103*
 
-Shared conventions 1, 3 and 4 apply.
+Shared conventions 1 and 3 apply; the WebMAUS symbol rule applies.
 
 Open.
 

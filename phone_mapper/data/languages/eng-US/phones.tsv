@@ -31,23 +31,23 @@ l̩	core			syllabic consonant in an unstressed syllable (Wikipedia, English phon
 m̩	core			syllabic consonant in an unstressed syllable (Wikipedia, English phonology: m n l and r can be a syllable nucleus); ARPAbet EL EM EN, MAUS
 n̩	core			syllabic consonant in an unstressed syllable (Wikipedia, English phonology: m n l and r can be a syllable nucleus); ARPAbet EL EM EN, MAUS
 ŋ̩	core			syllabic consonant in an unstressed syllable (Wikipedia, English phonology: m n l and r can be a syllable nucleus); ARPAbet EL EM EN, MAUS
-ɪ	core	lax		Hillenbrand 2003: 123 (bid); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+ɪ	core	lax		Hillenbrand 2003: 122 (vowel diagram; bid); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
 ɛ	core	lax		Hillenbrand 2003: 123 (bet); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
 æ	core	lax		Hillenbrand 2003: 123 (bat); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
 ʊ	core	lax		Hillenbrand 2003: 123 (book); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
-ʌ	core	lax		Hillenbrand 2003: 123 (but); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
-i	core	tense		Hillenbrand 2003 (beat); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+ʌ	core	lax		Hillenbrand 2003: 122 (vowel diagram; but); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+i	core	tense		Hillenbrand 2003: 122 (vowel diagram; beat); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
 u	core	tense		Hillenbrand 2003 (boot); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
 ɑ	core	tense		Hillenbrand 2003 (cot); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
 ɔ	core	tense		Hillenbrand 2003 (caught); kept distinct from ɑ in southern Michigan, merged in many other regions (cot–caught; Ladefoged 1999) Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
 eɪ	core	tense		Hillenbrand 2003 (bait); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
 oʊ	core	tense		Hillenbrand 2003 (boat); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
 e	core	tense		close-mid front vowel: Hillenbrand 2003 writes /e/ for bait (FACE; Ladefoged /eɪ/); the BAS eng-US map describes MAUS e as the vowel of US bear; never in Common Voice US-model clips. Tense = free (as eng-GB)
-aɪ	core	tense		Hillenbrand 2003 (bite); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
-aʊ	core	tense		Hillenbrand 2003 (bout); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
-ɔɪ	core	tense		Hillenbrand 2003 (boy); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
-ɝ	core	tense		Hillenbrand 2003 (bird); stressed r-coloured vowel (ARPAbet ER, MAUS 3`) Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
-ə	core			Hillenbrand 2003: transcriptions (about); tense empty
+aɪ	core	tense		Hillenbrand 2003: 122 (diphthong diagram; bite); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+aʊ	core	tense		Hillenbrand 2003: 122 (diphthong diagram; bout); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+ɔɪ	core	tense		Hillenbrand 2003: 122 (diphthong diagram; boy); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+ɝ	core	tense		Hillenbrand 2003: 122 (vowel diagram; bird); stressed r-coloured vowel (ARPAbet ER, MAUS 3`) Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
+ə	core			unstressed vowel (about); tense empty
 ɚ	core			Hillenbrand 2003: transcriptions (traveler, stronger); unstressed r-coloured schwa (CMUdict ER0; the ARPAbet table has no r-coloured schwa label; MAUS @`, added for unstressed 3`); tense empty
 iː	core	tense		MAUS eng-US symbol for GA /i/; MAUS eng-US writes this GA vowel with an RP-style symbol; both kept, as the sources write them (convention 1); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
 uː	core	tense		MAUS eng-US symbol for GA /u/; MAUS eng-US writes this GA vowel with an RP-style symbol; both kept, as the sources write them (convention 1); Tense = free (as eng-GB): checked short vowels lax, long vowels and diphthongs tense; McMahon 2020: 92 (GA: /i u ɑ ɔ/ tense)
