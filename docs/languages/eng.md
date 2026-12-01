@@ -87,7 +87,7 @@ Systemic differences: /x/ and /ʍ/.
 | phone | eng-GB | eng-US | eng-AU | eng-NZ | eng-SC |
 | --- | --- | --- | --- | --- | --- |
 | x | marginal | marginal | undescribed | undescribed | core |
-| ʍ | (no label) | marginal | undescribed | marginal | marginal |
+| ʍ | (no label) | marginal | undescribed | marginal | core |
 
 ### r: one sound, written ɹ (literature)
 
@@ -108,7 +108,7 @@ Consequence for the labels.
   for English both are corrected to ɹ (literature, the descriptions
   above).
 - In SSE /r/ is often a tap between vowels; no WebMAUS Scottish label
-  writes the tap (open 10).\
+  writes the tap (open 9).\
   *McMahon 2020: 106*
 
 ### Syllabic consonants (literature)
@@ -151,8 +151,8 @@ Glottal stop [ʔ], mostly for /t/.
 - General American: /t/ as [ʔ] after a vowel or liquid, before a
   syllabic n or a consonant.\
   *Wikipedia: General American English*
-- Status: core in eng-GB, eng-US, eng-AU, eng-NZ; undescribed in eng-SC
-  (open 9).
+- Status: core in eng-GB, eng-US, eng-AU, eng-NZ; marginal in eng-SC
+  (colloquial allophone of /t/; see eng-SC).
 
 Flap [ɾ] of /t d/.
 
@@ -1007,20 +1007,23 @@ Open.
 
 ## eng-SC
 
-Scottish Standard English (SSE). No JIPA illustration exists. The
-statuses rest on Wikipedia's description, which cites Wells 1982
-(second-hand); McMahon 2020 is used to check it. 73 phones (3 pause and
-noise markers): the WebMAUS sc map.\
-*Wikipedia: Scottish English, citing Wells 1982: 399 ff. (second-hand);
-McMahon 2020: 88-89, 102-104*
+Scottish Standard English (SSE). No JIPA illustration exists. The main
+source is McMahon 2020, which uses SSE as a reference accent; the vowel
+inventory and symbols follow Wikipedia's description, which cites Wells
+1982 (second-hand). 73 phones (3 pause and noise markers): the WebMAUS sc
+map.\
+*McMahon 2020: 88-89, 92, 101-104; Wikipedia: Scottish English, citing
+Wells 1982: 399 ff. (second-hand)*
 
-### Phones: core (literature, second-hand)
+### Phones: core (literature)
 
 Inventory.
 
-- Consonants: the shared set and /x/ (loch).\
-  *Wikipedia: Scottish English; McMahon 2020: 102*
-- Vowels: /ɪ ɛ a ʌ ɔ ʉ i e o ə/ and the diphthongs ae (ʌi), ʌʉ, oe.\
+- Consonants: the shared set, /x/ (loch – lock) and /ʍ/ (which –
+  witch).\
+  *McMahon 2020: 101-102; Wikipedia: Scottish English*
+- Vowels: /ɪ ɛ a ʌ ɔ ʉ i e o ə/ and the diphthongs ae (ʌi), ʌʉ, oe
+  (second-hand).\
   *Wikipedia: Scottish English*
 
 Mergers (literature, first-hand).
@@ -1041,8 +1044,6 @@ No centring diphthongs, no NURSE vowel.
   *McMahon 2020: 103*
 - SSE typically lacks the NURSE vowel, with [ɹ] instead.\
   *McMahon 2020: 103*
-- fern, fir and fur are kept apart.\
-  *Wikipedia: Scottish English*
 - For many speakers KIT and STRUT neutralise before /r/ (fir = fur).\
   *McMahon 2020: 95*
 
@@ -1061,12 +1062,11 @@ WebMAUS's RP-style symbols for SSE vowels (convention 3).
 
 ### Phones: marginal
 
-ʍ.
+ʔ: colloquial.
 
-- Voiceless w in some conservative Scottish accents (which – witch).\
-  *Wikipedia: English phonology*
-- McMahon lists SSE among the accents with a /w/–/ʍ/ contrast (open 11).\
-  *McMahon 2020: 102, 108*
+- In colloquial speech the glottal stop may be an allophone of /t/
+  after a vowel (butter [ˈbʌʔər]).\
+  *Wikipedia: Scottish English*
 
 ### Phones: undescribed
 
@@ -1082,16 +1082,17 @@ Other labels.
 - u (`u`, BAS example English soon): never in the clips; the model writes
   GOOSE `uː`.
 - Nasal vowels ã ẽ ɛ̃ õ ɔ̃ ə̃; `@~` (ə̃) occurs 610 times in the clips.
-- ʔ: see open 9.
 
 ### Tense
 
-- Declared differences with eng-GB: e tense (FACE), ʊ tense (FOOT =
-  GOOSE), ɑː and ɔː lax (the model's symbols for the short a and ɔ).
-- McMahon defines only the three vowels that never lengthen (KIT, DRESS,
-  STRUT) as lax in SSE; the data also has a, ɔ, æ, ɒ, ɑː and ɔː lax (open
-  12).\
+Lax and tense (literature).
+
+- Only KIT, DRESS and STRUT (ɪ ɛ ʌ) are lax: the three vowels that never
+  lengthen. All other vowels are tense: the Scottish Vowel Length Rule
+  lengthens them.\
   *McMahon 2020: 92*
+- Declared differences with eng-GB: e tense (FACE), ʊ tense (FOOT =
+  GOOSE), æ and ɒ tense (the model's symbols for SSE a and ɔ).
 
 ### Relations
 
@@ -1118,19 +1119,13 @@ Shared conventions 1, 3 and 4 apply.
 
 Open.
 
-9. ʔ is undescribed, but the description in use mentions [ʔ] as an
-   allophone of /t/ after a vowel in colloquial speech; the status needs
-   revision (marginal or core).\
-   *Wikipedia: Scottish English*
-10. SSE /r/ is often a tap between vowels; WebMAUS sc writes `r`, mapped
+9. SSE /r/ is often a tap between vowels; WebMAUS sc writes `r`, mapped
    to ɹ.\
    *McMahon 2020: 106*
-11. ʍ: marginal (Wikipedia) or core (McMahon's /w/–/ʍ/ contrast).
-12. Tense: the SSE classification (McMahon 2020: 92) against the
-    declared values.
-13. The statuses rest on second-hand evidence. To consult: Wells 1982
-    (vol. 2, Scotland) and a first-hand phonological description of SSE.
-14. No syllabic consonants or flap: the WebMAUS sc map has no labels for
+10. The vowel inventory and its symbols rest on second-hand evidence
+    (Wikipedia, citing Wells 1982). A first-hand phonological
+    description of SSE vowels would confirm them.
+11. No syllabic consonants or flap: the WebMAUS sc map has no labels for
     them.
 
 ### Alphabets
