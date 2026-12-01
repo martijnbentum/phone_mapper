@@ -192,7 +192,8 @@ German uses a tense/lax distinction; the `tense` column follows Wiese.
   *Wiese 2010: 50*
 - a and aː: no value. They differ only in duration.\
   *Kroos et al. 1997: 18; Wiese 2010: 37-38*
-- ɛː: no value; the sources point both ways (open 1).
+- ɛː: no value; the sources point both ways: a long ɛ (Wiese 2010: 48),
+  merged with tense eː for many speakers (Duden 2023: 67).
 - ə ɐ ɐ̯: no value; no description classifies the reduced vowels.
 - Loan and nasal vowels: no value; no description classifies them.
 
@@ -325,7 +326,7 @@ Not mapped (reported).
 
 - œː ẽ əʊ θ ð ɒ ʎ.
 
-### WebMAUS to CELEX (conditional, open 2)
+### WebMAUS to CELEX (conditional, open 1)
 
 Affricates.
 
@@ -340,7 +341,7 @@ Affricates.
 - `eɪ` -> `ɛɪ`: the loan diphthong (derived).\
   *Wiese 2010: 53*
 
-### CELEX to WebMAUS (conditional, open 2)
+### CELEX to WebMAUS (conditional, open 1)
 
 Splits: one CELEX phone, several WebMAUS phones by context.
 Stored with the condition written out; not applied yet. Only the
@@ -433,15 +434,9 @@ From German Wiktionary.
 
 ### Open
 
-1. Tense of ɛː.\
-   Wiese describes it as a long ɛ (lax); the regional merger with eː
-   points to tense.\
-   *Wiese 2010: 48; Duden 2023: 67*
-2. The conditional relations: the r, x/ç and tense-vowel splits, and the
+1. The conditional relations: the r, x/ç and tense-vowel splits, and the
    affricate joins within a syllable.
-3. Status of the CELEX loan vowels ɔɪ and ɑ: undescribed until a German
-   description lists them as loan vowels.
-4. The cover `r` leaves its place features open with the value also
+2. The cover `r` leaves its place features open with the value also
    used for "does not apply"; a search by feature does not find it.
 
 ## Alphabets
@@ -472,7 +467,8 @@ Symbols written differently from the guide.
 Loan symbols.
 
 - The loan diphthongs `aI aU` (DISC `2 6`) are variants of the native
-  ones (convention 1).
+  ones (convention 1). The pronouncing dictionary names only [eɪ] and
+  [əʊ] among the English diphthongs that German adapts (Duden 2023: 81).
 - About 50 word forms carry the English-loan vowels æ ɑ ɑː ɔː ɜː ʌ eɪ
   ɔɪ.
 - The nasal vowels keep the guide's IPA (Détente, Affront, Bassin,
