@@ -7,6 +7,7 @@
     nld.celex_disc.to_ipa('K')      # 'ɛi'
     nld.webmaus_sampa.table()       # {label: ipa}
     nld.phones['ɛi'].features
+    nld.phones['ɛi'].scales         # height, backness per part
 
 0.1 module tables (celex_disc, maus, cgn, ...) and the names below stay
 unchanged until every language is in 0.2; then they are removed in one
@@ -34,6 +35,7 @@ from .library import IPALibrary, ipa_library
 from .mapping import Alphabet, Mapping
 from .phone import Adaptation, Phone
 from .report import report
+from .scales import Scales
 
 __all__ = [
     # 0.2
@@ -45,6 +47,7 @@ __all__ = [
     'Language',
     'Mapping',
     'Phone',
+    'Scales',
     'ipa_library',
     'language',
     'report',

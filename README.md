@@ -27,6 +27,8 @@ nld = language('nld')                        # nld deu eng-GB eng-US eng-AU
                                              # eng-NZ eng-SC fra ita spa
 nld.celex_disc.to_ipa('K')                   # 'ɛi'
 nld.example('ɦ')                             # Example('had', '[ɦ] ɑ t')
+nld.phones['ɛi'].features                    # binary features (Hayes)
+nld.phones['ɛi'].scales                      # height, backness per part
 nld.example('ɦ').in_alphabet('webmaus_sampa')  # 'h A t'
 
 deu = language('deu')

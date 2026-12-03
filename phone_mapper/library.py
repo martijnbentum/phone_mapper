@@ -14,8 +14,10 @@ The library is built from parts, read from phone_mapper/data/library/:
 A label is split into segments: a base (an affricate with tie bar is one
 base) followed by its diacritics. One segment gives a consonant or vowel
 phone: the base's descriptors changed by its diacritics. Two or more
-vowel segments give a diphthong, whose features come from its first part
-(as in phraser). Anything else is not a library phone.
+vowel segments give a diphthong: its binary features come from its first
+part (as in phraser), and its parts (Phone.parts) keep every component,
+so the scalar view (Phone.scales) holds each part. Anything else is not a
+library phone.
 
 The library knows no languages: language-specific facts (tense,
 covers, notes) belong to a language subset (phone_mapper.language). Only
@@ -28,18 +30,13 @@ import unicodedata
 from functools import lru_cache
 from pathlib import Path
 
-from .features import consonant_features, vowel_features
+from .features import DESCRIPTOR_VALUES, derive_features
 from .phone import Phone
 
 DIRECTORY = Path(__file__).parent / 'data' / 'library'
 CONSONANT_DESCRIPTORS = ('place', 'manner', 'voicing')
 VOWEL_DESCRIPTORS = ('height', 'backness', 'rounding')
-ALLOWED = {
-    'voicing': ('voiced', 'voiceless'),
-    'height': ('close', 'near-close', 'close-mid', 'mid', 'open-mid',
-        'near-open', 'open'),
-    'backness': ('front', 'central', 'back'),
-    'rounding': ('rounded', 'unrounded'),
+ALLOWED = dict(DESCRIPTOR_VALUES, **{
     'length': ('long', 'short'),
     'nasality': ('nasal', 'oral'),
     'palatalized': ('yes', 'no'),
@@ -47,34 +44,12 @@ ALLOWED = {
     'rhotic': ('yes', 'no'),
     'optional': ('yes', 'no'),
     'aspirated': ('yes', 'no'),
-}
+})
 APPLIES_TO = ('consonant', 'vowel', 'any')
 TIE_BAR = '͡'
 # letters that are a base plus a mark but have no Unicode decomposition:
 # read as their parts (ɚ is ə + rhotacized ˞)
 COMPOSED = {'ɚ': 'ə˞', 'ɝ': 'ɜ˞'}
-PALATAL = {'dorsal': '+', 'high': '+', 'low': '-', 'front': '+', 'back': '-'}
-
-
-def derive_features(category, d):
-    '''Return Features for one phone from its category and descriptors.'''
-    if category == 'non-speech': return None
-    if category == 'consonant':
-        features = consonant_features(d['place'], d['manner'],
-            d['voicing'] == 'voiced')
-        changes = {}
-        if d.get('length') == 'long': changes['long'] = '+'
-        if d.get('palatalized') == 'yes': changes.update(PALATAL)
-        if d.get('syllabic') == 'yes': changes['syllabic'] = '+'
-        if d.get('nasality') == 'nasal': changes['nasal'] = '+'
-        if d.get('aspirated') == 'yes': changes['spread_glottis'] = '+'
-        return features.override(changes) if changes else features
-    features = vowel_features(d['height'], d['backness'],
-        d['rounding'] == 'rounded', d.get('length') == 'long',
-        False, d.get('nasality') == 'nasal')
-    changes = {'tense': '0'}  # set by the language
-    if d.get('syllabic') == 'no': changes['syllabic'] = '-'
-    return features.override(changes)
 
 
 def nfc(text):
@@ -192,10 +167,11 @@ class IPALibrary:
             m = f'{label!r}: a sequence that is not a diphthong'
             raise ValueError(m)
         descriptors = dict(parts[0][1])
-        descriptors['components'] = ' '.join(nfc(b + m)
-            for b, m in segments)
+        components = [nfc(b + m) for b, m in segments]
+        descriptors['components'] = ' '.join(components)
         return Phone(label, 'diphthong', descriptors,
-            derive_features('diphthong', descriptors))
+            derive_features('diphthong', descriptors),
+            parts=tuple(self.phone(c) for c in components))
 
     def _segment(self, label, base, marks):
         '''Return (category, descriptors) for one base plus its marks.'''

@@ -9,8 +9,9 @@ the structure they share.
 
 The model has four levels.
 
-- **Library**: IPA phones, language-neutral, with descriptors and
-  features (`IPALibrary`, `ipa_library()`).
+- **Library**: IPA phones, language-neutral, with descriptors and two
+  views of them, binary features and scales (`IPALibrary`,
+  `ipa_library()`).
 - **Languages**: the phones a language uses, with the language's
   refinements (`Language`, `language(id)`).
 - **Alphabets**: one per source and notation, per language; each maps
@@ -25,7 +26,7 @@ Terms.
 | language | ISO 639-3 code, plus a region for a variety | `nld`, `eng-GB` |
 | alphabet | one source's labels in one notation, for one language | `nld.celex_disc`, `nld.webmaus_ipa` |
 | label | a string in one alphabet, as it appears in the data | DISC `K` |
-| phone | named by its IPA label, with descriptors and features | `ɛi` |
+| phone | named by its IPA label, with descriptors, features and scales | `ɛi` |
 | mapping | label -> phone(s) in one alphabet, with a kind and a reason | DISC `K` -> `ɛi` |
 | relation | phones of one source -> phones of another, with a kind | WebMAUS `ʁ` -> CELEX `r` |
 | example | a word with its transcription in the language's phones | had [ɦ] ɑ t |
@@ -103,8 +104,9 @@ The segments decide the category.
 
 - One segment: a consonant or a vowel. Its descriptors are those of the
   base, changed by its diacritics.
-- Two or more vowel segments: a diphthong. Its descriptors and features
-  come from its first part; the descriptor `components` lists all parts.
+- Two or more vowel segments: a diphthong. Its descriptors and binary
+  features come from its first part; `Phone.parts` holds every part as a
+  phone, and the descriptor `components` lists them.
 - Any other sequence is not a library phone (`ValueError`).
 
 Diacritics.
@@ -158,6 +160,34 @@ Features are derived from the descriptors, never stored.
 - Non-speech labels have no features.
 - Library vowels have tense `0`: tenseness is set by each language (see
   [Tense](#tense)).
+
+### Scales
+
+The second view of the descriptors: `Phone.scales`.
+
+The binary features fold the seven vowel heights into high and low, and
+give a diphthong the features of its first part. Phones that differ in
+their descriptors can then have identical features (Italian `e` and `ɛ`;
+German `aɪ` and `aʊ`). The scales keep what the descriptors say.
+
+| category | values |
+| --- | --- |
+| vowel | height 1-7, backness 1-3, round, long, nasal, rhotic, syllabic |
+| consonant | place, manner, voicing (named values), long, nasal, syllabic, aspirated |
+| diphthong | no values of its own; `parts` holds the scales of each part |
+
+- Height: close 1, near-close 2, close-mid 3, mid 4, open-mid 5,
+  near-open 6, open 7.
+- Backness: front 1, central 2, back 3.
+- A value the language leaves open is `None` (see [Covers](#covers)).
+- Tense is not a scale: it is each language's classification and stays
+  in the binary features (see [Tense](#tense)).
+- `Scales.differs()` names the values that differ; for diphthongs, per
+  part.
+- Non-speech labels have no scales.
+
+Use the binary features for natural classes and rules; use the scales
+for phonetic comparison (vowel height and backness as ordinal values).
 
 ### Feature values of symbols
 
@@ -260,6 +290,9 @@ Tenseness is the language's classification, not the symbol's.
 A cover is a phone whose language leaves some features open.
 
 - The `unspecified` column names the features; they are set to `0`.
+- The descriptors those features follow from are open too (`None` in
+  `descriptors` and `scales`): Dutch `r` has no place and no manner,
+  Dutch `x` no place. `base.descriptors` keeps the symbol's values.
 - Example: Dutch `r` has its place features unspecified, since every
   Dutch source writes one r for any r (see
   [Dutch, covers](languages/nld.md#covers-derived-r-x-ɣ)).
@@ -271,6 +304,12 @@ A language may use a symbol with a different feature value.
 
 - Recorded in `languages/<id>/feature_adaptations.tsv`, columns ipa,
   feature, value, source, reason; one row per phone and feature.
+- A row names a feature (value `+`, `-` or `0`) or a descriptor (place,
+  manner, voicing, height, backness, rounding, with one of its values).
+- A descriptor adaptation changes the descriptors, and the features are
+  derived again from them; feature adaptations apply after that.\
+  Example: Spanish `β ð ɣ` manner approximant (see
+  [Spanish](languages/spa.md)).
 - Source and reason are required.
 - The language phone's features are the library features with the
   adaptations applied.
@@ -524,7 +563,8 @@ Across languages.
    A label without spaces is one phone; two vowels in one label are a
    diphthong (`ɛi`), written as the sources do, without a non-syllabic
    mark; a hiatus is two labels (`e i`).
-2. A diphthong takes its descriptors and features from its first part.
+2. A diphthong takes its descriptors and binary features from its first
+   part; its scales hold every part.
 3. `ʳ` is a library exception (`ɹ`, optional yes) and its role is
    marker.\
    It keeps a source's distinction; its meaning is a relation.
@@ -539,30 +579,34 @@ Across languages.
 
 1. Unspecified against not applicable.\
    A cover sets its open features to `0`, the value also used for "does
-   not apply" (anterior of a labial), so the data cannot tell the two
-   apart.
-2. Covers keep the library descriptors.\
-   Dutch `r` has its place features open but the descriptor alveolar
-   trill; searching by descriptor finds it, searching by an open feature
-   does not.
-3. A cover per source.\
+   not apply" (anterior of a labial), so the binary features cannot tell
+   the two apart. The scales can: an open value is `None`.
+2. A cover per source.\
    A source that writes uvular and alveolar r apart would need `ʀ`, `r`
    and a cover r in one language, two of them named `r`; the model
    cannot hold that.
-4. Stage 2 of the relations.\
+3. Stage 2 of the relations.\
    Conditions are free text; a machine-readable form (before or after a
    phone class, within a syllable, at a word boundary) and their
    execution are not built. Conditions across words (linking r) lie
    outside what a label sequence shows.
-5. Relations for `nld`, `eng-AU`, `eng-NZ`, `eng-SC` and `fra`, `spa` are
+4. Relations for `nld`, `eng-AU`, `eng-NZ`, `eng-SC` and `fra`, `spa` are
    not built.
-6. A feature for rhotic.\
-   Without it `ɚ` has the features of `ə`.
-7. `ɐ` low + (from the height rule for near-open vowels); PanPhon gives
-   low -. With low -, `ɐ` and `ə` would get identical features.
-8. Labels with three vowel parts (English `ɪiː`) are built as
+5. A feature for rhotic.\
+   Without it `ɚ` has the features of `ə`; the scales tell them apart
+   (rhotic).
+6. `ɐ` low + (from the height rule for near-open vowels); PanPhon gives
+   low -. With low -, `ɐ` and `ə` would get identical features; the
+   scales give `ɐ` height 6 and `ə` height 4 either way.
+7. Labels with three vowel parts (English `ɪiː`) are built as
    diphthongs; whether they need a category of their own is open.
-9. Feature adaptations: whether phones without a difference get a row,
+8. Feature adaptations: whether phones without a difference get a row,
    and whether tense moves into the adaptations file.
-10. The compatibility layer is to be removed in one release once every
-    language of the 0.1 tables is in the language data.
+9. The compatibility layer is to be removed in one release once every
+   language of the 0.1 tables is in the language data.
+10. Scales still to add.\
+    Consonant place and manner are named values, not yet ordinal;
+    backness has three values (the IPA chart also has near-front and
+    near-back); the scales give the symbol's values, with no
+    per-language vowel qualities yet (a broad transcription's symbol is
+    an approximation of the vowel).

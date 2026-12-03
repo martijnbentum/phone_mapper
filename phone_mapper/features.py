@@ -141,6 +141,42 @@ class Features:
         return Features(values)
 
 
+# descriptor values (the articulatory descriptions features derive from)
+PLACES = ('bilabial', 'labiodental', 'dental', 'alveolar', 'postalveolar',
+    'retroflex', 'alveolo-palatal', 'palatal', 'labial-palatal',
+    'labial-velar', 'velar', 'uvular', 'glottal')
+MANNERS = ('plosive', 'affricate', 'fricative', 'nasal', 'tap', 'trill',
+    'approximant', 'lateral-approximant')
+HEIGHTS = ('close', 'near-close', 'close-mid', 'mid', 'open-mid',
+    'near-open', 'open')
+BACKNESSES = ('front', 'central', 'back')
+DESCRIPTOR_VALUES = {
+    'place': PLACES,
+    'manner': MANNERS,
+    'voicing': ('voiced', 'voiceless'),
+    'height': HEIGHTS,
+    'backness': BACKNESSES,
+    'rounding': ('rounded', 'unrounded'),
+}
+# the descriptor a feature follows from: a cover that leaves the feature
+# open leaves the descriptor open too (docs/design.md, Covers)
+COVERED_DESCRIPTOR = {
+    'consonant': {
+        'labial': 'place', 'round': 'place', 'labiodental': 'place',
+        'coronal': 'place', 'anterior': 'place', 'distributed': 'place',
+        'dorsal': 'place', 'high': 'place', 'low': 'place',
+        'front': 'place', 'back': 'place',
+        'continuant': 'manner', 'delayed_release': 'manner',
+        'approximant': 'manner', 'lateral': 'manner', 'tap': 'manner',
+        'trill': 'manner',
+        'voice': 'voicing'},
+    'vowel': {
+        'high': 'height', 'low': 'height',
+        'front': 'backness', 'back': 'backness',
+        'labial': 'rounding', 'round': 'rounding'},
+}
+PALATAL = {'dorsal': '+', 'high': '+', 'low': '-', 'front': '+', 'back': '-'}
+
 # approximants at these places are glides (consonantal -): j w ɥ, ʋ
 # (as PanPhon) and ɹ (no radical obstruction, Chomsky & Halle 1968: 302;
 # Hayes's chart and PanPhon agree)
@@ -231,3 +267,24 @@ def vowel_features(height, backness, rounded, long, tense, nasal):
     if backness == 'back': f['back'] = '+'
     if tense: f['tense'] = '+'
     return Features(f)
+
+
+def derive_features(category, d):
+    '''Return Features for one phone from its category and descriptors.'''
+    if category == 'non-speech': return None
+    if category == 'consonant':
+        features = consonant_features(d['place'], d['manner'],
+            d['voicing'] == 'voiced')
+        changes = {}
+        if d.get('length') == 'long': changes['long'] = '+'
+        if d.get('palatalized') == 'yes': changes.update(PALATAL)
+        if d.get('syllabic') == 'yes': changes['syllabic'] = '+'
+        if d.get('nasality') == 'nasal': changes['nasal'] = '+'
+        if d.get('aspirated') == 'yes': changes['spread_glottis'] = '+'
+        return features.override(changes) if changes else features
+    features = vowel_features(d['height'], d['backness'],
+        d['rounding'] == 'rounded', d.get('length') == 'long',
+        False, d.get('nasality') == 'nasal')
+    changes = {'tense': '0'}  # set by the language
+    if d.get('syllabic') == 'no': changes['syllabic'] = '-'
+    return features.override(changes)

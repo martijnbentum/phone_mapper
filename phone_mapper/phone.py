@@ -7,9 +7,17 @@ reference to the library phone (base) and adds language refinements
 (tense, status, unspecified features, feature adaptations, notes). Its features are the
 library features with those refinements applied; base.features gives the
 textbook IPA features.
+
+A phone has two views (docs/design.md, Views): features, the binary
+features, and scales, the scalar view of its descriptors (height and
+backness as numbers, one set of values per diphthong part).
 '''
 from dataclasses import dataclass, field
 from types import MappingProxyType
+
+from .features import (COVERED_DESCRIPTOR, DESCRIPTOR_VALUES, FEATURES,
+    VALUES, derive_features)
+from .scales import derive_scales
 
 CATEGORIES = ('consonant', 'vowel', 'diphthong', 'non-speech')
 STATUSES = ('core', 'marginal', 'undescribed')
@@ -17,18 +25,32 @@ STATUSES = ('core', 'marginal', 'undescribed')
 
 @dataclass(frozen=True)
 class Adaptation:
-    '''How a language uses a symbol differently: one feature value, with
-    its source and reason (languages/<id>/feature_adaptations.tsv).'''
+    '''How a language uses a symbol differently: one feature value (+ - 0)
+    or one descriptor value (manner approximant), with its source and
+    reason (languages/<id>/feature_adaptations.tsv). A descriptor
+    adaptation changes the descriptors; the features are derived again
+    from them.'''
     feature: str
     value: str
     source: str
     reason: str
 
     def __post_init__(self):
-        if self.value not in ('+', '-', '0'):
+        if self.feature in FEATURES: allowed = VALUES
+        elif self.feature in DESCRIPTOR_VALUES:
+            allowed = DESCRIPTOR_VALUES[self.feature]
+        else:
+            m = f'unknown feature or descriptor {self.feature!r}'
+            raise ValueError(m)
+        if self.value not in allowed:
             raise ValueError(f'{self.feature}: value {self.value!r}')
         if not (self.source and self.reason):
             raise ValueError(f'{self.feature}: source and reason required')
+
+    @property
+    def is_descriptor(self):
+        '''True if the adaptation changes a descriptor, not a feature.'''
+        return self.feature in DESCRIPTOR_VALUES
 
 
 def _frozen(mapping):
@@ -46,6 +68,7 @@ class Phone:
     base            for a language phone: the library Phone it refines
     refinements     language refinements: tense, status, unspecified,
                     adaptations, note
+    parts           for a diphthong: the library Phones of its parts
     '''
     ipa: str
     category: str
@@ -54,6 +77,7 @@ class Phone:
     language: str = None
     base: 'Phone' = None
     refinements: MappingProxyType = field(default_factory=dict)
+    parts: tuple = ()
 
     def __post_init__(self):
         if self.category not in CATEGORIES:
@@ -71,6 +95,12 @@ class Phone:
     def __repr__(self):
         where = '' if self.language is None else f', language={self.language!r}'
         return f'Phone({self.ipa!r}, {self.category!r}{where})'
+
+    @property
+    def scales(self):
+        '''The scalar view (Scales): height and backness as numbers, one
+        set of values per diphthong part; None for non-speech labels.'''
+        return derive_scales(self.category, self.descriptors, self.parts)
 
     @property
     def is_library_phone(self):
@@ -107,7 +137,22 @@ class Phone:
         '''
         if not self.is_library_phone:
             raise ValueError(f'{self!r} is already a language phone')
+        adaptations = tuple(adaptations)
+        names = [a.feature for a in adaptations]
+        if len(set(names)) != len(names):
+            raise ValueError(f'{self.ipa!r}: a feature adapted twice')
+        if adaptations and self.features is None:
+            raise ValueError(f'{self.ipa!r}: no features to adapt')
+        descriptors = dict(self.descriptors)
         features = self.features
+        moved = {a.feature: a.value for a in adaptations if a.is_descriptor}
+        for name in moved:
+            if name not in descriptors:
+                m = f'{self.ipa!r}: a {self.category} has no {name}'
+                raise ValueError(m)
+        if moved:
+            descriptors.update(moved)
+            features = derive_features(self.category, descriptors)
         if tense:
             if tense not in ('tense', 'lax'):
                 raise ValueError(f'{self.ipa!r}: tense {tense!r}')
@@ -118,22 +163,19 @@ class Phone:
                 {'tense': '+' if tense == 'tense' else '-'})
         if features is not None and unspecified:
             features = features.unspecify(unspecified)
+            covered = COVERED_DESCRIPTOR.get(self.category, {})
+            for name in unspecified:
+                if name in covered: descriptors[covered[name]] = None
         if status and status not in STATUSES:
             raise ValueError(f'{self.ipa!r}: status {status!r}')
-        adaptations = tuple(adaptations)
-        names = [a.feature for a in adaptations]
-        if len(set(names)) != len(names):
-            raise ValueError(f'{self.ipa!r}: a feature adapted twice')
-        if features is not None and adaptations:
-            features = features.override({a.feature: a.value
-                for a in adaptations})
-        elif adaptations:
-            raise ValueError(f'{self.ipa!r}: no features to adapt')
+        changes = {a.feature: a.value for a in adaptations
+            if not a.is_descriptor}
+        if changes: features = features.override(changes)
         refinements = {}
         if tense: refinements['tense'] = tense
         if unspecified: refinements['unspecified'] = tuple(unspecified)
         if status: refinements['status'] = status
         if adaptations: refinements['adaptations'] = adaptations
         if note: refinements['note'] = note
-        return Phone(self.ipa, self.category, self.descriptors, features,
-            language, self, refinements)
+        return Phone(self.ipa, self.category, descriptors, features,
+            language, self, refinements, self.parts)

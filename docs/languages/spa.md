@@ -206,7 +206,8 @@ The library symbols β ð ɣ are fricatives; Spanish has approximants.
 
 Feature adaptation (`feature_adaptations.tsv`).
 
-- For Spanish, β ð ɣ are sonorant + and approximant +.
+- For Spanish, β ð ɣ have manner approximant; their features are
+  derived from it: sonorant + and approximant +.
 - In Hayes's feature set every approximant is sonorant + and
   approximant +.\
   *Hayes 2009 (feature chart)*

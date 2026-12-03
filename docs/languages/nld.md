@@ -279,8 +279,8 @@ Transcriptions.
 ### Open
 
 1. The covers `r`, `x`, `ɣ`: an unspecified feature has the same value
-   as a feature that does not apply, so the data cannot tell them apart;
-   the covers keep the library descriptors (alveolar trill, velar). A
+   as a feature that does not apply, so the binary features cannot tell
+   them apart (the scales can: open values are `None`). A
    source writing uvular and alveolar r apart would need both and a
    cover in one language; the model cannot hold that yet.
 2. WebMAUS `9:` -> `øː` (see WebMAUS eu): revisit if a use needs the

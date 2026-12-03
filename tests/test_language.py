@@ -180,7 +180,10 @@ def test_dutch_dorsal_fricatives_are_covers():
         assert phone.features['dorsal'] == '+'
         assert all(phone.features[n] == '0' for n in ('high', 'front', 'back'))
         assert phone.base.features['high'] == '+'  # the library x ɣ are velar
-        assert phone.descriptors['place'] == 'velar'
+        # the cover leaves the place descriptor open too
+        assert phone.descriptors['place'] is None
+        assert phone.base.descriptors['place'] == 'velar'
+        assert phone.scales['place'] is None
     assert NLD.celex_disc.to_ipa('x') == 'x'
 
 
