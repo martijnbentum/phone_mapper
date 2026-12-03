@@ -1,8 +1,10 @@
 '''Distinctive features: the feature definitions and a phone's values.
 
 A Feature is the definition of one binary feature, shared by all phones.
-FEATURES holds the full ordered set (Hayes-style, 25 features, as used by
-phraser); FEATURE_ORDER is the fixed positional order of feature vectors.
+FEATURES holds the full ordered set (Hayes 2009, 27 features: the 25 first
+ported from phraser, then tap and trill from Hayes's chart, appended so
+that positions 0-24 keep their meaning); FEATURE_ORDER is the fixed
+positional order of feature vectors.
 
 Features holds the values of all features for one phone: '+', '-' or '0'
 (not applicable, or left unspecified). Features objects are immutable;
@@ -53,6 +55,8 @@ FEATURES = {feature.name: feature for feature in (
     Feature('front', 'place: dorsal', 'tongue body fronted'),
     Feature('back', 'place: dorsal', 'tongue body retracted'),
     Feature('tense', 'place: dorsal', 'tense (peripheral) vowel'),
+    Feature('tap', 'manner', 'one brief closure (tap, flap)'),
+    Feature('trill', 'manner', 'repeated closures (trill)'),
 )}
 FEATURE_ORDER = tuple(FEATURES)
 
@@ -194,6 +198,9 @@ def consonant_features(place, manner, voiced):
     if manner in ('fricative', 'affricate') and strident_place:
         f['strident'] = '+'
     if manner == 'lateral-approximant': f['lateral'] = '+'
+    # tap and trill as Hayes's chart: + for the manner, - for all others
+    if manner == 'tap': f['tap'] = '+'
+    if manner == 'trill': f['trill'] = '+'
     if place in DORSAL_PLACES:
         f['dorsal'] = '+'
         high = place in ('velar', 'palatal', 'labial-velar', 'labial-palatal',

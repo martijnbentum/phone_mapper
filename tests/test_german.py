@@ -89,6 +89,8 @@ def test_german_examples():
 
 
 def test_german_r_adaptation():
-    # ʁ sonorant + (Wiese 2010: 72): same features as ʀ, free variants
+    # ʁ sonorant + (Wiese 2010: 72): free variants of /r/; differs from
+    # the uvular trill ʀ in trill only
     assert DEU.phones['ʁ'].features['sonorant'] == '+'
-    assert DEU.phones['ʁ'].features == DEU.phones['ʀ'].features
+    assert DEU.phones['ʁ'].features.differs(DEU.phones['ʀ'].features) == (
+        'trill',)

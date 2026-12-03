@@ -54,7 +54,7 @@ The phones `ʁ`, `ʀ`, `ɐ`, `ɐ̯` and the cover `r` all stand for it.
 
 ʁ: patterns as a sonorant (derived).
 The phone has sonorant + in German (`feature_adaptations.tsv`); it then
-has the features of ʀ.
+differs from ʀ in trill only (uvular fricative against uvular trill).
 
 - Wiese ranks ʁ between l and the high vowels in sonority.\
   *Wiese 2010: 72*

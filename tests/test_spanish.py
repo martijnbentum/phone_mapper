@@ -38,3 +38,11 @@ def test_spanish_approximants():
         f = dict(SPA.phones[ipa].features.items())
         assert f['sonorant'] == f['approximant'] == f['continuant'] == '+'
         assert f['consonantal'] == '+'
+
+
+def test_spanish_tap_and_trill_differ():
+    # pero - perro (Martínez-Celdrán et al. 2003: 258); Hayes's tap, trill
+    tap, trill = SPA.phones['ɾ'].features, SPA.phones['r'].features
+    assert tap.differs(trill) == ('tap', 'trill')
+    assert (tap['tap'], tap['trill']) == ('+', '-')
+    assert (trill['tap'], trill['trill']) == ('-', '+')

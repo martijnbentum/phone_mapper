@@ -133,8 +133,13 @@ Labels that do not follow from parts are listed in `exceptions.tsv`.
 
 ### Features
 
-Each phone has a value for each of 25 binary features.\
+Each phone has a value for each of 27 binary features.\
 *Hayes 2009 (feature chart)*
+
+- The first 25 are the set phraser used; `tap` and `trill`, from Hayes's
+  chart, follow at the end, so positions 0-24 keep their meaning.
+- `tap` is + for taps (`ɾ`), `trill` + for trills (`r`, `ʀ`); both are -
+  for every other phone, vowels included.
 
 - Values are `+`, `-` or `0` (not applicable, or left unspecified).
 - The features are in a fixed order (`FEATURE_ORDER`); `Features.vector()`
@@ -551,9 +556,8 @@ Across languages.
    outside what a label sequence shows.
 5. Relations for `nld`, `eng-AU`, `eng-NZ`, `eng-SC` and `fra`, `spa` are
    not built.
-6. Features for tap, trill and rhotic.\
-   Without them `ɾ` has the features of `r`, and `ɚ` those of `ə`.\
-   *Hayes 2009 (feature chart)*
+6. A feature for rhotic.\
+   Without it `ɚ` has the features of `ə`.
 7. `ɐ` low + (from the height rule for near-open vowels); PanPhon gives
    low -. With low -, `ɐ` and `ə` would get identical features.
 8. Labels with three vowel parts (English `ɪiː`) are built as

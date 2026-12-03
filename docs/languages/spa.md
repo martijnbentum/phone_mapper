@@ -36,6 +36,8 @@ Tap and trill: /ɾ/ and /r/ contrast.
   *Martínez-Celdrán et al. 2003: 258*
 - Both are alveolar; the tap has one closure, the trill several.\
   *Campos-Astorkiza 2012: 100*
+- In features they differ in tap and trill (ɾ tap +, r trill +).\
+  *Hayes 2009 (feature chart)*
 
 Allophones β ð ɣ of /b d ɡ/.
 
@@ -139,7 +141,7 @@ Labels of the generic BAS set.
 - aɪ aʊ eɪ eʊ ɔɪ əʊ d͡ʒ kʰ kː pʰ pː tʰ tː v yː øː œ ɐ ə ɛ̃ ʏ: no Spanish
   description lists them as phones.
 - Spanish falling diphthongs are vowel + glide ([ai̯], [ei̯] …), not one
-  segment (see open 3).\
+  segment (see open 2).\
   *Martínez-Celdrán et al. 2003: 256*
 
 ### Not in the phone set
@@ -188,7 +190,7 @@ WebMAUS writes both for every speaker (derived).
 - WebMAUS writes `T` and `L` wherever the canonical pronunciation has
   them, also for Common Voice speakers with seseo or yeísmo.
 - These transcriptions do not show what a seseo or yeísmo speaker says
-  (open 4).
+  (open 3).
 
 ## Approximants β ð ɣ
 
@@ -277,15 +279,13 @@ h ã ẽ õ ɛ: from the literature.
 1. ʝ: the approximant [ʝ˕] has no feature adaptation, though the
    illustration groups it with β ð ɣ.\
    *Martínez-Celdrán et al. 2003: 258*
-2. Tap ɾ and trill r have the same features: the library has no
-   tap/trill feature yet.
-3. Status of the BAS diphthong labels (aɪ aʊ eɪ eʊ ɔɪ): undescribed as
+2. Status of the BAS diphthong labels (aɪ aʊ eɪ eʊ ɔɪ): undescribed as
    single phones; Spanish falling diphthongs are vowel + glide. The
    mapping kind `sequence` (one label, two phones) could map them; the
    status decision is open.\
    *Martínez-Celdrán et al. 2003: 256*
-4. WebMAUS `T` and `L` for seseo and yeísmo speakers: no repair yet.
-5. Relations between ESPADA and WebMAUS: not built (for example seseo
+3. WebMAUS `T` and `L` for seseo and yeísmo speakers: no repair yet.
+4. Relations between ESPADA and WebMAUS: not built (for example seseo
    in `espada_ipa`, ESPADA `b d g` after consonants where the
    realisation is β ð ɣ).
 

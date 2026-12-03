@@ -37,7 +37,8 @@ def small_library(**extra_diacritics):
 
 def test_feature_set_is_phrasers_order():
     assert FEATURE_ORDER[:3] == ('syllabic', 'long', 'consonantal')
-    assert len(FEATURE_ORDER) == 25
+    assert len(FEATURE_ORDER) == 27
+    assert FEATURE_ORDER[-2:] == ('tap', 'trill')
     assert FEATURES['voice'].group == 'laryngeal'
 
 
@@ -59,7 +60,7 @@ def test_features_compare_and_copy():
     open_voice = d.unspecify(['voice'])
     assert open_voice['voice'] == '0' and d['voice'] == '+'
     assert open_voice.matches(t) and open_voice.distance(t) == 0.5
-    assert len(t.vector()) == 25
+    assert len(t.vector()) == 27
     assert t.vector()[FEATURE_ORDER.index('voice')] == -1
 
 

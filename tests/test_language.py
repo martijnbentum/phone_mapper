@@ -294,3 +294,8 @@ def test_mapping_guards():
     with pytest.raises(ValueError):
         Alphabet('test_disc', 'deu', [Mapping('test_disc', '<',
             phones['ɔː'])])
+
+
+def test_dutch_cover_r_leaves_tap_and_trill_open():
+    f = NLD.phones['r'].features
+    assert f['tap'] == f['trill'] == '0'
