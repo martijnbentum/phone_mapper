@@ -102,6 +102,32 @@ class Phone:
         set of values per diphthong part; None for non-speech labels.'''
         return derive_scales(self.category, self.descriptors, self.parts)
 
+    def as_dict(self):
+        '''Return the phone as plain data (JSON-serialisable): the stored
+        fields and both views (docs/design.md, Plain data).'''
+        features = self.features
+        scales = self.scales
+        r = self.refinements
+        adaptations = [{'feature': a.feature, 'value': a.value,
+            'source': a.source, 'reason': a.reason}
+            for a in r.get('adaptations', ())]
+        return {
+            'ipa': self.ipa,
+            'language': self.language,
+            'category': self.category,
+            'status': self.status,
+            'descriptors': dict(self.descriptors),
+            'features': None if features is None else dict(features.items()),
+            'scales': None if scales is None else scales.as_dict(),
+            'parts': [part.ipa for part in self.parts],
+            'refinements': {
+                'tense': r.get('tense', ''),
+                'unspecified': list(r.get('unspecified', ())),
+                'adaptations': adaptations,
+                'note': r.get('note', ''),
+            },
+        }
+
     @property
     def is_library_phone(self):
         return self.language is None

@@ -67,6 +67,12 @@ class Scales:
         values = ', '.join(f'{k}={v!r}' for k, v in self._values.items())
         return f'Scales({self.category}, {values})'
 
+    def as_dict(self):
+        '''Return the values as a plain dict; a diphthong as
+        {'parts': [dict per part]}.'''
+        if self.parts: return {'parts': [p.as_dict() for p in self.parts]}
+        return dict(self._values)
+
     def differs(self, other):
         '''Return the names of the values that differ; for diphthongs,
         "part i: name" per part (a different number of parts: "parts").'''

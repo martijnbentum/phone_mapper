@@ -8,6 +8,7 @@
     nld.webmaus_sampa.table()       # {label: ipa}
     nld.phones['ɛi'].features
     nld.phones['ɛi'].scales         # height, backness per part
+    nld.phones['ɛi'].as_dict()      # plain data (JSON)
 
 0.1 module tables (celex_disc, maus, cgn, ...) and the names below stay
 unchanged until every language is in 0.2; then they are removed in one

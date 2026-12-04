@@ -189,6 +189,23 @@ German `aɪ` and `aʊ`). The scales keep what the descriptors say.
 Use the binary features for natural classes and rules; use the scales
 for phonetic comparison (vowel height and backness as ordinal values).
 
+### Plain data
+
+`Phone.as_dict()` returns a phone as plain, JSON-serialisable data: the
+stored fields and both views. The keys are the same for every phone.
+
+| key | value |
+| --- | --- |
+| ipa, language, category, status | strings (`language` None for a library phone, `status` '' when not reviewed) |
+| descriptors | the articulatory descriptors (None where a cover leaves one open) |
+| features | feature name to `+`, `-` or `0`, in feature order; None for non-speech |
+| scales | the scale values; a diphthong as `{'parts': [...]}`; None for non-speech |
+| parts | the IPA labels of a diphthong's parts |
+| refinements | `tense`, `unspecified`, `adaptations` (feature, value, source, reason) and `note`, empty when unused |
+
+The library phone a language phone refines is not included;
+`phone.base.as_dict()` gives it.
+
 ### Feature values of symbols
 
 The library describes the IPA symbol, the same for every language.
